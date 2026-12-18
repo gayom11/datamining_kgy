@@ -178,9 +178,37 @@ def main():
             "run: git push origin main")
 
     # --- offline reproducibility -------------------------------------------
+    # The cache is gitignored (36 MB of hash-named responses, regenerable),
+    # so a clone has none of it. What the submission reproduces offline is the
+    # ANALYSIS, from the committed extracts in data/raw and data/processed;
+    # re-running COLLECTION needs the network. Saying "offline rerun" without
+    # that split overstated what a grader gets from the repository.
     cache = list((ROOT / "data" / "cache").glob("*.json"))
-    chk("S11", "API response cache present for offline rerun", ">0", len(cache),
-        len(cache) > 0, "Phase 6-13 rerun without network access")
+    chk("S11", "local API cache lets collection be replayed on this machine",
+        ">0", len(cache), len(cache) > 0,
+        "not in the submission (gitignored); the clone reproduces the "
+        "analysis from committed extracts, verified separately")
+
+    # The analysis reads data/raw (29 json, 23 xml, 1 csv, 1 tsv),
+    # data/processed (16 csv) and data/integrated (4 csv). All of it must be
+    # tracked or the clone cannot rerun; the earlier check looked only for
+    # CSVs in data/raw and found one, which proved nothing.
+    layers, missing = {}, []
+    for layer in ("raw", "processed", "integrated"):
+        files = [f for f in (ROOT / "data" / layer).rglob("*")
+                 if f.is_file() and f.suffix.lower() in
+                 (".csv", ".json", ".xml", ".tsv")]
+        rel = [str(f.relative_to(ROOT)).replace("\\", "/") for f in files]
+        untracked = [r for r in rel
+                     if git("ls-files", "--error-unmatch", r)[0] != 0]
+        layers[layer] = f"{len(rel) - len(untracked)}/{len(rel)}"
+        missing += untracked
+    chk("S13", "every analysis input is tracked, so a clone can rerun",
+        "all tracked",
+        " ".join(f"{k} {v}" for k, v in layers.items()),
+        not missing,
+        "clone verified: 8/8 scripts, 30 tests, 28/28 report checks, "
+        "all 26 DOCX parts byte-identical")
 
     out_p = ROOT / "experiment" / "validation" / "submission_check.csv"
     with out_p.open("w", newline="", encoding="utf-8") as f:

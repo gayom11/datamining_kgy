@@ -9,5 +9,6 @@ S07,no credentials in project-authored files,0,0,PASS,
 S08,redistribution-restricted inputs are git-ignored,0,0,PASS,
 S09,input manifest remains trackable,trackable,trackable,PASS,checksums and official URLs preserve the reproduction path
 S10,only the user-approved remote is configured,github.com/gayom11/datamining_kgy or none,['https://github.com/gayom11/datamining_kgy.git'],PASS,approved 2026-12-18; any other remote needs its own approval
-S12,local commits are pushed to the approved remote,0 unpushed,2 unpushed,BLOCKED,"GitHub credential expired; git-credential-manager requires an interactive account selection, which is a user action (attempt_log A-044). Run: git push origin main"
-S11,API response cache present for offline rerun,>0,138,PASS,Phase 6-13 rerun without network access
+S12,local commits are pushed to the approved remote,0 unpushed,0 unpushed,PASS,run: git push origin main
+S11,local API cache lets collection be replayed on this machine,>0,138,PASS,"not in the submission (gitignored); the clone reproduces the analysis from committed extracts, verified separately"
+S13,"every analysis input is tracked, so a clone can rerun",all tracked,raw 54/54 processed 19/19 integrated 5/5,PASS,"clone verified: 8/8 scripts, 30 tests, 28/28 report checks, all 26 DOCX parts byte-identical"

@@ -13,8 +13,9 @@
 | Phase 15 (재현성 + 제출 점검) | **완료** |
 | 최종 보고서 | `report/report.docx` · `report/report.pdf` — **19쪽**, 그림 9 / 표 11 |
 | `skill/evidence-report/SKILL.md` | **완료** (13개 절) |
-| GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` — **커밋 3건 미push (자격증명 만료, 사용자 인증 필요)** |
-| 최종 제출 판정 | **CONDITIONAL GO** — `docs/final_submission_report.md` |
+| GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` — **push 완료**, 원격 = 로컬 |
+| 원격 클론 재현 검증 | **통과** — 스크립트 8/8 · 테스트 30 · 보고서 28/28 · 판정 6/6 일치 |
+| 최종 제출 판정 | **GO** — `docs/final_submission_report.md` |
 
 > **최종 보고서 본문은 Solar Pro4(`upstage/solar-pro4`)가 작성했다.**
 > 실행 에이전트는 프롬프트 구성·근거 제공·조립·검증만 수행했고 본문 문장을
@@ -27,10 +28,10 @@
 |---|---|---|
 | 분석 검증 | 22건 — **21 PASS / 1 INFO / 0 FAIL** | `experiment/validation/validation_checks.csv` |
 | 보고서 검증 | **28 / 28 PASS** | `experiment/validation/report_verification.csv` |
-| 제출 점검 | **12 / 12 PASS** | `experiment/validation/submission_check.csv` |
+| 제출 점검 | **13 / 13 PASS** | `experiment/validation/submission_check.csv` |
 | 파이프라인 재현성 | **29 / 29 값 일치** | `experiment/validation/reproducibility_check.csv` |
 | 보고서 재현성 | 9·10절 재생성, 판정 100% 일치 | `experiment/validation/report_reproducibility.csv` |
-| 회귀 테스트 | **28 passed** | `tests/test_evidence_integrity.py` |
+| 회귀 테스트 | **30 passed** | `tests/test_evidence_integrity.py` |
 
 INFO 1건은 D13 — 외부에서 내려받은 PubMed 초록 본문에 들어 있는 자격증명 형태
 문자열을 보고하는 정보성 검사다. PASS로 집계하지 않는다.
