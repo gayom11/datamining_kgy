@@ -1,5 +1,7 @@
 check_id,check,expected,actual,status,note
-R01,page count <= 20 (measured),<=20,16,PASS,measured with Microsoft Word; PDF also exported
+R01,page count <= 20 (measured),<=20,19,PASS,measured with Microsoft Word; PDF also exported
+R22,body font size is 11 pt,11 pt,11 pt,PASS,captions and table cells are intentionally one to three points below
+R23,no body run is larger than the required size,0,0,PASS,the title block is exempt by design
 R02,report body is English,0,0 Hangul characters,PASS,
 R03,figures embedded,>=8,9,PASS,all figures come from experiment/figures/ (matplotlib)
 R04,all 11 sections present,0,missing [],PASS,

@@ -12,7 +12,7 @@ Do not write any other file. Do not modify any existing file.
 
 === VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
 - [C20] Errors found and corrected during the study, including two that changed a hypothesis verdict.
-    VALUE: 39 logged attempts; H3 and H6 verdicts lowered in the final audit
+    VALUE: 40 logged attempts; H3 and H6 verdicts lowered in the final audit
 
 Read experiment/attempt_log.md and select 5-7 real entries. You MUST include A-026, A-028, A-027 and the PMC-versus-PMID identifier fix. Present them as quality control that changed results. Do not invent entries, and do not attach a number or consequence to an entry that the log does not record for it.
 The PMC-versus-PMID fix, stated correctly: ClinPGx returns a literature object whose crossReferences array lists 'PubMed Central' BEFORE 'PubMed'. The extraction code matched any resource name beginning with 'pubmed', so for 18 of 60 identifiers it captured the PMC accession instead of the PMID. A PMC accession is not a PMID, so one publication could be counted as two and every unique-publication denominator was at risk. The fix matched the resource name exactly and required the value to be numeric; the correct PMID was already present in the same array, so no new network request was needed. After the fix all 60 identifiers were numeric PMIDs, H4 abstract coverage rose from 33% to 53% (20 to 32 assessable abstracts), p_adj moved from 0.150 to 0.125, and 197 of 197 DOIs were captured. This fix has NOTHING to do with the 351 unmatched identifier links - do not connect the two.

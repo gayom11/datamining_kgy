@@ -7,6 +7,7 @@ failure is fixed by changing the prompt or SKILL and regenerating.
 """
 import csv
 import json
+import os
 import re
 import sys
 from collections import Counter
@@ -99,6 +100,26 @@ def main():
             f"Word conversion unavailable: {note}")
     else:
         chk("R01", "page count <= 20 (measured)", "<=20", pages, pages <= 20, note)
+
+    # 1b. body font size ---------------------------------------------------
+    # The required body size was silently traded away once to fit the page
+    # cap, so it is checked rather than assumed.
+    REQUIRED_PT = float(os.environ.get("REPORT_BODY_PT", "11"))
+    normal = _doc.styles["Normal"].font.size
+    body_pt = normal.pt if normal is not None else None
+    chk("R22", f"body font size is {REQUIRED_PT:g} pt", f"{REQUIRED_PT:g} pt",
+        f"{body_pt:g} pt" if body_pt else "inherited",
+        body_pt == REQUIRED_PT,
+        "captions and table cells are intentionally one to three points below")
+    # The title block is the first two paragraphs and is deliberately larger;
+    # flagging it reported the document's own title as a violation.
+    body_paras = [p_ for p_ in _doc.paragraphs[2:]
+                  if p_.style.name == "Normal"]
+    odd = sorted({r.font.size.pt for p_ in body_paras for r in p_.runs
+                  if r.font.size is not None
+                  and r.font.size.pt > REQUIRED_PT})
+    chk("R23", "no body run is larger than the required size", 0, odd or 0,
+        not odd, "the title block is exempt by design")
 
     # 2. language ------------------------------------------------------------
     hangul = len(re.findall(r"[\uac00-\ud7a3]", text))

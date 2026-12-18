@@ -108,7 +108,7 @@ python scripts/phase14_build_evidence_package.py
 python report/build_report.py            # 11개 절을 Solar Pro4로 생성 + DOCX 조립
 python report/build_report.py 5 9        # 특정 절만 재생성
 python report/build_report.py --assemble # 생성 없이 DOCX만 재조립
-python report/verify_report.py           # 21개 검증 (페이지 수는 Word로 실측)
+python report/verify_report.py           # 23개 검증 (쪽수·본문 11pt 실측)
 ```
 
 ### 4. 재현성 및 제출 점검 (Phase 15)
@@ -116,7 +116,7 @@ python report/verify_report.py           # 21개 검증 (페이지 수는 Word�
 ```bash
 python scripts/verify_reproducibility.py  # 파이프라인 재실행 후 29개 값 대조
 python scripts/sanitize_paths.py          # 문서의 로컬 절대경로 치환
-python scripts/check_submission.py        # 제출 점검 11개
+python scripts/check_submission.py        # 제출 점검 12개
 pytest tests/ -q                          # 20 passed
 ```
 
