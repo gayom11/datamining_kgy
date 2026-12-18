@@ -192,3 +192,63 @@ def test_no_imperative_phrasing_in_analysis_notes():
         if m:
             bad.append(f"{r['hypothesis']}: {m.group()}")
     assert not bad, f"a verdict note is phrased as an instruction: {bad}"
+
+
+# --- H1 analysis unit (A-061) ------------------------------------------------
+
+def test_h1_metric_string_names_its_unit():
+    """5/34 counts unique publications; the metric must say so, because
+    section 9 and section 10 read their numbers from this string and an
+    earlier draft turned them into 'records' and 'annotations'."""
+    import csv as _csv
+    p = ROOT / "experiment" / "tables" / "table_hypothesis_verdicts.csv"
+    rows = list(_csv.DictReader(p.open(encoding="utf-8")))
+    h1 = [r for r in rows if r["hypothesis"] == "H1"][0]
+    m = h1["metric_value"]
+    assert "5/34 unique publications" in m, m
+    assert "clinical annotations 4 vs 43" in m, m
+    assert h1["verdict"] == "PARTIALLY_SUPPORTED"
+
+
+def test_h1_publication_and_annotation_counts_come_from_the_table():
+    import csv as _csv
+    p = ROOT / "experiment" / "tables" / "table_purpose_comparison.csv"
+    rows = {r["purpose"]: r for r in _csv.DictReader(p.open(encoding="utf-8"))}
+    ae = rows["Toxicity / adverse reaction"]
+    eff = rows["Efficacy"]
+    assert (ae["unique_pmids"], eff["unique_pmids"]) == ("5", "34")
+    assert (ae["clinical_annotations"], eff["clinical_annotations"]) == ("4", "43")
+    assert ae["best_evidence_level"] == eff["best_evidence_level"] == "3"
+
+
+def test_rendered_body_never_mislabels_the_h1_publication_counts():
+    from docx import Document
+    doc = Document(ROOT / "report" / "report.docx")
+    text = "\n".join(p.text for p in doc.paragraphs)
+    # Only sentences that PAIR the two numbers are about H1. "fewer than
+    # five records on either side" is H6's NOT_EVALUABLE gate and carries a
+    # correct use of "records" (A-060: read the sentence before believing the
+    # check).
+    pair = re.compile(
+        r"(?:\b5\b|\bfive\b).{0,80}?(?:\b34\b|\bthirty[- ]four\b)"
+        r"|(?:\b34\b|\bthirty[- ]four\b).{0,80}?(?:\b5\b|\bfive\b)",
+        re.I)
+    bad = re.compile(
+        r"(?:\b5\b|\bfive\b|\b34\b|\bthirty[- ]four\b)"
+        r"(?:\s+\w+){0,2}?\s+(?:annotations?|records?)\b", re.I)
+    hits = [s[:90] for s in re.split(r"(?<=[.!?])\s+", text)
+            if pair.search(s) and (bad.search(s)
+                                   or not re.search(r"publication", s, re.I))]
+    assert not hits, hits
+
+
+def test_verifier_defines_the_h1_unit_check():
+    src = (ROOT / "report" / "verify_report.py").read_text(encoding="utf-8")
+    assert 'chk("R39"' in src
+
+
+def test_skill_states_the_h1_unit_distinction():
+    src = (ROOT / "skill" / "evidence-report" / "SKILL.md").read_text(
+        encoding="utf-8")
+    assert "고유 논문 수(unique publications)" in src
+    assert "clinical annotations를 서로 바꿔 쓰지 않는다" in src

@@ -471,6 +471,28 @@ def main():
     chk("R38", "H4 is not overstated beyond abstract-level reporting", "0",
         str(len(over)), not over, "; ".join(over[:2]))
 
+    # R39: H1's 5/34 pair counts unique publications. An earlier draft called
+    # it annotations in section 10 and records in section 9, while the
+    # annotation counts for the same two purposes are 4 and 43. Any sentence
+    # that pairs the two numbers has to name publications and must not name
+    # the other two units.
+    H1_PAIR = re.compile(
+        r"(?:\b5\b|\bfive\b).{0,80}?(?:\b34\b|\bthirty[- ]four\b)"
+        r"|(?:\b34\b|\bthirty[- ]four\b).{0,80}?(?:\b5\b|\bfive\b)",
+        re.I)
+    h1s = [x for x in re.split(r"(?<=[.!?])\s+", text) if H1_PAIR.search(x)]
+    # The defect is a number of this pair carrying the wrong unit word, so
+    # the test is on the word attached to the number, not on the sentence
+    # merely mentioning another unit: a sentence may legitimately give both
+    # pairs as long as each keeps its own label.
+    MISLABEL = re.compile(
+        r"(?:\b5\b|\bfive\b|\b34\b|\bthirty[- ]four\b)"
+        r"(?:\s+\w+){0,2}?\s+(?:annotations?|records?)\b", re.I)
+    bad_h1 = [x[:80] for x in h1s
+              if not re.search(r"publication", x, re.I) or MISLABEL.search(x)]
+    chk("R39", "H1's 5/34 pair is labelled unique publications", "0",
+        str(len(bad_h1)), not bad_h1, f"{len(h1s)} sentences pair 5 and 34")
+
     # 11. output -------------------------------------------------------------
     out = ROOT / "experiment" / "validation" / "report_verification.csv"
     with out.open("w", newline="", encoding="utf-8") as f:

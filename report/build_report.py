@@ -210,6 +210,16 @@ def build_prompt(num, title, section_key, pages):
             "individually only where its specific caveat would otherwise be "
             "lost, such as the H6 direction reversal or the H5 missingness "
             "gate, and then in one clause, not a paragraph.")
+        lines.append(
+            "The shape of this section is fixed: the verdict table, then at "
+            "most FIVE short paragraphs, then the limitations. One earlier "
+            "draft came back at 1,273 words against a budget of 546 by "
+            "walking through the hypotheses one at a time and copying their "
+            "notes; the accepted draft was 653 words. Each note in the "
+            "HYPOTHESIS VERDICTS block above is background that the table "
+            "already carries row by row, so it is read and then left there. "
+            "A paragraph here states something true of the set, and the "
+            "shortest sentence that says it is the one to use.")
         lines.append("")
         lines.append("=== H2's UNIT OF ANALYSIS ===")
         lines.append(
@@ -263,6 +273,15 @@ def build_prompt(num, title, section_key, pages):
             "The Conclusion states findings and significance; it does not "
             "re-list the six verdicts with their metric values, which "
             "sections 9 and the verdict table already carry.")
+        lines.append(
+            "The shape of this section is fixed: FOUR short paragraphs and no "
+            "more. One earlier draft came back at 762 words against a budget "
+            "of 294 by opening a paragraph per hypothesis -- 'On "
+            "replication...', 'On evidence level...' -- which is the "
+            "per-hypothesis walkthrough this section does not contain; the "
+            "accepted draft was 336 words. The H1 numbers above belong in "
+            "one sentence of the first paragraph, with their units; the other "
+            "hypotheses are spoken of as a set.")
 
     if num in (6, 9):
         lines.append("")
@@ -364,6 +383,27 @@ def build_prompt(num, title, section_key, pages):
             lines.append(f"- {h['hypothesis']}: {h['verdict']} | {h['statement']}")
             lines.append(f"    metric: {h['metric_value']}")
             lines.append(f"    note: {h['interpretation_note']}")
+        lines.append("")
+        lines.append("=== H1's UNITS OF ANALYSIS ===")
+        lines.append(
+            "H1 compares three different quantities and an earlier draft of "
+            "this report attached the wrong unit to one of them. The units "
+            "are these. UNIQUE PUBLICATIONS, meaning distinct PMIDs: 5 on "
+            "the adverse-reaction side and 34 on the efficacy side, a ratio "
+            "of 0.147. CLINICAL ANNOTATIONS: 4 on the adverse-reaction side "
+            "and 43 on the efficacy side, of 50 in all. DATABASE RECORDS: a "
+            "third unit again, and not either of the first two. The pair "
+            "5 and 34 counts publications; the pair 4 and 43 counts clinical "
+            "annotations. Each number carries its unit in the sentence that "
+            "states it, so a reader never has to guess which of the three "
+            "is meant; 'five annotations against 34' and 'five records "
+            "against thirty-four records' are both false statements of the "
+            "publication counts. One accurate phrasing: adverse-reaction "
+            "pharmacogenomic evidence was supported by five unique "
+            "publications, compared with 34 for efficacy, and the "
+            "corresponding numbers of clinical annotations were four and 43. "
+            "The best evidence level is 3 on both sides, and the verdict is "
+            "PARTIALLY_SUPPORTED.")
     if num == 9:
         lines.append("")
         lines.append("Also read report/evidence/limitations.md and cover EVERY "

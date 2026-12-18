@@ -119,6 +119,11 @@ pytest tests/ -v
   H2의 지표가 아니다 (45쌍 중 37개가 Efficacy). H2가 5쌍에 근거한다고 밝힌다.
 - **H1은 PARTIALLY_SUPPORTED다.** 비율 0.147이 임계값을 크게 넘었다는 이유로
   SUPPORTED라고 쓰지 않는다. 근거등급 조건이 충족되지 않았다.
+- **H1의 5와 34는 고유 논문 수(unique publications)다.** 같은 두 목적의
+  clinical annotation 수는 **4와 43**이다. 5/34를 annotations 또는 records로
+  쓰면 분석 단위 오류다. 두 단위를 함께 쓸 때는 각각의 단위를 명시한다:
+  "five unique publications ... compared with 34 for efficacy; the
+  corresponding numbers of clinical annotations were four and 43".
 - **H3은 PARTIALLY_SUPPORTED다.** 교차 DB 공유가 0건으로 직접 검정되었다.
 - **H6은 NOT_EVALUABLE이다.** 이전에 SUPPORTED로 기록된 적이 있으나 철회되었다.
   **"H6이 지지되었다"고 쓰지 않는다.**
@@ -136,6 +141,11 @@ pytest tests/ -v
 | 고유 논문 수 | 60 | 레코드 수가 아님 |
 | 고유 코호트 서명 | 62 | 논문 수가 아님 (추정치, `INFERRED`) |
 | 유전자 × 표현형 쌍 | 45 | 연구 수도 레코드 수도 아님 |
+| H1 고유 논문 수 | 이상반응 5 / 유효성 34 | annotation 수가 아님 |
+| H1 clinical annotation 수 | 이상반응 4 / 유효성 43 | 논문 수가 아님 |
+
+- **publications, records, clinical annotations를 서로 바꿔 쓰지 않는다.**
+  수치 앞뒤에 단위를 반드시 적는다. 단위 없이 "5 against 34"처럼 쓰지 않는다.
 
 - `247 / 60 = 4.117`은 **"records per unique publication within ClinPGx"**다.
   **"duplication rate" 또는 "중복률"이라고 쓰지 않는다.**

@@ -92,6 +92,8 @@
   },
   "h1_ae_pmids": 5,
   "h1_eff_pmids": 34,
+  "h1_ae_annotations": 4,
+  "h1_eff_annotations": 43,
   "h1_ratio": 0.147,
   "h1_best_level_ae": "3",
   "h1_best_level_eff": "3",
@@ -194,9 +196,9 @@
    "hypothesis": "H1",
    "statement": "Adverse-reaction pharmacogenomic evidence is scarcer and less validated than efficacy evidence.",
    "verdict": "PARTIALLY_SUPPORTED",
-   "metric_value": "N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3",
+   "metric_value": "N_ae/N_eff = 5/34 unique publications = 0.147 (clinical annotations 4 vs 43); L_ae=3, L_eff=3",
    "pre_declared_rule": "SUPPORTED iff ratio<0.5 AND L_ae strictly lower than L_eff",
-   "interpretation_note": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. The level comparison carries almost no resolving power. In ClinPGx, level 1A is the strongest tier and level 4 the weakest; this whole collection sits in the two weakest, with 47 annotations at level 3 and 3 at level 4. The EXACT split by purpose is: Toxicity = 4 annotations, ALL at level 3 (none at level 4); Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are therefore on the EFFICACY side, not the adverse-reaction side. Equal top levels (both 3) therefore show that this corpus cannot separate the two purposes by evidence level - NOT that the two bodies of evidence are equally validated. The 'less validated' half of the hypothesis is UNRESOLVED, not refuted.",
+   "interpretation_note": "The analysis unit of the 5/34 comparison is UNIQUE PUBLICATIONS (distinct PMIDs). The clinical-annotation counts for the same two purposes are 4 for adverse reaction and 43 for efficacy. Publications, clinical annotations and database records are three separate units and none of the three numbers stands for either of the others. The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. The level comparison carries almost no resolving power. In ClinPGx, level 1A is the strongest tier and level 4 the weakest; this whole collection sits in the two weakest, with 47 annotations at level 3 and 3 at level 4. The EXACT split by purpose is: Toxicity = 4 annotations, ALL at level 3 (none at level 4); Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are therefore on the EFFICACY side, not the adverse-reaction side. Equal top levels (both 3) therefore show that this corpus cannot separate the two purposes by evidence level - NOT that the two bodies of evidence are equally validated. The 'less validated' half of the hypothesis is UNRESOLVED, not refuted.",
    "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
    "status": "CONFIRMATORY"
   },
@@ -496,7 +498,7 @@
    "claim_id": "C20",
    "section": "8 Attempts, Errors and Improvements",
    "claim": "Errors found and corrected during the study, including two that changed a hypothesis verdict.",
-   "value": "60 logged attempts; H3 and H6 verdicts lowered in the final audit",
+   "value": "61 logged attempts; H3 and H6 verdicts lowered in the final audit",
    "evidence_files": "experiment/attempt_log.md;docs/final_scientific_audit.md;docs/decision_log.md",
    "caveat": ""
   },
@@ -512,7 +514,7 @@
    "claim_id": "C21",
    "section": "9 Discussion and Limitations",
    "claim": "Validation status of the whole pipeline.",
-   "value": "22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 95/95 regression tests",
+   "value": "22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 100/100 regression tests",
    "evidence_files": "experiment/validation/validation_checks.csv;tests/test_evidence_integrity.py",
    "caveat": ""
   },
@@ -528,9 +530,9 @@
    "claim_id": "C-H1",
    "section": "9 Discussion and Limitations",
    "claim": "H1 verdict: Adverse-reaction pharmacogenomic evidence is scarcer and less validated than efficacy evidence.",
-   "value": "PARTIALLY_SUPPORTED — N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3",
+   "value": "PARTIALLY_SUPPORTED — N_ae/N_eff = 5/34 unique publications = 0.147 (clinical annotations 4 vs 43); L_ae=3, L_eff=3",
    "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
-   "caveat": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. The level comparison carries almost no resolving power. In ClinPGx, level 1A is the strongest tier and level 4 the weakest; this whole collection sits in the two weakest, with 47 annotations at level 3 and 3 at level 4. The EXACT split by purpose is: Toxicity = 4 annotations, ALL at level 3 (none at level 4); Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are therefore on the EFFICACY side, not the adverse-reaction side. Equal top levels (both 3) therefore show that this corpus cannot separate the two purposes by evidence level - NOT that the two bodies of evidence are equally validated. The 'less validated' half of the hypothesis is UNRESOLVED, not refuted."
+   "caveat": "The analysis unit of the 5/34 comparison is UNIQUE PUBLICATIONS (distinct PMIDs). The clinical-annotation counts for the same two purposes are 4 for adverse reaction and 43 for efficacy. Publications, clinical annotations and database records are three separate units and none of the three numbers stands for either of the others. The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. The level comparison carries almost no resolving power. In ClinPGx, level 1A is the strongest tier and level 4 the weakest; this whole collection sits in the two weakest, with 47 annotations at level 3 and 3 at level 4. The EXACT split by purpose is: Toxicity = 4 annotations, ALL at level 3 (none at level 4); Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are therefore on the EFFICACY side, not the adverse-reaction side. Equal top levels (both 3) therefore show that this corpus cannot separate the two purposes by evidence level - NOT that the two bodies of evidence are equally validated. The 'less validated' half of the hypothesis is UNRESOLVED, not refuted."
   },
   {
    "claim_id": "C-H2",

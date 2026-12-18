@@ -400,8 +400,25 @@ def verdicts():
         h1 = "NOT_SUPPORTED"
     else:
         h1 = "PARTIALLY_SUPPORTED"
-    v("H1", h1, f"N_ae/N_eff = {n_ae}/{n_eff} = {ratio}; L_ae={l_ae}, L_eff={l_eff}",
+    # The ratio counts UNIQUE PUBLICATIONS, not annotations and not database
+    # records. Those are three different units with three different values
+    # here, and a bare "5/34" invites the wrong one: the clinical-annotation
+    # counts for the same two purposes are 4 and 43. The unit is therefore
+    # carried in the metric string itself, where every downstream consumer
+    # reads it.
+    n_ann_ae = int(p10["h1_ae_annotations"])
+    n_ann_eff = int(p10["h1_eff_annotations"])
+    v("H1", h1,
+      f"N_ae/N_eff = {n_ae}/{n_eff} unique publications = {ratio} "
+      f"(clinical annotations {n_ann_ae} vs {n_ann_eff}); "
+      f"L_ae={l_ae}, L_eff={l_eff}",
       "SUPPORTED iff ratio<0.5 AND L_ae strictly lower than L_eff",
+      f"The analysis unit of the {n_ae}/{n_eff} comparison is UNIQUE "
+      "PUBLICATIONS (distinct PMIDs). The clinical-annotation counts for the "
+      f"same two purposes are {n_ann_ae} for adverse reaction and "
+      f"{n_ann_eff} for efficacy. Publications, clinical annotations and "
+      "database records are three separate units and none of the three "
+      "numbers stands for either of the others. "
       "The quantity condition is met but the evidence-level condition is not: "
       "both purposes top out at level 3, so the declared conjunction fails and "
       "the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. "

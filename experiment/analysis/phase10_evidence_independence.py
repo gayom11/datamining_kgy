@@ -330,6 +330,11 @@ def main():
             r["phenotype_category"] for r in prows)),
         concordance=dict(conc), replication=dict(rs),
         h1_ae_pmids=len(ae), h1_eff_pmids=len(eff),
+        # Publication counts and annotation counts are different units for the
+        # same two purposes; both are exported so no consumer has to guess
+        # which one a bare pair of numbers meant.
+        h1_ae_annotations=h1_rows[0]["clinical_annotations"],
+        h1_eff_annotations=h1_rows[1]["clinical_annotations"],
         h1_ratio=round(ratio_h1, 3) if ratio_h1 is not None else "NOT_EVALUABLE",
         h1_best_level_ae=best(lvl_ae), h1_best_level_eff=best(lvl_eff),
         h4_abstract_coverage=round(len(covered) / max(1, len(pgx_pmids)), 3),

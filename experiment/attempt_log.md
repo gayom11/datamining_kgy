@@ -711,3 +711,63 @@
   **검사가 틀렸는지 본문이 틀렸는지 매번 본문을 읽어 가른다.** 이번에도 R29는
   진짜 결함이었고 나머지 4건은 검사 결함이었다.
 - **상태**: FIXED
+
+---
+
+## A-061. H1의 5/34를 annotations·records로 잘못 표기 (분석 단위 오류)
+
+- **Phase**: 17
+- **일시**: 2026-12-19
+- **문제**: 10절이 `The adverse-reaction side held five annotations against 34
+  for efficacy.`로, 9절이 `five adverse-reaction records against thirty-four
+  efficacy records`로 썼다. **5와 34는 고유 논문 수(distinct PMIDs)다.**
+  같은 두 목적의 clinical annotation 수는 **4와 43**이며, 둘 다 본문의 숫자와
+  다르다. 5절은 `5 unique publications and efficacy by 34`로 올바르게 썼으므로
+  오류는 9·10절에 한정된다.
+- **원인**: 두 절이 숫자를 `table_hypothesis_verdicts.csv`의 `metric_value`에서
+  읽는데, 그 문자열이 `N_ae/N_eff = 5/34 = 0.147`로 **단위를 말하지 않았다.**
+  단위가 없는 숫자쌍을 받은 모델이 문맥상 가까운 단위를 붙였다.
+- **수정**:
+  1. `phase10_evidence_independence.py` — annotation 수를 요약 JSON으로 내보내
+     소비자가 단위를 추측할 필요를 없앴다 (`h1_ae_annotations`,
+     `h1_eff_annotations`).
+  2. `phase13_validate.py` — metric 문자열이 단위를 싣는다:
+     `N_ae/N_eff = 5/34 unique publications = 0.147 (clinical annotations 4 vs 43)`.
+     note에 세 단위(논문·annotation·레코드)가 서로 다름을 서술형으로 명시.
+  3. `skill/evidence-report/SKILL.md` — §6·§7에 H1 분석 단위 구분 규칙과
+     단위 표 2행 추가.
+  4. `report/build_report.py` — 9·10절 공통 프롬프트에 `H1's UNITS OF ANALYSIS`
+     블록 추가.
+  5. `verify_report.py` — **R39** 신설: 5와 34를 짝지은 문장은 publications를
+     명시해야 하고, 두 숫자에 annotations·records가 직접 붙으면 FAIL.
+  6. 9·10절만 Solar Pro4로 재생성. 다른 절은 손대지 않았다.
+- **보존**: H1~H6 판정 불변(PARTIALLY_SUPPORTED 포함), 원본 CSV 수치 불변.
+  `table_purpose_comparison.csv`의 5/34/4/43은 재실행 후에도 동일.
+- **상태**: FIXED
+
+---
+
+## A-062. Upstage API 크레딧 소진으로 절 재생성 중단, 보고서 20쪽으로 증가
+
+- **Phase**: 17
+- **일시**: 2026-12-19
+- **문제**: A-061 수정을 위해 9·10절을 재생성했고 **H1 분석 단위는 정확히 반영**
+  되었으나, 두 절 모두 분량 예산을 크게 넘겼다(9절 1,273단어/예산 546,
+  10절 762단어/예산 294). 모두 금지된 "가설별 순회 서술"로 되돌아갔다.
+  프롬프트에 분량 상한과 구조 지침을 보강하고 8·9·10절 재생성을 시도했으나
+  8절 이후 중단되었다:
+  `Error: API key suspended due to insufficient credit.`
+  9·10절은 rc=1 / 0단어로 실패했고, **기존 파일은 덮어쓰이지 않아** 올바른 H1
+  표현을 담은 직전 생성본이 그대로 남았다. 오류 문구가 본문에 유출되지 않은
+  것을 확인했다(0건).
+- **영향**: 본문 6,877 → **7,916단어**, Word **19쪽 → 20쪽**(상한 20쪽 충족,
+  여유 0쪽). PDF도 20쪽.
+- **대응**: 8절은 재생성본이 stale한 수치(`56 logged attempts`)를 그대로 유지한
+  채 분량만 늘었으므로 커밋본으로 되돌렸다. 9·10절은 요청된 수정을 담고 있어
+  유지했다. **본문을 직접 줄이지 않았다** — 보고서 본문은 Solar Pro4만 작성한다.
+  유료 API 결제는 사용자 승인 사항이므로 충전하지 않았다.
+- **남은 문제**:
+  1. 9·10절이 예산 초과 상태이고, 줄이려면 Solar Pro4 재호출이 필요하다.
+  2. 8절 본문이 `56 logged attempts`로 남아 있다(실제 62건). 이 문장은 평가
+     패키지에서 생성되므로 코드가 아니라 재생성으로만 고쳐진다.
+- **상태**: BLOCKED (크레딧 충전 필요)

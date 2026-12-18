@@ -11,7 +11,7 @@
 | **Phase 0~15** | **실행 완료** |
 | Phase 14 (SKILL + Solar Pro4 보고서) | **완료** — 본문 전량 Solar Pro4 생성 |
 | Phase 15 (재현성 + 제출 점검) | **완료** |
-| 최종 보고서 | `report/report.docx` · `report/report.pdf` — **20쪽**(상한 20), 그림 10 / 표 12 |
+| 최종 보고서 | `report/report.docx` · `report/report.pdf` — **20쪽**(상한 20), 그림 11 / 표 11 |
 | `skill/evidence-report/SKILL.md` | **완료** (13개 절) |
 | GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` — **push 완료**, 원격 = 로컬 |
 | 원격 클론 재현 검증 | **통과** — 스크립트 8/8 · 판정 6/6 일치 (R04 보완 후 재검증 예정) |
@@ -31,7 +31,7 @@
 | 제출 점검 | **13 / 13 PASS** | `experiment/validation/submission_check.csv` |
 | 파이프라인 재현성 | **29 / 29 값 일치** | `experiment/validation/reproducibility_check.csv` |
 | 보고서 재현성 | 9·10절 재생성, 판정 100% 일치 | `experiment/validation/report_reproducibility.csv` |
-| 회귀 테스트 | **93 passed** | `tests/test_evidence_integrity.py`, `tests/test_r04_evidence.py`, `tests/test_molecular_evidence.py`, `tests/test_report_integrity.py` |
+| 회귀 테스트 | **100 passed** | `tests/test_evidence_integrity.py`, `tests/test_r04_evidence.py`, `tests/test_molecular_evidence.py`, `tests/test_report_integrity.py` |
 
 INFO 1건은 D13 — 외부에서 내려받은 PubMed 초록 본문에 들어 있는 자격증명 형태
 문자열을 보고하는 정보성 검사다. PASS로 집계하지 않는다.
@@ -106,7 +106,7 @@ H6은 **가설이 예상한 방향과 반대**의 실측 결과다. 근거는 `d
 
 ```
 python experiment/analysis/phase13_validate.py   # 21 PASS / 1 INFO / 0 FAIL
-pytest tests/ -v                                  # 93 passed
+pytest tests/ -v                                  # 100 passed
 ```
 
 ---
@@ -170,7 +170,7 @@ python report/verify_report.py           # 31개 검증 (쪽수·본문 11pt 실
 python scripts/verify_reproducibility.py  # 파이프라인 재실행 후 32개 값 대조
 python scripts/sanitize_paths.py          # 문서의 로컬 절대경로 치환
 python scripts/check_submission.py        # 제출 점검 13개
-pytest tests/ -q                          # 93 passed
+pytest tests/ -q                          # 100 passed
 ```
 
 수집과 분석이 분리되어 있어 Phase 6~13은 오프라인에서 재실행된다.

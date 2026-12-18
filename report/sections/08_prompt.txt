@@ -12,7 +12,7 @@ Do not write any other file. Do not modify any existing file.
 
 === VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
 - [C20] Errors found and corrected during the study, including two that changed a hypothesis verdict.
-    VALUE: 56 logged attempts; H3 and H6 verdicts lowered in the final audit
+    VALUE: 61 logged attempts; H3 and H6 verdicts lowered in the final audit
 
 === ERRORS AND VERDICT CHANGES ARE DIFFERENT COUNTS ===
 The number of logged attempts, the number of corrections, and the number of hypothesis verdicts that changed are three different counts and must never be conflated. Take the attempt count from the evidence package, and state the verdict change exactly as the package gives it: TWO verdicts were lowered in the final audit, H3 and H6. Do not write 'three corrections changed a hypothesis verdict' or any other number next to a two-verdict list. This section is tight on space: cover only the corrections that changed a reported result, and say that the full log is in experiment/attempt_log.md rather than narrating API faults, field parsing or debugging steps.

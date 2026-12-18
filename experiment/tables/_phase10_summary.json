@@ -32,6 +32,8 @@
  },
  "h1_ae_pmids": 5,
  "h1_eff_pmids": 34,
+ "h1_ae_annotations": 4,
+ "h1_eff_annotations": 43,
  "h1_ratio": 0.147,
  "h1_best_level_ae": "3",
  "h1_best_level_eff": "3",
