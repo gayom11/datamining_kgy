@@ -16,7 +16,7 @@ F01,table_db_coverage total equals evidence_master rows,3886,3886,PASS,
 F02,dedup table matches Phase 6 integration counts,247/60,247/60,PASS,
 F03,every network edge has a source record,0,0,PASS,
 F04,missingness rows are internally consistent,0,0,PASS,
-F05,all figures are non-trivial files,0,0,PASS,17 figures
+F05,all figures are non-trivial files,0,0,PASS,19 figures
 A01,cross-database PMID sharing tested directly,measured,0 shared of 88,PASS,zero overlap: the cross-database element of H3 is NOT demonstrated
 A02,headline denominators documented separately,5,5,PASS,50 / 197 / 111 / 93 / 45 are different populations
 A03,0% traceability explained as schema vs evidence,explained,3/6 classes have no PMID field in the source schema,PASS,the exploratory H6 metric is confounded by record schema

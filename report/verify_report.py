@@ -377,6 +377,28 @@ def main():
         "stated", "stated" if r04_ok else "absent", r04_ok,
         f"{len(r04)} sentence(s) mention R04")
 
+    # R32: no unresolved figure or table placeholder may survive into the
+    # body. The assembler drops a marker that names nothing, but a literal
+    # placeholder the model invented, such as a bare "figure_name", would
+    # otherwise reach the reader as text.
+    leaks = re.findall(r"[\[{]{2}\s*[a-z_][a-z0-9_]*\s*[\]}]{2}|"
+                       r"\b(?:figure|table)_name\b", text, re.I)
+    chk("R32", "no unresolved figure or table placeholder in the body",
+        "0", str(len(leaks)), not leaks, "; ".join(sorted(set(leaks))[:3]))
+
+    # R33: the stated regression-test count must match the suite on disk.
+    import glob as _glob
+    n_tests = 0
+    for f_ in sorted((ROOT / "tests").glob("test_*.py")):
+        n_tests += len(re.findall(r"^def test_", f_.read_text(encoding="utf-8"),
+                                  re.M))
+    stated = re.findall(r"(\d+)\s*(?:of|/)\s*(\d+)\s+regression tests", text,
+                        re.I)
+    bad_n = [f"{a}/{b}" for a, b in stated if int(b) != n_tests]
+    chk("R33", "stated regression-test count matches the suite",
+        f"{n_tests}", "; ".join(bad_n) if bad_n else f"{n_tests}",
+        not bad_n, f"{len(stated)} mention(s); suite has {n_tests} tests")
+
     # 11. output -------------------------------------------------------------
     out = ROOT / "experiment" / "validation" / "report_verification.csv"
     with out.open("w", newline="", encoding="utf-8") as f:

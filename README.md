@@ -31,7 +31,7 @@
 | 제출 점검 | **13 / 13 PASS** | `experiment/validation/submission_check.csv` |
 | 파이프라인 재현성 | **29 / 29 값 일치** | `experiment/validation/reproducibility_check.csv` |
 | 보고서 재현성 | 9·10절 재생성, 판정 100% 일치 | `experiment/validation/report_reproducibility.csv` |
-| 회귀 테스트 | **56 passed** | `tests/test_evidence_integrity.py`, `tests/test_r04_evidence.py` |
+| 회귀 테스트 | **78 passed** | `tests/test_evidence_integrity.py`, `tests/test_r04_evidence.py`, `tests/test_molecular_evidence.py` |
 
 INFO 1건은 D13 — 외부에서 내려받은 PubMed 초록 본문에 들어 있는 자격증명 형태
 문자열을 보고하는 정보성 검사다. PASS로 집계하지 않는다.
@@ -106,7 +106,7 @@ H6은 **가설이 예상한 방향과 반대**의 실측 결과다. 근거는 `d
 
 ```
 python experiment/analysis/phase13_validate.py   # 21 PASS / 1 INFO / 0 FAIL
-pytest tests/ -v                                  # 56 passed
+pytest tests/ -v                                  # 78 passed
 ```
 
 ---
@@ -135,14 +135,22 @@ python experiment/analysis/phase13_validate.py
 
 # R04 보완: 이미 공표된 상호작용의 근거 출처 추적 (사후 탐색적, 네트워크 불필요)
 python experiment/analysis/r04_safety_evidence_analysis.py
+python scripts/phase16_collect_molecular_gaps.py      # 네트워크 필요
+python experiment/analysis/phase16_molecular_mechanism.py
+python experiment/analysis/phase16_requirement_audit.py
 
 python scripts/phase14_build_evidence_package.py
 ```
 
 `r04_safety_evidence_analysis.py`는 **공식 라벨이 이미 기재한** 상호작용
 9종에 대해 근거를 어느 출처까지 추적할 수 있는지만 측정한다.
-새 조합을 제안하거나 위해성을 순위화하지 않으며,
-`tests/test_r04_evidence.py`가 이를 검사한다.
+
+`phase16_*`은 공식 요구사항 3번에 답한다. 약물 대사 축(문서화된 효소)과
+신경계 축의 분자 근거를 식별자 기준으로 연결하고, **5개 수준에서 공통 노드 수**를
+센다. 구조적 네 수준의 결과는 **0**이며, 이는 결측이 아니라 관측된 반례다.
+
+어느 분석도 **새 조합을 제안하거나 위해성을 순위화하지 않는다.**
+`tests/test_r04_evidence.py`와 `tests/test_molecular_evidence.py`가 이를 검사한다.
 
 ### 3. 최종 보고서 생성 및 검증 (Phase 14)
 
@@ -162,7 +170,7 @@ python report/verify_report.py           # 31개 검증 (쪽수·본문 11pt 실
 python scripts/verify_reproducibility.py  # 파이프라인 재실행 후 32개 값 대조
 python scripts/sanitize_paths.py          # 문서의 로컬 절대경로 치환
 python scripts/check_submission.py        # 제출 점검 13개
-pytest tests/ -q                          # 56 passed
+pytest tests/ -q                          # 78 passed
 ```
 
 수집과 분석이 분리되어 있어 Phase 6~13은 오프라인에서 재실행된다.
@@ -206,7 +214,7 @@ FAERS 보고 건수는 **발생률이 아니다**. Open Targets의 association s
 
 | ID | 내용 | 확인 필요 대상 |
 |---|---|---|
-| BL-01 | **R04**("최종 조합과 상호작용이 높다고 본 이유") 해석 — 안전 범위와 충돌. 이미 공표된 상호작용의 **근거 출처 추적**으로 대안 분석을 수행했다(`docs/r04_requirement_assessment.md`). 상태는 `ALTERNATIVE_ANALYSIS_COMPLETED — INSTRUCTOR_APPROVAL_PENDING`이며 **충족 처리하지 않았다** | **교수님** |
+| BL-01 | **자체 확장 목표 R04**("최종 조합과 상호작용이 높다고 본 이유") 해석 — 안전 범위와 충돌. 이미 공표된 상호작용의 **근거 출처 추적**으로 대안 분석을 수행했다(`docs/r04_requirement_assessment.md`). 상태는 `ALTERNATIVE_ANALYSIS_COMPLETED — INSTRUCTOR_APPROVAL_PENDING`이며 **충족 처리하지 않았다**. 다만 교수님 예제가 정의한 **공식 요구사항 3번**(P03, 대사·신경계 분자 근거의 공통 노드 분석)은 Phase 16에서 **충족**했다. 두 판정은 서로의 근거가 아니다 | **교수님** |
 | BL-08 | 일부 DB 라이선스 (KEGG 재배포 제한, ClinPGx 비상업 조건) | 기록 완료, 공개 범위 준수 중 |
 | ~~BL-02~~ | ~~Solar Pro4 접근성~~ → **해소**: `upstage/solar-pro4`로 본문 전량 생성, 실행 기록 `docs/report_generation_runs.csv` | — |
 | ~~BL-05~~ | ~~GitHub 원격 저장소 생성 및 push~~ → **해소**: `github.com/gayom11/datamining_kgy`에 push 완료 | — |

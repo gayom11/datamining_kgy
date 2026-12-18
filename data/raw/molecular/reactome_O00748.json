@@ -1,0 +1,41 @@
+[
+ {
+  "dbId": 211945,
+  "displayName": "Phase I - Functionalization of compounds",
+  "stId": "R-HSA-211945",
+  "stIdVersion": "R-HSA-211945.8",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 5,
+  "name": [
+   "Phase I - Functionalization of compounds"
+  ],
+  "releaseDate": "2008-06-30",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2023-09-13",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 9749641,
+  "displayName": "Aspirin ADME",
+  "stId": "R-HSA-9749641",
+  "stIdVersion": "R-HSA-9749641.4",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Aspirin ADME"
+  ],
+  "releaseDate": "2021-12-08",
+  "speciesName": "Homo sapiens",
+  "doi": "10.3180/R-HSA-9749641.1",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2022-04-07",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ }
+]

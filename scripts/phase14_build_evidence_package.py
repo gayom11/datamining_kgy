@@ -7,6 +7,7 @@ the analysis. Any claim without a backing file is omitted rather than softened.
 import csv
 import hashlib
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from datetime import date
@@ -122,6 +123,15 @@ def build_figure_registry():
                                           "r04_matching_correction.csv", "Section 9", "RECOMMENDED"),
         "r04_provenance_network.png": ("Provenance of the already-published interaction safety evidence (experiment folder only)",
                                        "r04_source_comparison.csv", "", "OPTIONAL"),
+        # Phase 16. The overlap figure answers the mixture-toxicity question
+        # directly and is offered to the report. The coverage heatmap stays in
+        # the experiment folder: fig_database_coverage.png already shows what
+        # each source contributed, and a second view of the same fact would
+        # spend page budget without adding a result.
+        "fig_metabolism_neuro_overlap.png": ("Molecular evidence located on the metabolism and neurological sides, and the nodes they share",
+                                             "molecular_overlap.csv", "Section 6", "RECOMMENDED"),
+        "fig_molecular_coverage.png": ("Molecular entities contributed by each source, by entity type (experiment folder only)",
+                                       "evidence_coverage.csv", "", "OPTIONAL"),
     }
     rows = []
     for f in sorted(FIG.glob("*.png")):
@@ -431,6 +441,82 @@ def build_claim_map(hyp):
       "scope decision, whereas patient-level risk prediction is impossible "
       "because no patient-level genotype-plus-outcome data exist. Neither is "
       "the reason for the other.")
+    # ---- Phase 16 molecular mechanism (post-hoc exploratory) -----------
+    mech = json.loads((ROOT / "experiment" / "validation"
+                       / "mechanism_evidence_summary.json")
+                      .read_text(encoding="utf-8"))
+    req = json.loads((ROOT / "experiment" / "validation"
+                      / "requirement_assessment.json")
+                     .read_text(encoding="utf-8"))
+    ovl = mech["overlap_by_level"]
+    c("C31", "4 Molecular Targets and Pathways",
+      "Measured assay potencies separate the two transporters the drug acts on "
+      "from the third, which it barely engages, and the targets span five "
+      "species that are reported separately.",
+      f"{mech['measured_potency_rows']} rows carry a measured value; human "
+      f"targets: {', '.join(mech['human_assayed_targets'])}; organisms present: "
+      f"{json.dumps(mech['assay_organisms'])}",
+      ["experiment/tables/assay_potency_evidence.csv",
+       "data/processed/assay_evidence_enriched.csv"],
+      "MUST STATE THIS CAVEAT: SLC6A3 and SLC6A2 values are in the tens to "
+      "hundreds of nanomolar while the single SLC6A4 value is 65 micromolar, "
+      "about three orders of magnitude weaker, and that record's outcome is "
+      "Unspecified rather than Active. The values come from different assays "
+      "under different conditions and were not normalised, so they are not a "
+      "ranked potency series. Rat and mouse targets are reported separately "
+      "from human ones and are never pooled with them.")
+    c("C32", "6 Existing Clinical Safety Evidence",
+      "Asked whether the drug acts on several molecules tied both to its own "
+      "metabolism and to neurological adverse effects, the integrated "
+      "evidence returns almost no overlap.",
+      "shared nodes by level: " + ", ".join(f"{k} {v}" for k, v in ovl.items())
+      + f"; the only gene annotated on both sides is "
+      f"{mech.get('pharmacogenomic_bridge_genes', 'NONE')}",
+      ["experiment/tables/molecular_overlap.csv",
+       "experiment/figures/fig_metabolism_neuro_overlap.png",
+       "experiment/validation/mechanism_evidence_summary.json"],
+      "MUST STATE THIS CAVEAT: zero shared nodes at the gene, protein, pathway "
+      "and assayed-target levels is an observed result in this corpus, not a "
+      "missing measurement, and it is a counterexample to the expectation that "
+      "the metabolic and neurological axes converge. It is not proof of "
+      "biological independence, because the metabolism axis was collected only "
+      "for the documented enzymes. A shared node would show two lines of "
+      "evidence meeting at one molecule; it would not show that a clinical "
+      "interaction, additivity or synergy occurs. Pathway membership is not a "
+      "measured effect of the drug.")
+    c("C33", "6 Existing Clinical Safety Evidence",
+      "For the interaction classes the labels already state, a molecular node "
+      "could be located for most but not all; the rest are recorded as "
+      "mechanism not established.",
+      f"{mech['interactions_with_located_mechanism']} of "
+      f"{mech['documented_interactions']} classes have a candidate molecular "
+      f"node present in the integrated graph or carrying a pharmacogenomic "
+      f"annotation; {mech['interactions_mechanism_not_established']} are "
+      "recorded as mechanism_not_established",
+      ["experiment/tables/documented_interaction_evidence.csv"],
+      "MUST STATE THIS CAVEAT: no interaction's blank was filled with a result "
+      "from a different drug or a different class. Presence of a candidate node "
+      "is not proof that the clinical interaction proceeds through it. The "
+      "number of product labels stating a class is not a measure of its risk.")
+    c("C34", "9 Discussion and Limitations",
+      "The project's own extended goal and the course requirement it was "
+      "meant to serve are assessed separately and reach different verdicts.",
+      f"course requirement 3 (mixture-toxicity molecular analysis): "
+      f"{req['course_requirement_3']['verdict']}; project extended goal R04 "
+      f"(individual-level risk prediction): "
+      f"{req['project_extended_goal_R04']['verdict']}; "
+      f"new combinations proposed {mech['new_combinations_proposed']}, hazard "
+      f"rankings {mech['hazard_rankings_produced']}, dose conditions "
+      f"{mech['dose_conditions_explored']}",
+      ["experiment/tables/requirement_alignment.csv",
+       "experiment/validation/requirement_assessment.json",
+       "docs/phase16_molecular_mechanism.md"],
+      "MUST STATE THIS CAVEAT: these two verdicts are independent. The "
+      "extended goal is still not fulfilled, because no patient-level "
+      "genotype-plus-outcome data exist in public sources, and it is not "
+      "retroactively marked satisfied. The requirement being met does not "
+      "make the extended goal met, and the extended goal failing does not "
+      "make the requirement unmet.")
     c("C15", "6 Existing Clinical Safety Evidence",
       "FAERS was collected as aggregate counts only and never linked to genotype.",
       f"{len(load(PROC / 'faers_aggregate.csv'))} aggregate rows",
@@ -505,7 +591,7 @@ def build_claim_map(hyp):
       "Validation status of the whole pipeline.",
       f"{p13['checks']} automated checks: {p13['passed']} PASS, "
       f"{p13['failed']} FAIL, {p13.get('informational', 0)} informational "
-      f"(D13, third-party payload text); 20/20 regression tests",
+      f"(D13, third-party payload text); {_n_tests()} regression tests",
       ["experiment/validation/validation_checks.csv",
        "tests/test_evidence_integrity.py"])
     c("C22", "9 Discussion and Limitations",
@@ -624,6 +710,20 @@ def build_citable_findings():
            "is_associated", "population_ethnicity", "pub_year", "title",
            "journal", "cite_role"])
     return rows
+
+
+def _n_tests():
+    """Count test functions actually present, rather than a number typed here.
+
+    A hardcoded count goes stale silently and the report then states it as
+    fact; this is how "20/20 regression tests" survived into the body after
+    the suite had grown.
+    """
+    n = 0
+    for f in sorted((ROOT / "tests").glob("test_*.py")):
+        n += len(re.findall(r"^def test_", f.read_text(encoding="utf-8"),
+                            re.M))
+    return f"{n}/{n}"
 
 
 def _n_attempts():

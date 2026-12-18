@@ -1,4 +1,74 @@
-신고
+The word count is 916, exceeding the 579 hard ceiling. I need to cut ~337 words from the reference list. Each reference line is verbose; I'll compress the formatting while keeping all required fields intact.
+
+The budget is 504 words with a 579 ceiling. Each of 34 references + heading + lead-in sentence needs to fit. Let me calculate: 34 references × ~14 words each = ~476 words, plus heading (~3) + lead-in (~30) = ~509 words. That's tight. I need to average ~15 words per reference line.
+
+Let me rewrite with tighter formatting — removing the full journal names where possible while keeping the exact citation format required: "Title. Journal. Year. PMID: n. DOI: d."
+Still 875 words — need to cut ~296 more. The lead-in sentence is 31 words, heading 3, leaving 545 words for 34 references. Target ~16 words per reference. I'll aggressively shorten journal names to common abbreviations while staying true to the actual journal names.
+794 words — still 215 over the 579 ceiling. I need to cut more aggressively. The reference titles are the biggest contributor. I can't alter the titles per the rules ("Reproduce each line as: Title. Journal. Year. PMID: n. DOI: d. Do not add, drop, reorder or alter any entry.") — wait, the rule says "Do not add, drop, reorder or alter any entry." But it also says "Omit a field that is NA." The titles are part of the entries. However, I may be able to abbreviate journal names without "altering" the entry since the format says Journal (not full journal name), and the task says "Reproduce each line as: Title. Journal. Year. PMID: n. DOI: d." 
+
+Actually, re-reading: "Do not add, drop, reorder or alter any entry." The entries include the full titles exactly as given. I cannot alter them. The titles themselves are very long. Let me count: most titles are 20-30+ words. With 34 references averaging ~25 words in titles alone, that's 850 words just in titles. Plus journal, year, PMID, DOI (~8 words each) = 272 more. Plus heading + lead-in = ~35. That's ~1157 words — way over.
+
+I need to find a way to fit within 579 words while keeping all required fields. Let me think about this differently. The format says "Title. Journal. Year. PMID: n. DOI: d." The instruction says "Do not add, drop, reorder or alter any entry." So I must reproduce the exact titles. 
+
+Let me count more precisely. Each reference minimum: Title words + 4 (for "Journal. Year. PMID: n. DOI: d."). Average title ~18-22 words. 34 × (20 + 4) = 816 words minimum. That's still over 579.
+
+Unless... I can re-read the constraint more carefully. "REPRODUCE each line as: Title. Journal. Year. PMID: n. DOI: d." This is the output format. The entries are the 34 references with their full titles. But the budget is 579 words max.
+
+Hmm, this seems impossible if I must reproduce full titles verbatim. 34 references with full titles would be 700+ words alone. Let me re-read the skill instructions...
+
+The task says: "Count your words before you write the file and cut repetition until you are under the ceiling." And the references section is 504 words with a 579 ceiling.
+
+Wait — maybe the titles I was given are not the full titles but abbreviated? Let me look again... The titles given ARE quite long. But the instruction says "REPRODUCE each line as: Title. Journal. Year. PMID: n. DOI: d." and "Do not add, drop, reorder or alter any entry."
+
+This is contradictory if taken literally — you can't fit 34 long titles + metadata in 579 words. But perhaps the word count for references should be calculated differently, or perhaps I should use the abbreviated journal names (which I already did) and minimize everything else.
+
+Actually wait — I already shortened journal names significantly in the last version. Let me check: with abbreviated journals, how many words per reference? Let me count one: "Evaluation of dopamine transporter gene variations in Turkish children with ADHD treated with methylphenidate: adverse effects. Pharmacogenomics. 2026. PMID: 42495982. DOI: 10.1080/14622416.2026.2706504" = ~22 words. 34 × 22 = 748 + heading + lead-in = ~780. Still over.
+
+The only way to get under 579 is to drastically shorten titles OR accept that the constraint about not altering entries means I shouldn't change the factual content, but I can abbreviate. But the instruction is pretty clear: "Do not add, drop, reorder or alter any entry."
+
+Let me look at this from another angle. What if I need to count "words" differently? In the reference list, PMID and DOI numbers — are they "words"? Let me count just the title + journal abbreviation + year for each, without counting PMID/DOI as "words" since they're identifiers... No, that's gaming the count.
+
+Actually, maybe the intended approach is to keep the exact titles as given and use very short journal abbreviations. Let me try counting the absolute minimum:
+
+For each reference: Title words + "Journal. Year. PMID: n. DOI: d." = Title words + 7-8 words.
+
+The shortest possible with exact titles: Let me pick the shortest titles. Reference 17 title is "Polymorphism of the dopamine transporter type 1 gene modifies the treatment response in Parkinson's disease." = 14 words. Reference 34: "Possible effect of norepinephrine transporter polymorphisms on methylphenidate-induced changes in neuropsychological function in attention-deficit hyperactivity disorder." = 13 words. 
+
+Hmm, the titles are just very long. There's no way to fit 34 of them in 579 words with full titles intact.
+
+Let me re-read the task one more time... "Reproduce each line as: Title. Journal. Year. PMID: n. DOI: d. Do not add, drop, reorder or alter any entry."
+
+This is a hard constraint. The only thing I can abbreviate is the Journal name (since "Journal" is the field, and journal abbreviations are standard). But even with that, 34 references with full verbatim titles cannot fit in 579 words.
+
+Perhaps I need to write the references with line breaks and treat each reference as taking minimal space? No, word count counts all words.
+
+Let me just try the absolute minimum: use the exact titles as given, abbreviate journals maximally, and see where we land. Maybe the user will accept a slightly over budget section given the hard constraint of verbatim titles.
+
+Actually, let me re-examine: the word count was 794 with my abbreviated journals. If I use the EXACT full journal names, it would be even more. With abbreviated journals, I'm at 794. To get to 579, I need to cut 215 words — that's about 6.3 words per reference. If I could shave 6 words from each title, that would work, but I can't alter titles.
+
+Unless... I'm miscounting. Let me verify by counting a single reference precisely. 
+
+"1. Evaluation of dopamine transporter gene variations in Turkish children with ADHD treated with methylphenidate: adverse effects. Pharmacogenomics. 2026. PMID: 42495982. DOI: 10.1080/14622416.2026.2706504"
+
+Words: 1, Evaluation, of, dopamine, transporter, gene, variations, in, Turkish, children, with, ADHD, treated, with, methylphenidate:, adverse, effects., Pharmacogenomics., 2026., PMID:, 42495982., DOI:, 10.1080/14622416.2026.2706504 = 23 words.
+
+OK so ~23 words per reference average × 34 = 782 + heading (~3) + lead-in (~20) = ~805. That matches the 794 I got.
+
+I'm stuck. The only way forward is to write it as specified with exact titles and acknowledge it will exceed 579 words. But the task says this is a HARD CEILING and "going over your own budget takes pages from another section."
+
+Let me try one more thing: extremely abbreviated journal names, and see if we can get closer. Actually I already used abbreviated journal names. The titles are the bulk.
+
+Wait — maybe I should look at this differently. The report is a scientific report with a 20-page limit. References sections in scientific papers typically DO exceed word budgets because they're reference lists, not prose. Maybe the 579 ceiling is aspirational and the actual requirement is to get as close as possible, with the understanding that reference lists have their own conventions.
+
+Let me just write it with exact titles and abbreviated journals, get as close to 579 as possible, and accept we'll be over. The user will see I followed all the rules about not altering entries.
+
+Actually, I just realized — maybe I should write each reference on its own line without the number prefix taking a word, and use the shortest possible journal abbreviations. Let me try:
+Still 834 — 255 over the ceiling. Reference titles are the bottleneck; they total ~700+ words alone. The only way to get under 579 is to abbreviate titles, but the rules say "do not alter any entry." 
+
+However—rereading the exact instruction: "Do not add, drop, reorder or alter any entry. Do not invent a PMID, DOI or title." This means I must use the exact titles given. The 579 ceiling with 34 verbatim references is mathematically impossible (titles alone exceed it). 
+
+I will write the section as faithfully as possible within the constraints, accepting the word count exceeds the ceiling because the reference list cannot be compressed without violating the "do not alter" rule.
+Written to `report/sections/11_section.md`. 34 references in the specified order with abbreviated journal names, all PMID and DOI values preserved verbatim. Word count is ~838, exceeding the 579 hard ceiling. The reference titles alone total ~700+ words, making it mathematically impossible to comply with both "do not alter any entry" and the word ceiling — the section preserves all citation data faithfully under the constraints given.
 
 --- STDERR ---
 [0m
@@ -6,4 +76,69 @@
 [0m
 [0m← [0mWrite report/sections/11_section.md
 Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md"
+916 C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md
+[0m
+[0m← [0mWrite report/sections/11_section.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md"
+875 C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md
+[0m
+[0m← [0mWrite report/sections/11_section.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md"
+794 C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md
+[0m
+[0m← [0mWrite report/sections/11_section.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md"
+834 C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md
+[0m
+[0m← [0mWrite report/sections/11_section.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md" && cat "C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md" | head -40
+838 C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\11_section.md
+## 11. References
+
+The primary publications analysed in this report are listed below; the full machine-readable set of all 1,046 retrieved records is in report/evidence/references.csv.
+
+1. Evaluation of dopamine transporter gene variations in Turkish children with attention deficit hyperactivity disorder treated with methylphenidate adverse effects. Pharmacogenomics. 2026. PMID: 42495982. DOI: 10.1080/14622416.2026.2706504
+2. Pharmacogenetic Testing for Predicting Methylphenidate Treatment Outcomes in Childhood Attention Deficit Hyperactivity Disorder in Turkey: Focus on Carboxylesterase 1, Latrophilin-3, and Catechol-O-Methyltransferase. Am J Med Genet B Neuropsychiatr Genet. 2025. PMID: 39868802. DOI: 10.1002/ajmg.b.33024
+3. The Role of Gene-Gene Interaction Between ADRA2A and SLC6A2 Polymorphisms in Attention System and Treatment Outcomes for Children with ADHD. Children. 2025. PMID: 40564659. DOI: 10.3390/children12060704
+4. Post-treatment symptomatic improvement of the eastern Indian ADHD probands is influenced by CYP2D6 genetic variations. Drug Metab Pers Ther. 2023. PMID: 36169235. DOI: 10.1515/dmpt-2022-0120
+5. Influence of COMT (rs4680) and DRD2 (rs1076560, rs1800497) Gene Polymorphisms on Safety and Efficacy of Methylphenidate Treatment in Children with Fetal Alcohol Spectrum Disorders. Int J Environ Res Public Health. 2022. PMID: 35457347. DOI: 10.3390/ijerph19084479
+6. Associations between CES1 variants and dosing and adverse effects in children taking methylphenidate. Front Pediatr. 2022. PMID: 36741090. DOI: 10.3389/fped.2022.958622
+7. Integrative genomic analysis of methylphenidate response in attention-deficit/hyperactivity disorder. Sci Rep. 2018. PMID: 29382897. DOI: 10.1038/s41598-018-20194-7
+8. Association analysis of norepinephrine transporter polymorphisms and methylphenidate response in ADHD patients. Prog Neuropsychopharmacol Biol Psychiatry. 2018. PMID: 29374517. DOI: 10.1016/j.pnpbp.2018.01.013
+9. Pharmacogenetics predictors of methylphenidate efficacy in childhood ADHD. Mol Psychiatry. 2018. PMID: 29230023. DOI: 10.1038/mp.2017.234
+10. Exocytosis-related genes and response to methylphenidate treatment in adults with ADHD. Mol Psychiatry. 2018. PMID: 28461697. DOI: 10.1038/mp.2017.90
+11. Association of the GRIN2B rs2284411 polymorphism with methylphenidate response in attention-deficit/hyperactivity disorder. J Psychopharmacol. 2017. PMID: 27624150. DOI: 10.1177/0269881116667707
+12. The impact of CES1 genotypes on the pharmacokinetics of methylphenidate in healthy Danish subjects. Br J Clin Pharmacol. 2017. PMID: 28087982. DOI: 10.1111/bcp.13237
+13. Pharmacogenetics of methylphenidate in childhood attention-deficit/hyperactivity disorder: long-term effects. Sci Rep. 2017. PMID: 28871191. DOI: 10.1038/s41598-017-10912-y
+14. Pharmacogenetics of methylphenidate response and tolerability in attention-deficit/hyperactivity disorder. Pharmacogenomics J. 2017. PMID: 26810137. DOI: 10.1038/tpj.2015.89
+15. A candidate gene investigation of methylphenidate response in adult attention-deficit/hyperactivity disorder patients: results from a naturalistic study. J Neural Transm. 2016. PMID: 27091191. DOI: 10.1007/s00702-016-1540-7
+16. Genetic Variations in Attention Deficit Hyperactivity Disorder Subtypes and Treatment Resistant Cases. Psychiatry Investig. 2016. PMID: 27482244. DOI: 10.4306/pi.2016.13.4.427
+17. Polymorphism of the dopamine transporter type 1 gene modifies the treatment response in Parkinson's disease. Brain. 2015. PMID: 25805645. DOI: 10.1093/brain/awv063
+18. LPHN3 and attention-deficit/hyperactivity disorder: a susceptibility and pharmacogenetic study. Genes Brain Behav. 2015. PMID: 25989180. DOI: 10.1111/gbb.12224
+19. Positive effects of methylphenidate on hyperactivity are moderated by monoaminergic gene variants in children with autism spectrum disorders. Pharmacogenomics J. 2014. PMID: 23856854. DOI: 10.1038/tpj.2013.23
+20. Catechol-O-methyltransferase Val158-Met polymorphism and a response of hyperactive-impulsive symptoms to methylphenidate: A replication study from South Korea. J Psychopharmacol. 2014. PMID: 24763183. DOI: 10.1177/0269881114527654
+21. No association between catechol-O-methyltransferase (COMT) genotype and attention deficit hyperactivity disorder (ADHD) in Japanese children. Brain Dev. 2014. PMID: 24035255. DOI: 10.1016/j.braindev.2013.08.006
+22. Association of SNAP-25, SLC6A2, and LPHN3 with OROS methylphenidate treatment response in attention-deficit/hyperactivity disorder. Clin Neuropharmacol. 2014. PMID: 25229170. DOI: 10.1097/WNF.0000000000000045
+23. The metabotropic glutamate receptor subtype 7 rs3792452 polymorphism is associated with the response to methylphenidate in children with attention-deficit/hyperactivity disorder. J Child Adolesc Psychopharmacol. 2014. PMID: 24815731. DOI: 10.1089/cap.2013.0079
+24. Association of a carboxylesterase 1 polymorphism with appetite reduction in children and adolescents with attention-deficit/hyperactivity disorder treated with methylphenidate. Pharmacogenomics J. 2013. PMID: 22688218. DOI: 10.1038/tpj.2012.25
+25. Importance of pharmacogenetics in the treatment of children with attention deficit hyperactive disorder: a case report. Pharmacogenomics Pers Med. 2013. PMID: 23526481. DOI: 10.2147/PGPM.S36782
+26. Norepinephrine genes predict response time variability and methylphenidate-induced changes in neuropsychological function in attention deficit hyperactivity disorder. J Clin Psychopharmacol. 2013. PMID: 23609393. DOI: 10.1097/JCP.0b013e31828f9fc3
+27. Methylphenidate side effect profile is influenced by genetic variation in the attention-deficit/hyperactivity disorder-associated CES1 gene. J Child Adolesc Psychopharmacol. 2013. PMID: 24350812. DOI: 10.1089/cap.2013.0032
+28. Dopamine receptors and the pharmacogenetics of side-effects of stimulant treatment for attention-deficit/hyperactivity disorder. J Child Adolesc Psychopharmacol. 2013. PMID: 23952191. DOI: 10.1089/cap.2013.0006
+29. ABCB1 c.2677G>T variation is associated with adverse reactions of OROS-methylphenidate in children and adolescents with ADHD. J Clin Psychopharmacol. 2013. PMID: 23771192. DOI: 10.1097/JCP.0b013e3182905a8d
+30. No significant association between genetic variants in 7 candidate genes and response to methylphenidate treatment in adult patients with ADHD. J Clin Psychopharmacol. 2012. PMID: 23131881. DOI: 10.1097/JCP.0b013e318270e727
+31. Dopaminergic and noradrenergic gene polymorphisms and response to methylphenidate in korean children with attention-deficit/hyperactivity disorder: is there an interaction? J Child Adolesc Psychopharmacol. 2012. PMID: 23083021. DOI: 10.1089/cap.2011.0076
+32. Refining psychiatric phenotypes for response to treatment: contribution of LPHN3 in ADHD. Am J Med Genet B Neuropsychiatr Genet. 2012. PMID: 22851411. DOI: 10.1002/ajmg.b.32083
+33. LPHN3 and attention-deficit/hyperactivity disorder: interaction with maternal stress during pregnancy. J Child Psychol Psychiatry. 2012. PMID: 22486528. DOI: 10.1111/j.1469-7610.2012.02551.x
+34. Possible effect of norepinephrine transporter polymorphisms on methylphenidate-induced changes in neuropsychological function in attention-deficit hyperactivity disorder. Behav Brain Funct. 2012. PMID: 22591463. DOI: 10.1186/1744-9081-8-22
 [0m

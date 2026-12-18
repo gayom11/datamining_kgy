@@ -1,7 +1,7 @@
 You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
 
 SECTION 6: Existing Clinical Safety Evidence
-LENGTH: 840 words, and a HARD CEILING of 965 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
+LENGTH: 924 words, and a HARD CEILING of 1062 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
 LANGUAGE: English. Plain declarative prose. No clinical recommendations.
 
 WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
@@ -26,6 +26,12 @@ Do not write any other file. Do not modify any existing file.
 - [C27] Label emphasis and literature traceability are not proportional: the strongest label statement has the thinnest located literature.
     VALUE: MAO inhibitor is stated by all 12 products and sits in CONTRAINDICATIONS, yet 1 primary publication matched at title level; anticonvulsant is stated by 1 product and matched 37
     (qualify this in your own words, never copy this line's wording or any label: Title-level matching within a query-bounded corpus. A label cites submission data and post-marketing reports that this literature search does not index, so the comparison is about this corpus only.)
+- [C32] Asked whether the drug acts on several molecules tied both to its own metabolism and to neurological adverse effects, the integrated evidence returns almost no overlap.
+    VALUE: shared nodes by level: gene 0, protein 0, pathway 0, assayed target 0, pharmacogenomic phenotype 1; the only gene annotated on both sides is CYP2D6
+    (qualify this in your own words, never copy this line's wording or any label: MUST STATE THIS CAVEAT: zero shared nodes at the gene, protein, pathway and assayed-target levels is an observed result in this corpus, not a missing measurement, and it is a counterexample to the expectation that the metabolic and neurological axes converge. It is not proof of biological independence, because the metabolism axis was collected only for the documented enzymes. A shared node would show two lines of evidence meeting at one molecule; it would not show that a clinical interaction, additivity or synergy occurs. Pathway membership is not a measured effect of the drug.)
+- [C33] For the interaction classes the labels already state, a molecular node could be located for most but not all; the rest are recorded as mechanism not established.
+    VALUE: 7 of 9 classes have a candidate molecular node present in the integrated graph or carrying a pharmacogenomic annotation; 2 are recorded as mechanism_not_established
+    (qualify this in your own words, never copy this line's wording or any label: MUST STATE THIS CAVEAT: no interaction's blank was filled with a result from a different drug or a different class. Presence of a candidate node is not proof that the clinical interaction proceeds through it. The number of product labels stating a class is not a measure of its risk.)
 - [C15] FAERS was collected as aggregate counts only and never linked to genotype.
     VALUE: 58 aggregate rows
     (qualify this in your own words, never copy this line's wording or any label: Report counts are not incidence rates: no denominator, reporting bias, possible duplicate reports.)
@@ -34,6 +40,11 @@ Do not write any other file. Do not modify any existing file.
 A supplementary analysis traced where the interaction safety statements that official labels ALREADY make can be sourced. It is POST-HOC EXPLORATORY: it is not one of the six pre-declared hypotheses, it has no pre-declared threshold, and it must never be written as a confirmatory result or given a verdict word.
 Section 6 owns the RESULT: how many interaction classes the labels state, how many reach a primary publication, how unevenly the labels themselves cover those classes, and that label emphasis does not track literature traceability. Use claims C25, C26 and C27. Counts of sources located are NOT a risk, hazard or severity measure.
 What the supplement did NOT do, and what the report must not suggest it did: propose a drug combination, rank or score combinations by hazard, explore dose or administration conditions, or link adverse-event reports to genotype at patient level. R04 is recorded as an alternative analysis whose acceptance by the course instructor has NOT been confirmed; it is not recorded as satisfied.
+
+=== THE MOLECULAR MECHANISM SUPPLEMENT (post-hoc exploratory) ===
+A later analysis asked the course's own mixture-toxicity question directly: does the drug act on several molecules tied to its own metabolism or to neurological adverse effects? It is POST-HOC EXPLORATORY, has no pre-declared threshold, and takes no verdict word. It counts SHARED NODES between the two sides. A shared node shows two lines of evidence meeting at one molecule. It does not show that a clinical interaction, additivity or synergy occurs, and pathway membership is not a measured effect of the drug.
+Section 6 owns the OVERLAP RESULT: claims C32 and C33. State plainly that the structural levels share no node and that this is an observed result, not a missing measurement, then give the single gene annotated on both sides and say the co-occurrence of two annotations on one gene is not a measured interaction. Also state how many already-stated interaction classes a molecular node could be located for and that the rest are recorded as mechanism not established, with no blank filled from another drug. Do not repeat section 4's assay values.
+Forbidden readings, which the report must not state or imply: that overlapping genes mean mixture toxicity exists; that shared pathway membership means clinical adverse effects increase; that database association means individual risk is higher; that more connected nodes mean stronger toxicity; that few publications mean an official warning lacks scientific basis; or that a partially known mechanism explains the whole clinical interaction. The number of product labels stating an interaction is not a measure of its risk, and the evidence tiers order traceability, not hazard.
 
 === PUBLICATIONS YOU MAY CITE IN THE TEXT ===
 Cite as (PMID nnnnnnnn) immediately after the sentence it supports. Cite 4-8 of these in this section.
@@ -66,6 +77,7 @@ The assembler replaces each {{table_name}} marker with the real table and a numb
 
 === FIGURES TO REFERENCE IN THE TEXT ===
 - Refer to it as [[fig_clinical_safety_evidence]] on its own line where it belongs. Caption: Label statements versus retrievable primary literature
+- Refer to it as [[fig_metabolism_neuro_overlap]] on its own line where it belongs. Caption: Molecular evidence located on the metabolism and neurological sides, and the nodes they share
 - Refer to it as [[r04_evidence_matrix]] on its own line where it belongs. Caption: Where evidence was located for each interaction class the labels already state
 Write the [[figure_name]] marker on its own line. The assembler replaces it with the actual image and caption.
 

@@ -1,0 +1,231 @@
+{
+ "header": {
+  "type": "esummary",
+  "version": "0.3"
+ },
+ "result": {
+  "uids": [
+   "1066"
+  ],
+  "1066": {
+   "uid": "1066",
+   "name": "CES1",
+   "description": "carboxylesterase 1",
+   "status": "",
+   "currentid": "",
+   "chromosome": "16",
+   "geneticsource": "genomic",
+   "maplocation": "16q12.2",
+   "otheraliases": "ACAT, CE-1, CEH, CES2, HMSE, HMSE1, PCE-1, REH, SES1, TGH, hCE-1",
+   "otherdesignations": "liver carboxylesterase 1|acyl coenzyme A:cholesterol acyltransferase|brain carboxylesterase hBr1|carboxylesterase 1 (monocyte/macrophage serine esterase 1)|carboxylesterase 2 (liver)|cholesteryl ester hydrolase|cocaine carboxylesterase|egasyn|human monocyte/macrophage serine esterase 1|methylumbelliferyl-acetate deacetylase 1|monocyte/macrophage serine esterase|retinyl ester hydrolase|serine esterase 1|triacylglycerol hydrolase",
+   "nomenclaturesymbol": "CES1",
+   "nomenclaturename": "carboxylesterase 1",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "114835"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "16",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55833095,
+     "chrstop": 55802850,
+     "exoncount": 14
+    }
+   ],
+   "geneweight": 16646,
+   "summary": "This gene encodes a member of the carboxylesterase large family. The family members are responsible for the hydrolysis or transesterification of various xenobiotics, such as cocaine and heroin, and endogenous substrates with ester, thioester, or amide bonds. They may participate in fatty acyl and cholesterol ester metabolism, and may play a role in the blood-brain barrier system. This enzyme is the major liver enzyme and functions in liver drug clearance. Mutations of this gene cause carboxylesterase 1 deficiency. Three transcript variants encoding three different isoforms have been found for this gene. [provided by RefSeq, Jun 2010]",
+   "chrsort": "16",
+   "chrstart": 55802850,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55833095,
+     "chrstop": 55802850
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61628093,
+     "chrstop": 61597796
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55833095,
+     "chrstop": 55802850
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61628093,
+     "chrstop": 61597796
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55833095,
+     "chrstop": 55802850
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61628093,
+     "chrstop": 61597796
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55833095,
+     "chrstop": 55802850
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61628093,
+     "chrstop": 61597796
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55833095,
+     "chrstop": 55802850
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61628093,
+     "chrstop": 61597796
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55833095,
+     "chrstop": 55802850
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61628093,
+     "chrstop": 61597796
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000016.9",
+     "chrstart": 55867007,
+     "chrstop": 55836762
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000016.9",
+     "chrstart": 55867007,
+     "chrstop": 55836762
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57000,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000016.9",
+     "chrstart": 55867097,
+     "chrstop": 55836762
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NW_003315945.1",
+     "chrstart": 57134,
+     "chrstop": 26723
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000148.1",
+     "chrstart": 41738636,
+     "chrstop": 41715156
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018927.2",
+     "chrstart": 57273986,
+     "chrstop": 57243690
+    }
+   ]
+  }
+ }
+}

@@ -1,27 +1,23 @@
 ## 4. Biological and Neurological Evidence
 
-### 4.1 Assembled Evidence Network Structure
+The assembled evidence network contains 136 nodes and 198 edges, and every edge carries a source record; the network reports 0 edges without a source. [[fig_evidence_network]]
 
-The integrated evidence network constructed from the collected records comprises 136 nodes and 198 edges, with 0 edges lacking a source record. Every edge in the network is traceable to a source record; none was generated without one. Edge inclusion depended on the presence of a supporting source, so the absence of source-less edges reflects the construction method rather than a claim that the network captures every biologically relevant relationship involving methylphenidate.
+Solid lines represent relations the databases recorded. Dashed lines represent channels the analysis introduced from prediction or text-mining routines. Pathway membership is a record of functional proximity, not a measured effect of the drug, and is not described as causal here.
 
-[[fig_evidence_network]]
+Shared-node counts are descriptive provenance statistics. They are not used to rank combinations by risk. These counts describe where two lines of evidence meet at one molecule; they do not show that a clinical interaction, additivity or synergy occurs.
 
-### 4.2 Edge Classes and Source Attribution
+### 4.1  Network composition
 
-Edges fall into two classes. Edges carrying the class label `OBSERVED` correspond to relations directly recorded by a source database. These include compound–target links, protein–protein interactions, pathway memberships, disease–gene associations, and pharmacogenomic annotations, depending on what each source supplies. Edges in the classes `INFERRED` or `PREDICTED` represent channels proposed by the analysis, such as text-mined relationships or prediction-derived associations. The distinction is retained in reporting: database-recorded relations and analysis-suggested channels are not presented as interchangeable. Pathway membership is recorded as an association, not as a causal relationship, and no edge is interpreted as implying directionality unless the source explicitly supplies it. The absence of a source record on an edge is therefore treated as a schema property, not as evidence that a relationship is absent.
+The network joins the entities collected in earlier phases: compound-anchored targets, disease-anchored genes, pharmacogenomic annotations, assay records, pathways, protein interactions and labelled interaction statements. The 136 nodes and 198 edges are the integrated view of those inputs. Each edge traces to a source record, so the structure is a provenance map rather than a single composite score.
 
-### 4.3 Network as Descriptive Audit, Not Risk Instrument
+### 4.2  Assay evidence for the reported targets
 
-The network structure is intended to describe what the collected evidence records contain and how they are linked by shared entities. It is not used to assign a risk level to any combination or to rank combinations by likelihood of harm. Shared-node counts are descriptive provenance statistics; they indicate which entities appear in more than one database record, but they do not constitute evidence that any particular combination is hazardous. The network therefore functions as an auditable map of what was retrieved, not as a predictive safety instrument. The counts reported here—136 nodes, 198 edges, 0 edges without a source—are descriptive statistics about the assembly and are not used to rank combinations by risk.
+Measured assay potencies separate the two transporters the drug is documented to act on from the third transporter, which it barely engages. Eleven rows in the assay evidence carry a measured value. The human targets in the dataset include CFTR, CGAS, GPX1, GPX4, IFNG, SLC6A2, SLC6A3 and SLC6A4. The target list spans five organisms: Homo sapiens (21 rows), Rattus norvegicus (2), Mus musculus (1), Severe acute respiratory syndrome coronavirus 2 (1) and Chikungunya virus (1). Rat and mouse targets are reported separately from human ones and are never pooled with them.
 
-### 4.4 Scope of Source Attribution and Completeness
+The SLC6A3 and SLC6A2 values fall in the tens to hundreds of nanomolar range. The single SLC6A4 value is 65 micromolar, about three orders of magnitude weaker, and that record's outcome is Unspecified rather than Active. These values come from different assays under different conditions and were not normalised, so they are not a ranked potency series. The species are reported separately and never pooled.
 
-The construction rule—that an edge is carried into the network only when a source record supported it—means every edge is traceable. This is a descriptive property of the assembled network rather than a completeness claim. It does not imply that every biologically relevant relationship for methylphenidate is present in the network, only that every edge it does contain is traceable to a collected source. Completeness with respect to the full biology of the drug is not asserted.
+### 4.3  What the network can and cannot show
 
-### 4.5 Reading the Network Figure
+The network reports what the collected sources carried. It does not extend to a measured clinical outcome. Where a node is present on both a metabolic axis and a neurological axis, that presence is an observed overlap at the molecular level, not a measured interaction in a patient. Where a node is absent on one side, the absence is an observed result in this corpus, not a demonstration that the molecule is uninvolved.
 
-The network is presented in [[fig_evidence_network]] with every edge annotated by its source record. The figure is intended as a provenance map: readers can locate which edges are database-recorded and which are analysis-suggested channels. It is not a diagram of confirmed mechanisms, and no arrow in the figure implies directionality unless the underlying source supplies it.
-
-### 4.6 Limitations of the Evidence Base
-
-This section describes the shape and source attribution of the assembled evidence. It does not draw conclusions about clinical outcomes, individual risk, or the existence of undiscovered interactions, and it does not assess whether the network is clinically complete. The evidence base available to this study holds only evidence levels 3 and 4 in ClinPGx: 47 annotations at level 3 and 3 at level 4. By purpose, the toxicity side carries 4 annotations, all at level 3 and none at level 4, while the efficacy side carries 43 annotations, of which 40 are at level 3 and 3 at level 4. All three level-4 annotations lie on the efficacy side, so the adverse-reaction side holds no level-4 annotation. Equal top evidence levels on the two sides are a property of the corpus, not a separate finding about evidence quality.
+This section reports the measured assay evidence and the evidence network as assembled. It does not draw conclusions about mixture toxicity from shared nodes, and it does not rank nodes by their degree as if degree were a toxicity measure.

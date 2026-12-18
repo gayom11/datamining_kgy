@@ -1,0 +1,13 @@
+target_geneid,gene_symbol,organism,taxid,gene_description,resolution,db_name,record_id,source_url,retrieved
+1080,CFTR,Homo sapiens,9606,CF transmembrane conductance regulator,RESOLVED,NCBI Gene,GeneID:1080,https://www.ncbi.nlm.nih.gov/gene/1080,2026-12-18
+115004,CGAS,Homo sapiens,9606,cyclic GMP-AMP synthase,RESOLVED,NCBI Gene,GeneID:115004,https://www.ncbi.nlm.nih.gov/gene/115004,2026-12-18
+214763,Cgas,Mus musculus,10090,cyclic GMP-AMP synthase,RESOLVED,NCBI Gene,GeneID:214763,https://www.ncbi.nlm.nih.gov/gene/214763,2026-12-18
+24898,Slc6a3,Rattus norvegicus,10116,solute carrier family 6 member 3,RESOLVED,NCBI Gene,GeneID:24898,https://www.ncbi.nlm.nih.gov/gene/24898,2026-12-18
+2876,GPX1,Homo sapiens,9606,glutathione peroxidase 1,RESOLVED,NCBI Gene,GeneID:2876,https://www.ncbi.nlm.nih.gov/gene/2876,2026-12-18
+2879,GPX4,Homo sapiens,9606,glutathione peroxidase 4,RESOLVED,NCBI Gene,GeneID:2879,https://www.ncbi.nlm.nih.gov/gene/2879,2026-12-18
+3458,IFNG,Homo sapiens,9606,interferon gamma,RESOLVED,NCBI Gene,GeneID:3458,https://www.ncbi.nlm.nih.gov/gene/3458,2026-12-18
+43740568,S,Severe acute respiratory syndrome coronavirus 2,2697049,surface glycoprotein,RESOLVED,NCBI Gene,GeneID:43740568,https://www.ncbi.nlm.nih.gov/gene/43740568,2026-12-18
+6530,SLC6A2,Homo sapiens,9606,solute carrier family 6 member 2,RESOLVED,NCBI Gene,GeneID:6530,https://www.ncbi.nlm.nih.gov/gene/6530,2026-12-18
+6531,SLC6A3,Homo sapiens,9606,solute carrier family 6 member 3,RESOLVED,NCBI Gene,GeneID:6531,https://www.ncbi.nlm.nih.gov/gene/6531,2026-12-18
+6532,SLC6A4,Homo sapiens,9606,solute carrier family 6 member 4,RESOLVED,NCBI Gene,GeneID:6532,https://www.ncbi.nlm.nih.gov/gene/6532,2026-12-18
+956309,CHIKVgp1,Chikungunya virus,37124,nonstructural polyprotein,RESOLVED,NCBI Gene,GeneID:956309,https://www.ncbi.nlm.nih.gov/gene/956309,2026-12-18

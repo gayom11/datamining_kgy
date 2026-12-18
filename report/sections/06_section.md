@@ -1,41 +1,39 @@
 ## 6. Existing Clinical Safety Evidence
 
-This section reports two distinct clinical-evidence layers: the structure of the record types that carry adverse-event information, and the extent to which existing label statements can be traced to retrievable primary literature. Neither layer measures risk, severity, or hazard.
+### 6.1 Traceability by Record Type
 
-### 6.1 Publication-traceability by record type
+Instrument traceability is uneven across the record types assembled for this work. Some record types carry no PMID field at all, so a citation could not be recorded for those rows under any circumstance. Three classes fall in this group: Reactome/KEGG pathway records (21 rows), STRING interaction records (260 rows), and openFDA FAERS aggregate records (58 rows). One class has the field present but populated with an empty value in every row: the DailyMed label section, where linked_pmid is empty in all 66 rows. Two classes carry a populated PMID field in most or all rows: PubChem BioAssay, with 158 populated rows out of 274, and ClinPGx, with 197 populated rows out of 197. {{table_pmid_schema_availability}}
 
-Not every record type in the corpus carries a PubMed identifier field, and a zero traceability rate has two different causes that must not be merged. Three record types have no PMID field at all: Reactome/KEGG pathway (21 rows), STRING interaction (260 rows), and openFDA FAERS aggregate (58 rows). A fourth record type, DailyMed label section, has a linked_pmid field but it is empty in all 66 rows. Two record types do carry populated PMIDs: PubChem BioAssay with 158 of 274 rows and ClinPGx with 197 of 197 rows.
+These two zero-publication-traceability situations have different causes. A record type with no PMID field places no role for a citation in the source record; a field that is present but empty in every row reflects a source that supplied no citation. Only the three classes without a PMID field make a zero rate a property of the format. Because the two situations are conflated by a post-hoc metric, that metric is confounded and H6 is NOT_EVALUABLE.
 
-An absent field means there was never a place to record a citation; an empty field means the source supplied none. Only the first three classes make a 0% rate a property of the format. This distinction is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE.
+The FAERS collection was limited to aggregate counts and was never linked to genotype. The 58 aggregate rows are counts of reports, not incidence rates; they lack a denominator, are subject to reporting bias, and may contain duplicate reports.
 
-{{table_pmid_schema_availability}}
+### 6.2 Label Statements and Locatable Primary Literature
 
-### 6.2 Label topics versus retrievable primary literature
-
-Title-level term matching was used to compare label topics against the corpus. Of the matched topics, 9 were DIRECT, 1 was INDIRECT, and 2 were LABEL_ONLY_NO_PRIMARY_IN_CORPUS. Title-level matching is a coarse screen: a label topic may have supporting literature that does not share a title term with the matched query, so absence of a match is not absence of evidence.
-
-{{table_safety_evidence}}
-
-[[fig_clinical_safety_evidence]]
-
-### 6.3 FAERS as aggregate counts
-
-FAERS was collected as aggregate counts only (58 rows) and was never linked to genotype. Report counts are not incidence rates: there is no denominator, reporting bias is expected, and duplicate reports are possible.
-
-### 6.4 Supplementary analysis of label interaction statements
-
-A supplementary analysis traced where the interaction statements that official labels already make can be sourced. It is post-hoc exploratory: it is not one of the six pre-declared hypotheses, it has no pre-declared threshold, and it is not written as a confirmatory result or given a verdict word.
-
-The labels state 9 interaction classes across 12 SPL products. Of these, 7 reach a primary publication in the corpus; 2 reach none (coumarin anticoagulant, gastric pH modulator). The corpus is query-bounded, so a class with no located publication is a limit of this search, not evidence that no literature exists. These are counts of sources located; they are not a measure of risk, severity or hazard, and no combination was proposed, ranked or scored.
+The labels of the twelve SPL products already state nine drug-interaction classes. A supplementary, post-hoc analysis asked where each stated class could be traced to a retrievable primary publication within the assembled corpus. Seven of the nine classes reached a primary publication in the corpus; two did not. The two classes for which no primary publication was located are the coumarin anticoagulant interaction and the gastric pH modulator interaction. Because the corpus is query-bounded, a class with no located publication is a limit of this search, not evidence that no literature exists for that class. These counts describe how many sources were located; they are not a measure of risk, severity, or hazard, and no combination was proposed, ranked, or scored.
 
 {{r04_evidence_summary}}
 
-The official labels themselves do not agree on which interactions to state. Per-product coverage ranges from 2 to 7 of the 9 classes; none of the 12 products state all of them. Only antihypertensive and MAO inhibitor appear in all 12. Coumarin anticoagulant, anticonvulsant, tricyclic/SSRI and gastric pH modulator each appear in exactly 1 product label. This disagreement between source documents is reported as found and was not reconciled or averaged away.
+The labels themselves do not agree on which interaction classes to state. Per-product coverage ranges from 2 to 7 of the 9 classes. None of the 12 products states all of them. Only the antihypertensive interaction and the monoamine oxidase inhibitor interaction appear in all 12 product labels. By contrast, the coumarin anticoagulant, anticonvulsant, tricyclic/SSRI, and gastric pH modulator interactions each appear in exactly 1 product label. This disagreement between source documents is reported as found; it was not reconciled or averaged away.
+
+Label emphasis and literature traceability are not proportional. The interaction class stated by all 12 products, the monoamine oxidase inhibitor interaction, sits in CONTRAINDICATIONS, yet only 1 primary publication matched it at the title level. The anticonvulsant interaction, stated by a single product, matched at the title level 37 times within the corpus. Title-level matching was used; the comparison reflects this corpus only, because official labels may cite submission data and post-marketing reports that this literature search does not index.
+
+[[fig_clinical_safety_evidence]]
+
+{{table_safety_evidence}}
 
 [[r04_evidence_matrix]]
 
-Label emphasis and literature traceability are not proportional. MAO inhibitor is stated by all 12 products and sits in CONTRAINDICATIONS, yet 1 primary publication matched at title level. By contrast, anticonvulsant is stated by 1 product and matched 37. Title-level matching is within a query-bounded corpus, and labels cite submission data and post-marketing reports that this literature search does not index, so this comparison is about this corpus only.
+### 6.3 Molecular Evidence on Metabolic and Neurological Axes
 
-Adverse-reaction pharmacogenomic findings in the corpus include gene-level toxicity associations drawn from several publications that this study located. (PMID 23771192) reported ABCB1 and adverse reactions of OROS-methylphenidate, with significance yes, ancestry unknown, in 2013. (PMID 23952191) reported DRD1 and toxicity, with significance yes and no, a European population, in 2013. (PMID 26810137) reported DRD2 and toxicity, with significance not stated, ancestry unknown, in 2017. (PMID 23856854) reported DRD3 and toxicity, with significance yes, ancestry NA, in 2014. (PMID 23526481) reported CYP2D6 in a Dosage;Toxicity category, with significance not stated, ancestry unknown, in 2013. A 2017 publication on DRD2 is also recorded in the corpus (PMID 26810137). Non-significant findings are also present in the corpus and are retained as counterexamples: (PMID 25229170) reported ADGRL3 with an efficacy phenotype and a no significance in 2014; (PMID 25989180) reported ADGRL3 with an efficacy phenotype and a no significance in 2015; (PMID 28871191) reported ADGRL3 with an efficacy phenotype and a no significance in 2017; (PMID 21103886) reported ADRA2A with an efficacy phenotype and a no significance in 2011; (PMID 23609393) reported ADRA2A with an efficacy phenotype and a no significance in 2013. This section presents only the facts that the verified evidence allows, favouring caution over interpretation under all circumstances, and it declines to draw any clinical conclusions from these scattered signals in any case.
+A later, post-hoc analysis asked whether the drug acts on several molecules tied both to its own metabolism and to neurological adverse effects. The integrated evidence returns almost no overlap between the two sides. At the gene level there are 0 shared nodes; at the protein level 0; at the pathway level 0; at the assayed-target level 0; and at the pharmacogenomic phenotype level 1. The only gene annotated on both sides is CYP2D6.
 
-R04 is NOT recorded as satisfied. Its status is ALTERNATIVE_ANALYSIS_COMPLETED — INSTRUCTOR_APPROVAL_PENDING. The supplementary analysis located sources for statements that labels already make; it did not propose a drug combination, rank or score combinations by hazard, explore dose or administration conditions, or link adverse-event reports to genotype at patient level.
+Zero shared nodes at the gene, protein, pathway, and assayed-target levels is an observed result in this corpus, not a missing measurement. This result is a counterexample to the expectation that the metabolic and neurological axes converge. It is not proof of biological independence, because the metabolism axis was collected only for the documented enzymes. A shared node would show two lines of evidence meeting at one molecule; it would not show that a clinical interaction, additivity, or synergy occurs. Pathway membership is not a measured effect of the drug.
+
+[[fig_metabolism_neuro_overlap]]
+
+For the interaction classes that the labels already state, a molecular node could be located for most but not all of them. Seven of nine classes have a candidate molecular node present in the integrated graph or carrying a pharmacogenomic annotation. The remaining two classes are recorded as mechanism_not_established. No interaction's blank was filled with a result from a different drug or a different class. Presence of a candidate node is not proof that the clinical interaction proceeds through it, and the number of product labels stating a class is not a measure of its risk.
+
+### 6.4 Literature Context in the Assembled Corpus
+
+The assembled adverse-reaction records include several pharmacogenomic annotations with a stated Toxicity or Dosage;Toxicity category. CYP2D6 appears with category Dosage;Toxicity and significance not stated (PMID 23526481). ABCB1 is annotated with category Toxicity and significance yes (PMID 23771192). DRD1 carries a Toxicity annotation with significance yes in a report drawn from European ancestry (PMID 23952191), and DRD2 is annotated with category Toxicity with significance not stated (PMID 26810137). DRD3 is annotated with category Toxicity and significance yes (PMID 23856854). Non-significant results are present in the corpus as well: ADGRL3 is annotated with category Efficacy and significance no in reports from 2014 through 2018 (PMID 25229170, PMID 25989180, PMID 28871191, PMID 29230023), and ADRA2A is annotated with category Efficacy and significance no in reports spanning 2007 through 2016 (PMID 17283289, PMID 21103886, PMID 23609393, PMID 27091191, PMID 27482244). A further Efficacy annotation with significance no is recorded for ALDH1L1 (PMID 29382897). None of these entries is described beyond the gene, phenotype category, stated significance, ancestry, and year listed here.

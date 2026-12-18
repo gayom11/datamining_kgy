@@ -32,23 +32,23 @@ SEC.mkdir(parents=True, exist_ok=True)
 OPENCODE = Path(os.environ.get("OPENCODE_BIN",
                                Path.home() / ".opencode" / "bin" / "opencode.exe"))
 MODEL = "upstage/solar-pro4"
-CALL_TIMEOUT = 900
+CALL_TIMEOUT = 1800
 
 SECTIONS = [
     (1, "Abstract and Introduction", "1 Abstract and Introduction", 1.2),
-    (2, "Database Collection", "2 Database Collection", 1.6),
+    (2, "Database Collection", "2 Database Collection", 1.3),
     (3, "Cross-Database Integration", "3 Cross-Database Integration", 1.5),
     (4, "Biological and Neurological Evidence",
-     "4 Biological and Neurological Evidence", 1.5),
+     "4 Biological and Neurological Evidence", 1.6),
     (5, "Pharmacogenomic Evidence Analysis",
-     "5 Pharmacogenomic Evidence Analysis", 2.2),
+     "5 Pharmacogenomic Evidence Analysis", 1.9),
     (6, "Existing Clinical Safety Evidence",
-     "6 Existing Clinical Safety Evidence", 2.0),
+     "6 Existing Clinical Safety Evidence", 2.2),
     (7, "Psychiatric Relevance and Interindividual Variability",
      "7 Psychiatric Relevance and Interindividual Variability", 1.8),
     (8, "Attempts, Errors and Improvements",
      "8 Attempts, Errors and Improvements", 0.8),
-    (9, "Discussion and Limitations", "9 Discussion and Limitations", 1.8),
+    (9, "Discussion and Limitations", "9 Discussion and Limitations", 1.5),
     (10, "Conclusion", "10 Conclusion", 0.4),
     (11, "References", "11 References", 1.2),
 ]
@@ -163,6 +163,62 @@ def build_prompt(num, title, section_key, pages):
             "level. R04 is recorded as an alternative analysis whose "
             "acceptance by the course instructor has NOT been confirmed; it "
             "is not recorded as satisfied.")
+
+    if num in (4, 6, 9):
+        lines.append("")
+        lines.append("=== THE MOLECULAR MECHANISM SUPPLEMENT (post-hoc "
+                     "exploratory) ===")
+        lines.append(
+            "A later analysis asked the course's own mixture-toxicity "
+            "question directly: does the drug act on several molecules tied "
+            "to its own metabolism or to neurological adverse effects? It is "
+            "POST-HOC EXPLORATORY, has no pre-declared threshold, and takes "
+            "no verdict word. It counts SHARED NODES between the two sides. "
+            "A shared node shows two lines of evidence meeting at one "
+            "molecule. It does not show that a clinical interaction, "
+            "additivity or synergy occurs, and pathway membership is not a "
+            "measured effect of the drug.")
+        if num == 4:
+            lines.append(
+                "Section 4 owns the MEASURED ASSAY EVIDENCE: claim C31. The "
+                "two transporters with nanomolar values and the third with a "
+                "value about three orders of magnitude weaker, plus the fact "
+                "that the assay targets span several species which are "
+                "reported separately and never pooled. The values come from "
+                "different assays under different conditions and are not a "
+                "ranked potency series. Do not discuss overlap here.")
+        elif num == 6:
+            lines.append(
+                "Section 6 owns the OVERLAP RESULT: claims C32 and C33. State "
+                "plainly that the structural levels share no node and that "
+                "this is an observed result, not a missing measurement, then "
+                "give the single gene annotated on both sides and say the "
+                "co-occurrence of two annotations on one gene is not a "
+                "measured interaction. Also state how many already-stated "
+                "interaction classes a molecular node could be located for "
+                "and that the rest are recorded as mechanism not established, "
+                "with no blank filled from another drug. Do not repeat "
+                "section 4's assay values.")
+        else:
+            lines.append(
+                "Section 9 owns the REQUIREMENT SEPARATION: claim C34. The "
+                "course requirement and the project's own extended goal are "
+                "assessed separately and reach different verdicts; neither "
+                "verdict is the reason for the other, and the extended goal "
+                "is still not fulfilled. Say once, not repeatedly, that no "
+                "patient-level genotype-plus-outcome data exist. Do not "
+                "restate section 6's overlap counts.")
+        lines.append(
+            "Forbidden readings, which the report must not state or imply: "
+            "that overlapping genes mean mixture toxicity exists; that shared "
+            "pathway membership means clinical adverse effects increase; that "
+            "database association means individual risk is higher; that more "
+            "connected nodes mean stronger toxicity; that few publications "
+            "mean an official warning lacks scientific basis; or that a "
+            "partially known mechanism explains the whole clinical "
+            "interaction. The number of product labels stating an interaction "
+            "is not a measure of its risk, and the evidence tiers order "
+            "traceability, not hazard.")
     if num in (9, 10):
         from collections import Counter as _C
         tally = _C(h["verdict"] for h in hyp)
@@ -412,8 +468,12 @@ def generate(num, title, key, pages, log):
     t0 = time.time()
     try:
         r = subprocess.run(
-            [str(OPENCODE), "run", "-m", MODEL, "--auto",
-             "--dir", str(ROOT), prompt],
+            # No --auto/--dir. With a long section prompt that combination
+            # stalls: the process produces no output at all and is killed by
+            # CALL_TIMEOUT, while the same prompt without those flags returns
+            # in a couple of minutes and the model still reads and writes
+            # files. cwd is already ROOT, so --dir added nothing (A-056).
+            [str(OPENCODE), "run", "-m", MODEL, prompt],
             capture_output=True, text=True, encoding="utf-8", errors="replace",
             timeout=CALL_TIMEOUT, cwd=str(ROOT))
         rc, out, err = r.returncode, r.stdout or "", r.stderr or ""
@@ -563,7 +623,7 @@ def assemble():
     # 12 silently dropped one of the 13 databases from the coverage table and
     # 7 of the 19 H5 strata. The limit now clears every table in use, so no
     # row disappears without the caption saying so.
-    MAX_TABLE_ROWS = 20
+    MAX_TABLE_ROWS = 50
     # Columns carrying long prose are omitted rather than cut mid-word; the
     # prose belongs in the body, and the caption names the file that has it.
     VERBOSE_COLUMNS = {"note", "interpretation", "interpretation_note",
@@ -592,7 +652,7 @@ def assemble():
     # Figure R01 and the body's own numbers already carry, so it is the one
     # that gives way. Declared here so the omission is visible in the build
     # log rather than being a marker that silently matched nothing.
-    EXPERIMENT_ONLY = {"r04_robustness_comparison"}
+    EXPERIMENT_ONLY = {"r04_robustness_comparison", "fig_molecular_coverage"}
     held_back = []
 
     def emit_table(key):

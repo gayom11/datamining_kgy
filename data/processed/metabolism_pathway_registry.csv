@@ -1,0 +1,13 @@
+gene_symbol,uniprot_acc,pathway_id,pathway_name,lookup_status,db_name,record_id,source_url,retrieved
+CES1,P23141,R-HSA-2022377,Metabolism of Angiotensinogen to Angiotensins,RESOLVED,Reactome,R-HSA-2022377,https://reactome.org/content/detail/R-HSA-2022377,2026-12-18
+CES1,P23141,R-HSA-211945,Phase I - Functionalization of compounds,RESOLVED,Reactome,R-HSA-211945,https://reactome.org/content/detail/R-HSA-211945,2026-12-18
+CES1,P23141,R-HSA-5578768,Physiological factors,RESOLVED,Reactome,R-HSA-5578768,https://reactome.org/content/detail/R-HSA-5578768,2026-12-18
+CES1,P23141,R-HSA-9749641,Aspirin ADME,RESOLVED,Reactome,R-HSA-9749641,https://reactome.org/content/detail/R-HSA-9749641,2026-12-18
+CES2,O00748,R-HSA-211945,Phase I - Functionalization of compounds,RESOLVED,Reactome,R-HSA-211945,https://reactome.org/content/detail/R-HSA-211945,2026-12-18
+CES2,O00748,R-HSA-9749641,Aspirin ADME,RESOLVED,Reactome,R-HSA-9749641,https://reactome.org/content/detail/R-HSA-9749641,2026-12-18
+CYP2D6,P10635,R-HSA-211935,Fatty acids,RESOLVED,Reactome,R-HSA-211935,https://reactome.org/content/detail/R-HSA-211935,2026-12-18
+CYP2D6,P10635,R-HSA-211958,Miscellaneous substrates,RESOLVED,Reactome,R-HSA-211958,https://reactome.org/content/detail/R-HSA-211958,2026-12-18
+CYP2D6,P10635,R-HSA-211981,Xenobiotics,RESOLVED,Reactome,R-HSA-211981,https://reactome.org/content/detail/R-HSA-211981,2026-12-18
+CYP2D6,P10635,R-HSA-211999,CYP2E1 reactions,RESOLVED,Reactome,R-HSA-211999,https://reactome.org/content/detail/R-HSA-211999,2026-12-18
+CYP2D6,P10635,R-HSA-9027307,Biosynthesis of maresin-like SPMs,RESOLVED,Reactome,R-HSA-9027307,https://reactome.org/content/detail/R-HSA-9027307,2026-12-18
+CYP2D6,P10635,R-HSA-9749641,Aspirin ADME,RESOLVED,Reactome,R-HSA-9749641,https://reactome.org/content/detail/R-HSA-9749641,2026-12-18

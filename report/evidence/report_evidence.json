@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "project": {
   "title_en": "Multi-Database Integration of Neurological Adverse Reactions, Drug Interaction Evidence, and Pharmacogenomic Safety of Methylphenidate",
   "compound": {
@@ -22,10 +22,10 @@
   "databases_mapping_only": [
    "Ensembl"
   ],
-  "processed_rows": 5667,
+  "processed_rows": 5971,
   "evidence_master_rows": 3886,
-  "figures": 17,
-  "tables": 34,
+  "figures": 19,
+  "tables": 39,
   "references": 1046
  },
  "integration": {
@@ -179,7 +179,7 @@
   "passed": 21,
   "failed": 0,
   "informational": 1,
-  "figures": 17,
+  "figures": 19,
   "verdicts": {
    "H1": "PARTIALLY_SUPPORTED",
    "H2": "SUPPORTED",
@@ -413,6 +413,38 @@
    "caveat": "MUST STATE THIS CAVEAT: R04 as literally worded could be read as asking for a proposed drug combination. Proposing or ranking combinations is outside the declared safety scope, so it was not done, and R04 is NOT recorded as satisfied. Two separate things: R04 was not satisfied by a scope decision, whereas patient-level risk prediction is impossible because no patient-level genotype-plus-outcome data exist. Neither is the reason for the other."
   },
   {
+   "claim_id": "C31",
+   "section": "4 Molecular Targets and Pathways",
+   "claim": "Measured assay potencies separate the two transporters the drug acts on from the third, which it barely engages, and the targets span five species that are reported separately.",
+   "value": "11 rows carry a measured value; human targets: CFTR, CGAS, GPX1, GPX4, IFNG, SLC6A2, SLC6A3, SLC6A4; organisms present: {\"Homo sapiens\": 21, \"Rattus norvegicus\": 2, \"Mus musculus\": 1, \"Severe acute respiratory syndrome coronavirus 2\": 1, \"Chikungunya virus\": 1}",
+   "evidence_files": "experiment/tables/assay_potency_evidence.csv;data/processed/assay_evidence_enriched.csv",
+   "caveat": "MUST STATE THIS CAVEAT: SLC6A3 and SLC6A2 values are in the tens to hundreds of nanomolar while the single SLC6A4 value is 65 micromolar, about three orders of magnitude weaker, and that record's outcome is Unspecified rather than Active. The values come from different assays under different conditions and were not normalised, so they are not a ranked potency series. Rat and mouse targets are reported separately from human ones and are never pooled with them."
+  },
+  {
+   "claim_id": "C32",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "Asked whether the drug acts on several molecules tied both to its own metabolism and to neurological adverse effects, the integrated evidence returns almost no overlap.",
+   "value": "shared nodes by level: gene 0, protein 0, pathway 0, assayed target 0, pharmacogenomic phenotype 1; the only gene annotated on both sides is CYP2D6",
+   "evidence_files": "experiment/tables/molecular_overlap.csv;experiment/figures/fig_metabolism_neuro_overlap.png;experiment/validation/mechanism_evidence_summary.json",
+   "caveat": "MUST STATE THIS CAVEAT: zero shared nodes at the gene, protein, pathway and assayed-target levels is an observed result in this corpus, not a missing measurement, and it is a counterexample to the expectation that the metabolic and neurological axes converge. It is not proof of biological independence, because the metabolism axis was collected only for the documented enzymes. A shared node would show two lines of evidence meeting at one molecule; it would not show that a clinical interaction, additivity or synergy occurs. Pathway membership is not a measured effect of the drug."
+  },
+  {
+   "claim_id": "C33",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "For the interaction classes the labels already state, a molecular node could be located for most but not all; the rest are recorded as mechanism not established.",
+   "value": "7 of 9 classes have a candidate molecular node present in the integrated graph or carrying a pharmacogenomic annotation; 2 are recorded as mechanism_not_established",
+   "evidence_files": "experiment/tables/documented_interaction_evidence.csv",
+   "caveat": "MUST STATE THIS CAVEAT: no interaction's blank was filled with a result from a different drug or a different class. Presence of a candidate node is not proof that the clinical interaction proceeds through it. The number of product labels stating a class is not a measure of its risk."
+  },
+  {
+   "claim_id": "C34",
+   "section": "9 Discussion and Limitations",
+   "claim": "The project's own extended goal and the course requirement it was meant to serve are assessed separately and reach different verdicts.",
+   "value": "course requirement 3 (mixture-toxicity molecular analysis): FULFILLED; project extended goal R04 (individual-level risk prediction): NOT_FULFILLED; new combinations proposed 0, hazard rankings 0, dose conditions 0",
+   "evidence_files": "experiment/tables/requirement_alignment.csv;experiment/validation/requirement_assessment.json;docs/phase16_molecular_mechanism.md",
+   "caveat": "MUST STATE THIS CAVEAT: these two verdicts are independent. The extended goal is still not fulfilled, because no patient-level genotype-plus-outcome data exist in public sources, and it is not retroactively marked satisfied. The requirement being met does not make the extended goal met, and the extended goal failing does not make the requirement unmet."
+  },
+  {
    "claim_id": "C15",
    "section": "6 Existing Clinical Safety Evidence",
    "claim": "FAERS was collected as aggregate counts only and never linked to genotype.",
@@ -464,7 +496,7 @@
    "claim_id": "C20",
    "section": "8 Attempts, Errors and Improvements",
    "claim": "Errors found and corrected during the study, including two that changed a hypothesis verdict.",
-   "value": "51 logged attempts; H3 and H6 verdicts lowered in the final audit",
+   "value": "56 logged attempts; H3 and H6 verdicts lowered in the final audit",
    "evidence_files": "experiment/attempt_log.md;docs/final_scientific_audit.md;docs/decision_log.md",
    "caveat": ""
   },
@@ -480,7 +512,7 @@
    "claim_id": "C21",
    "section": "9 Discussion and Limitations",
    "claim": "Validation status of the whole pipeline.",
-   "value": "22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 20/20 regression tests",
+   "value": "22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 78/78 regression tests",
    "evidence_files": "experiment/validation/validation_checks.csv;tests/test_evidence_integrity.py",
    "caveat": ""
   },

@@ -1,37 +1,19 @@
-The current file is 14 lines and far too short for the 1.5-page budget (~630 words). I'll rewrite it with the proper structure, numbered subsections, and the verified facts.
-Now let me verify the file meets all requirements:
-
-- ~633 words (budget: ~630) ✓
-- Starts with `## 4. Biological and Neurological Evidence` ✓
-- Numbered subsections `### 4.1`–`### 4.6` ✓
-- Uses only verified facts: 136 nodes, 198 edges, 0 edges without source ✓
-- `[[fig_evidence_network]]` on its own line ✓
-- No forbidden phrasings (no "proves", "safe/unsafe", no one DB's stats attributed to another, no ClinPGx rate called "duplication rate", etc.) ✓
-- Caveats stated in own words (network is descriptive, not risk-ranking; path membership is association not causality; no edge implies directionality unless source supplies it; completeness not asserted) ✓
-- No `[C07]` or other bracketed claim IDs in body ✓
-- No instruction sentences ("must not be described as", "never write", etc.) ✓
-- Verdict words not overused (none needed here; section describes evidence, not hypothesis verdicts) ✓
-- No restatement of hypothesis list, no re-narration of database collection outside §2 ✓
-
-The section is written.
 
 --- STDERR ---
 [0m
 > build · solar-pro4
 [0m
-[0m→ [0mRead report/sections/04_section.md
+[0m✱ [0mGlob "skill/evidence-report/SKILL.md"[90m 1 match[0m
 [0m→ [0mRead skill/evidence-report/SKILL.md
+[0m→ [0mRead report/evidence/report_evidence.json
+[0m→ [0mRead report/evidence/claim_evidence_map.csv
+[0m→ [0mRead report/evidence/report_outline.md
+[0m→ [0mRead report/evidence/limitations.md
+[0m→ [0mRead report/evidence/figure_registry.csv
 [0m
 [0m← [0mWrite report/sections/04_section.md
 Wrote file successfully.
 [0m
-[0m$ [0mpowershell -Command "Get-Item 'C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\04_section.md' | Select-Object Name, @{N='Lines';E={(Get-Content $_.FullName).Count}}, @{N='Words';E={(Get-Content $_.FullName -Raw).Split().Count}}, @{N='Chars';E={(Get-Content $_.FullName -Raw).Length}}"
-Name          Lines Words Chars
-----          ----- ----- -----
-04_section.md
-[0m
-[0m$ [0mwc -l -w -c report/sections/04_section.md && echo "---" && cowsay -f default "done" 2>/dev/null; true
-27  633 4189 report/sections/04_section.md
----
-[0m
-[0m→ [0mRead report/sections/04_section.md
+[93m[1m! [0mpermission requested: external_directory (C:\Users\KKY\OneDrive\ -\ 덕성여자대학교\바탕\ 화면\*); auto-rejecting
+[0m✗ [0mcd /c/Users/KKY/OneDrive\ -\ 덕성여자대학교/바탕\ 화면/datamining_kgy && wc -w report/sections/04_section.md failed
+[91m[1mError: [0mThe user rejected permission to use this specific tool call.

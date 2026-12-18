@@ -1,7 +1,7 @@
 You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
 
 SECTION 5: Pharmacogenomic Evidence Analysis
-LENGTH: about 924 words (this section is budgeted at 2.2 pages). Write close to that length; a section far shorter than its budget loses required content.
+LENGTH: 798 words, and a HARD CEILING of 917 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
 LANGUAGE: English. Plain declarative prose. No clinical recommendations.
 
 WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:

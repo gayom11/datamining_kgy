@@ -24,6 +24,29 @@ REQUIRED = [
     "README.md", "AGENTS.md", "PROJECT_PLAN.md", "requirements.txt", ".gitignore",
     "config/project_config.yaml", "config/database_registry.csv",
     "skill/evidence-report/SKILL.md",
+    "skill/evidence-report/references/r04_supplement_notes.md",
+    "scripts/phase16_collect_molecular_gaps.py",
+    "experiment/analysis/phase16_molecular_mechanism.py",
+    "experiment/analysis/phase16_requirement_audit.py",
+    "data/processed/assay_target_registry.csv",
+    "data/processed/assay_evidence_enriched.csv",
+    "data/processed/metabolism_gene_registry.csv",
+    "data/processed/metabolism_protein_registry.csv",
+    "data/processed/metabolism_pathway_registry.csv",
+    "data/integrated/molecular_entity_registry.csv",
+    "data/integrated/molecular_relation_registry.csv",
+    "experiment/tables/molecular_overlap.csv",
+    "experiment/tables/assay_potency_evidence.csv",
+    "experiment/tables/documented_interaction_evidence.csv",
+    "experiment/tables/evidence_coverage.csv",
+    "experiment/tables/requirement_alignment.csv",
+    "experiment/validation/mechanism_evidence_summary.json",
+    "experiment/validation/requirement_assessment.json",
+    "experiment/figures/fig_metabolism_neuro_overlap.png",
+    "experiment/figures/fig_molecular_coverage.png",
+    "docs/phase16_baseline.md",
+    "docs/phase16_molecular_mechanism.md",
+    "tests/test_molecular_evidence.py",
     "report/build_report.py", "report/verify_report.py",
     "report/evidence/report_evidence.json", "report/evidence/claim_evidence_map.csv",
     "report/evidence/hypothesis_summary.csv", "report/evidence/figure_registry.csv",
@@ -85,8 +108,13 @@ def main():
             # docs/example_audit.md inventories the professor's example
             # project, so its paths are relative to that project's root, not
             # to this repository.
-            if (ROOT / ref).exists() or \
-                    (ROOT / "reference" / "professor_example" / ref).exists():
+            # A relative link resolves against the directory of the file it
+            # is written in, not against the repository root. Checking only
+            # the root marks a correct link in a nested document as broken.
+            if ((md.parent / ref).exists()
+                    or (ROOT / ref).exists()
+                    or (ROOT / "reference" / "professor_example"
+                        / ref).exists()):
                 continue
             broken.add(f"{md.name} -> {ref}")
     chk("S04", "no broken file references in documentation", 0,

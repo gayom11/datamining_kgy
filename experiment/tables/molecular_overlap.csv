@@ -1,0 +1,6 @@
+level,metabolism_side,neurological_side,shared_nodes,shared_members,interpretation
+gene,documented metabolising enzymes (n=3),genes with a neurological disease association (n=315),0,NONE,a gene on both sides would be one the drug's metabolism and its neurological associations run through
+protein,metabolising enzyme proteins (n=3),annotated neurological target proteins (n=3),0,NONE,"protein-level overlap, by UniProt accession"
+pathway,metabolism pathways (n=9),neurological pathways (n=15),0,NONE,shared pathway membership is not a measured effect of the drug
+assayed target,metabolising enzymes (n=3),human assayed targets (n=8),0,NONE,whether any metabolising enzyme was itself assayed against the drug
+pharmacogenomic phenotype,genes annotated Metabolism/PK or Dosage (n=2),genes annotated Toxicity (n=4),1,CYP2D6,a gene carrying both categories is annotated on the metabolism side and on the adverse-effect side; the annotations are separate studies and their co-occurrence on one gene is not a measured interaction

@@ -1,0 +1,36 @@
+{
+  "requirement_source": "reference/professor_example/skill/evidence-report/SKILL.md (project requirement list)",
+  "audited_at_commit_tree": "see docs/phase16_baseline.md",
+  "statuses": {
+    "P1": "FULFILLED",
+    "P2": "FULFILLED",
+    "P3": "FULFILLED",
+    "P4": "FULFILLED",
+    "P5": "FULFILLED"
+  },
+  "course_requirement_3": {
+    "verdict": "FULFILLED",
+    "basis": "molecular overlap measured at five levels with every link traceable to a source record; the result includes a counterexample rather than a confirmation",
+    "shared_nodes": {
+      "gene": 0,
+      "protein": 0,
+      "pathway": 0,
+      "assayed target": 0,
+      "pharmacogenomic phenotype": 1
+    },
+    "bridge_genes": "CYP2D6",
+    "interactions_with_located_mechanism": 7,
+    "interactions_total": 9,
+    "instructor_confirmation": "NOT_SOUGHT_FOR_THIS_ITEM"
+  },
+  "project_extended_goal_R04": {
+    "verdict": "NOT_FULFILLED",
+    "definition": "individual-level adverse-reaction risk prediction, as the project itself defined R04",
+    "reason": "no patient-level genotype-plus-outcome data are available in public sources; this is unchanged by the present phase",
+    "alternative_analysis": "ALTERNATIVE_ANALYSIS_COMPLETED - INSTRUCTOR_APPROVAL_PENDING",
+    "note": "this item is judged separately from course requirement 3 and neither verdict depends on the other"
+  },
+  "hypothesis_verdicts_modified": false,
+  "new_combinations_proposed": 0,
+  "hazard_rankings_produced": 0
+}

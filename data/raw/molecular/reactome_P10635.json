@@ -1,0 +1,117 @@
+[
+ {
+  "dbId": 211935,
+  "displayName": "Fatty acids",
+  "stId": "R-HSA-211935",
+  "stIdVersion": "R-HSA-211935.6",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Fatty acids"
+  ],
+  "releaseDate": "2008-06-30",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": false,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2014-10-08",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 211958,
+  "displayName": "Miscellaneous substrates",
+  "stId": "R-HSA-211958",
+  "stIdVersion": "R-HSA-211958.5",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Miscellaneous substrates"
+  ],
+  "releaseDate": "2008-06-30",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": false,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2014-10-08",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 211981,
+  "displayName": "Xenobiotics",
+  "stId": "R-HSA-211981",
+  "stIdVersion": "R-HSA-211981.3",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 3,
+  "name": [
+   "Xenobiotics"
+  ],
+  "releaseDate": "2008-06-30",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": false,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2023-09-13",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 211999,
+  "displayName": "CYP2E1 reactions",
+  "stId": "R-HSA-211999",
+  "stIdVersion": "R-HSA-211999.4",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "CYP2E1 reactions"
+  ],
+  "releaseDate": "2008-06-30",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": false,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2010-06-30",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 9027307,
+  "displayName": "Biosynthesis of maresin-like SPMs",
+  "stId": "R-HSA-9027307",
+  "stIdVersion": "R-HSA-9027307.3",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Biosynthesis of maresin-like SPMs"
+  ],
+  "releaseDate": "2018-03-21",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": false,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2018-06-13",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 9749641,
+  "displayName": "Aspirin ADME",
+  "stId": "R-HSA-9749641",
+  "stIdVersion": "R-HSA-9749641.4",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Aspirin ADME"
+  ],
+  "releaseDate": "2021-12-08",
+  "speciesName": "Homo sapiens",
+  "doi": "10.3180/R-HSA-9749641.1",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2022-04-07",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ }
+]

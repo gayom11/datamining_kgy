@@ -1,0 +1,425 @@
+{
+ "results": [
+  {
+   "entryType": "UniProtKB reviewed (Swiss-Prot)",
+   "primaryAccession": "O00748",
+   "uniProtkbId": "EST2_HUMAN",
+   "organism": {
+    "scientificName": "Homo sapiens",
+    "commonName": "Human",
+    "taxonId": 9606,
+    "lineage": [
+     "Eukaryota",
+     "Metazoa",
+     "Chordata",
+     "Craniata",
+     "Vertebrata",
+     "Euteleostomi",
+     "Mammalia",
+     "Eutheria",
+     "Euarchontoglires",
+     "Primates",
+     "Haplorrhini",
+     "Catarrhini",
+     "Hominidae",
+     "Homo"
+    ]
+   },
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000305"
+       }
+      ],
+      "value": "Cocaine esterase"
+     },
+     "ecNumbers": [
+      {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "9169443"
+        }
+       ],
+       "value": "3.1.1.84"
+      }
+     ]
+    },
+    "alternativeNames": [
+     {
+      "fullName": {
+       "value": "Carboxylesterase 2"
+      },
+      "shortNames": [
+       {
+        "value": "CE-2"
+       },
+       {
+        "value": "hCE-2"
+       }
+      ],
+      "ecNumbers": [
+       {
+        "evidences": [
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9169443"
+         }
+        ],
+        "value": "3.1.1.1"
+       }
+      ]
+     },
+     {
+      "fullName": {
+       "value": "Methylumbelliferyl-acetate deacetylase 2"
+      },
+      "ecNumbers": [
+       {
+        "value": "3.1.1.56"
+       }
+      ]
+     }
+    ],
+    "flag": "Precursor"
+   },
+   "genes": [
+    {
+     "geneName": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000312",
+        "source": "HGNC",
+        "id": "HGNC:1864"
+       }
+      ],
+      "value": "CES2"
+     }
+    }
+   ],
+   "comments": [
+    {
+     "texts": [
+      {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "21049984"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "9169443"
+        },
+        {
+         "evidenceCode": "ECO:0000303",
+         "source": "PubMed",
+         "id": "28677105"
+        }
+       ],
+       "value": "Involved in the detoxification of xenobiotics and in the activation of ester and amide prodrugs (PubMed:9169443). Shows high catalytic efficiency for hydrolysis of cocaine, 4-methylumbelliferyl acetate, heroin and 6-monoacetylmorphine (PubMed:9169443). Hydrolyzes aspirin, substrates with large alcohol group and small acyl group and endogenous lipids such as triacylglycerol (PubMed:28677105). Converts monoacylglycerides to free fatty acids and glycerol. Hydrolyzes of 2-arachidonoylglycerol and prostaglandins (PubMed:21049984)"
+      }
+     ],
+     "commentType": "FUNCTION"
+    }
+   ],
+   "sequence": {
+    "length": 559
+   },
+   "extraAttributes": {
+    "uniParcId": "UPI0000037D1E"
+   }
+  },
+  {
+   "entryType": "UniProtKB reviewed (Swiss-Prot)",
+   "primaryAccession": "P23141",
+   "uniProtkbId": "EST1_HUMAN",
+   "organism": {
+    "scientificName": "Homo sapiens",
+    "commonName": "Human",
+    "taxonId": 9606,
+    "lineage": [
+     "Eukaryota",
+     "Metazoa",
+     "Chordata",
+     "Craniata",
+     "Vertebrata",
+     "Euteleostomi",
+     "Mammalia",
+     "Eutheria",
+     "Euarchontoglires",
+     "Primates",
+     "Haplorrhini",
+     "Catarrhini",
+     "Hominidae",
+     "Homo"
+    ]
+   },
+   "proteinDescription": {
+    "recommendedName": {
+     "fullName": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000305"
+       }
+      ],
+      "value": "Liver carboxylesterase 1"
+     }
+    },
+    "alternativeNames": [
+     {
+      "fullName": {
+       "value": "Acyl-coenzyme A:cholesterol acyltransferase"
+      },
+      "shortNames": [
+       {
+        "value": "ACAT"
+       }
+      ]
+     },
+     {
+      "fullName": {
+       "value": "Brain carboxylesterase hBr1"
+      }
+     },
+     {
+      "fullName": {
+       "value": "Carboxylesterase 1"
+      },
+      "shortNames": [
+       {
+        "value": "CE-1"
+       },
+       {
+        "value": "hCE-1"
+       }
+      ],
+      "ecNumbers": [
+       {
+        "evidences": [
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "7980644"
+         },
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9169443"
+         },
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9490062"
+         }
+        ],
+        "value": "3.1.1.1"
+       }
+      ]
+     },
+     {
+      "fullName": {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000303",
+         "source": "PubMed",
+         "id": "11015575"
+        }
+       ],
+       "value": "Cholesteryl ester hydrolase"
+      },
+      "shortNames": [
+       {
+        "evidences": [
+         {
+          "evidenceCode": "ECO:0000303",
+          "source": "PubMed",
+          "id": "11015575"
+         }
+        ],
+        "value": "CEH"
+       }
+      ],
+      "ecNumbers": [
+       {
+        "evidences": [
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "11015575"
+         },
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "16024911"
+         },
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "16971496"
+         },
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "18762277"
+         }
+        ],
+        "value": "3.1.1.13"
+       }
+      ]
+     },
+     {
+      "fullName": {
+       "value": "Cocaine carboxylesterase"
+      }
+     },
+     {
+      "fullName": {
+       "value": "Egasyn"
+      }
+     },
+     {
+      "fullName": {
+       "value": "HMSE"
+      }
+     },
+     {
+      "fullName": {
+       "value": "Methylumbelliferyl-acetate deacetylase 1"
+      },
+      "ecNumbers": [
+       {
+        "evidences": [
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "18762277"
+         },
+         {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9169443"
+         }
+        ],
+        "value": "3.1.1.56"
+       }
+      ]
+     },
+     {
+      "fullName": {
+       "value": "Monocyte/macrophage serine esterase"
+      }
+     },
+     {
+      "fullName": {
+       "value": "Retinyl ester hydrolase"
+      },
+      "shortNames": [
+       {
+        "value": "REH"
+       }
+      ]
+     },
+     {
+      "fullName": {
+       "value": "Serine esterase 1"
+      }
+     },
+     {
+      "fullName": {
+       "value": "Triacylglycerol hydrolase"
+      },
+      "shortNames": [
+       {
+        "value": "TGH"
+       }
+      ]
+     }
+    ],
+    "flag": "Precursor"
+   },
+   "genes": [
+    {
+     "geneName": {
+      "evidences": [
+       {
+        "evidenceCode": "ECO:0000312",
+        "source": "HGNC",
+        "id": "HGNC:1863"
+       }
+      ],
+      "value": "CES1"
+     }
+    }
+   ],
+   "comments": [
+    {
+     "texts": [
+      {
+       "evidences": [
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "11015575"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "16024911"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "16971496"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "18599737"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "18762277"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "21049984"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "7980644"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "9169443"
+        },
+        {
+         "evidenceCode": "ECO:0000269",
+         "source": "PubMed",
+         "id": "9490062"
+        }
+       ],
+       "value": "Involved in the detoxification of xenobiotics and in the activation of ester and amide prodrugs (PubMed:18762277, PubMed:7980644, PubMed:9169443, PubMed:9490062). Hydrolyzes aromatic and aliphatic esters, but has no catalytic activity toward amides or a fatty acyl-CoA ester (PubMed:18762277, PubMed:7980644, PubMed:9169443, PubMed:9490062). Hydrolyzes the methyl ester group of cocaine to form benzoylecgonine (PubMed:7980644). Catalyzes the transesterification of cocaine to form cocaethylene (PubMed:7980644). Displays fatty acid ethyl ester synthase activity, catalyzing the ethyl esterification of oleic acid to ethyloleate (PubMed:7980644). Converts monoacylglycerides to free fatty acids and glycerol. Hydrolyzes of 2-arachidonoylglycerol and prostaglandins (PubMed:21049984). Hydrolyzes cellular cholesteryl esters to free cholesterols and promotes reverse cholesterol transport (RCT) by facilitating both the initial and final steps in the process (PubMed:11015575, PubMed:16024911, PubMed:16971496, PubMed:18762277). First of all, allows free cholesterol efflux from macrophages to extracellular cholesterol acceptors and secondly, releases free cholesterol from lipoprotein-delivered cholesteryl esters in the liver for bile acid synthesis or direct secretion into the bile (PubMed:16971496, PubMed:18599737, PubMed:18762277)"
+      }
+     ],
+     "commentType": "FUNCTION"
+    }
+   ],
+   "sequence": {
+    "length": 567
+   },
+   "extraAttributes": {
+    "uniParcId": "UPI000004A443"
+   }
+  }
+ ]
+}

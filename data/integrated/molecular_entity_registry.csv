@@ -1,0 +1,396 @@
+entity_id,entity_type,label,identifier_type,organism,source_db,source_url
+PubChem:4158,compound,methylphenidate,PubChem CID,NA,PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/4158
+NCBIGene:6531,gene,SLC6A3,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/6531
+UniProt:Q01959,protein,Q01959,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/Q01959
+NCBIGene:24898,gene,Slc6a3,NCBI Gene ID,Rattus norvegicus,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/24898
+UniProt:P23977,protein,P23977,UniProt accession,Rattus norvegicus,PubChem BioAssay,https://www.uniprot.org/uniprotkb/P23977
+NCBIGene:6532,gene,SLC6A4,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/6532
+UniProt:P31645,protein,P31645,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/P31645
+NCBIGene:6530,gene,SLC6A2,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/6530
+UniProt:P23975,protein,P23975,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/P23975
+NCBIGene:1080,gene,CFTR,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/1080
+UniProt:NP_000483,protein,NP_000483,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/NP_000483
+NCBIGene:214763,gene,Cgas,NCBI Gene ID,Mus musculus,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/214763
+UniProt:Q8C6L5,protein,Q8C6L5,UniProt accession,Mus musculus,PubChem BioAssay,https://www.uniprot.org/uniprotkb/Q8C6L5
+NCBIGene:115004,gene,CGAS,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/115004
+UniProt:Q8N884,protein,Q8N884,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/Q8N884
+NCBIGene:3458,gene,IFNG,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/3458
+UniProt:NP_000610,protein,NP_000610,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/NP_000610
+UniProt:NP_001035,protein,NP_001035,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/NP_001035
+UniProt:NP_001165975,protein,NP_001165975,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/NP_001165975
+NCBIGene:43740568,gene,S,NCBI Gene ID,Severe acute respiratory syndrome coronavirus 2,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/43740568
+NCBIGene:2876,gene,GPX1,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/2876
+UniProt:P07203,protein,P07203,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/P07203
+NCBIGene:2879,gene,GPX4,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/2879
+UniProt:P36969,protein,P36969,UniProt accession,Homo sapiens,PubChem BioAssay,https://www.uniprot.org/uniprotkb/P36969
+NCBIGene:956309,gene,CHIKVgp1,NCBI Gene ID,Chikungunya virus,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/956309
+UniProt:Q8JUX6,protein,Q8JUX6,UniProt accession,Chikungunya virus,PubChem BioAssay,https://www.uniprot.org/uniprotkb/Q8JUX6
+NCBIGene:1066,gene,CES1,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/1066
+UniProt:P23141,protein,Liver carboxylesterase 1,UniProt accession,Homo sapiens,UniProt,https://rest.uniprot.org/uniprotkb/P23141
+UniProt:O00748,protein,Cocaine esterase,UniProt accession,Homo sapiens,UniProt,https://rest.uniprot.org/uniprotkb/O00748
+NCBIGene:1565,gene,CYP2D6,NCBI Gene ID,Homo sapiens,NCBI Gene,https://www.ncbi.nlm.nih.gov/gene/1565
+UniProt:P10635,protein,Cytochrome P450 2D6,UniProt accession,Homo sapiens,UniProt,https://rest.uniprot.org/uniprotkb/P10635
+Reactome:R-HSA-2022377,pathway,Metabolism of Angiotensinogen to Angiotensins,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-2022377
+Reactome:R-HSA-211945,pathway,Phase I - Functionalization of compounds,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-211945
+Reactome:R-HSA-5578768,pathway,Physiological factors,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-5578768
+Reactome:R-HSA-9749641,pathway,Aspirin ADME,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-9749641
+Reactome:R-HSA-211935,pathway,Fatty acids,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-211935
+Reactome:R-HSA-211958,pathway,Miscellaneous substrates,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-211958
+Reactome:R-HSA-211981,pathway,Xenobiotics,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-211981
+Reactome:R-HSA-211999,pathway,CYP2E1 reactions,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-211999
+Reactome:R-HSA-9027307,pathway,Biosynthesis of maresin-like SPMs,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-9027307
+Reactome:R-HSA-379401,pathway,Dopamine clearance from the synaptic cleft,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-379401
+Reactome:R-HSA-442660,pathway,SLC-mediated transport of neurotransmitters,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-442660
+Reactome:R-HSA-5619081,pathway,Defective neurotransmitter clearance by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS),Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-5619081
+Reactome:R-HSA-5660724,pathway,Defective transport of neurotransmitters by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS),Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-5660724
+Reactome:R-HSA-5619109,pathway,Defective SLC6A2 causes orthostatic intolerance (OI),Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-5619109
+Reactome:R-HSA-380615,pathway,Serotonin clearance from the synaptic cleft,Reactome pathway ID,Homo sapiens,Reactome,https://reactome.org/content/detail/R-HSA-380615
+KEGG:hsa04082,pathway,hsa04082 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa04082
+KEGG:hsa04721,pathway,hsa04721 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa04721
+KEGG:hsa04728,pathway,hsa04728 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa04728
+KEGG:hsa05012,pathway,hsa05012 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa05012
+KEGG:hsa05022,pathway,hsa05022 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa05022
+KEGG:hsa05030,pathway,hsa05030 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa05030
+KEGG:hsa05031,pathway,hsa05031 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa05031
+KEGG:hsa05034,pathway,hsa05034 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa05034
+KEGG:hsa04726,pathway,hsa04726 (name not redistributable),KEGG pathway ID,Homo sapiens,KEGG,https://www.kegg.jp/entry/hsa04726
+MONDO_0007743,disease,attention deficit-hyperactivity disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0007743
+SYMBOL:ADRA2A,gene,ADRA2A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000150594
+SYMBOL:SLC18A2,gene,SLC18A2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000165646
+SYMBOL:ADRA2C,gene,ADRA2C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000184160
+SYMBOL:ADRA2B,gene,ADRA2B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000274286
+SYMBOL:FOXP2,gene,FOXP2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000128573
+SYMBOL:SORCS3,gene,SORCS3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000156395
+SYMBOL:DRD2,gene,DRD2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000149295
+SYMBOL:SEMA6D,gene,SEMA6D,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000137872
+SYMBOL:CDH2,gene,CDH2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000170558
+SYMBOL:ADGRL1,gene,ADGRL1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000072071
+SYMBOL:KIF18A,gene,KIF18A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000121621
+SYMBOL:NEGR1,gene,NEGR1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000172260
+SYMBOL:TCF4,gene,TCF4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000196628
+SYMBOL:FOXP1,gene,FOXP1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000114861
+SYMBOL:NPAS3,gene,NPAS3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000151322
+SYMBOL:MEF2C,gene,MEF2C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000081189
+SYMBOL:DUSP6,gene,DUSP6,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000139318
+SYMBOL:TPH2,gene,TPH2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000139287
+SYMBOL:CDH8,gene,CDH8,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000150394
+SYMBOL:GRIN2A,gene,GRIN2A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000183454
+SYMBOL:TMEM161B,gene,TMEM161B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000164180
+SYMBOL:TMEM200C,gene,TMEM200C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000206432
+SYMBOL:PCDH7,gene,PCDH7,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000169851
+SYMBOL:FES,gene,FES,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000182511
+SYMBOL:RBFOX1,gene,RBFOX1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000078328
+SYMBOL:DCC,gene,DCC,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000187323
+SYMBOL:PMFBP1,gene,PMFBP1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000118557
+SYMBOL:TSNARE1,gene,TSNARE1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000171045
+SYMBOL:ZEB2,gene,ZEB2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000169554
+SYMBOL:RUNX1T1,gene,RUNX1T1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000079102
+SYMBOL:POU3F2,gene,POU3F2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000184486
+SYMBOL:FURIN,gene,FURIN,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000140564
+SYMBOL:CRY1,gene,CRY1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000008405
+SYMBOL:IGSF9B,gene,IGSF9B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000080854
+SYMBOL:PTPRN2,gene,PTPRN2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000155093
+SYMBOL:CACNA1C,gene,CACNA1C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000151067
+SYMBOL:CTTNBP2,gene,CTTNBP2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000077063
+SYMBOL:TENM2,gene,TENM2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000145934
+SYMBOL:PTPRF,gene,PTPRF,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000142949
+SYMBOL:ARID1B,gene,ARID1B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000049618
+SYMBOL:SLC39A8,gene,SLC39A8,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000138821
+SYMBOL:SOX2,gene,SOX2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000181449
+SYMBOL:TET2,gene,TET2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000168769
+SYMBOL:CA10,gene,CA10,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000154975
+SYMBOL:RWDD3,gene,RWDD3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000122481
+SYMBOL:SGO1,gene,SGO1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000129810
+SYMBOL:RFX3,gene,RFX3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000080298
+MONDO_0005302,disease,"attention deficit hyperactivity disorder, inattentive type",EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005302
+SYMBOL:APOE,gene,APOE,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000130203
+SYMBOL:MAPT,gene,MAPT,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000186868
+SYMBOL:NRGN,gene,NRGN,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000154146
+SYMBOL:PRG4,gene,PRG4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000116690
+SYMBOL:AKT2,gene,AKT2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000105221
+SYMBOL:SOX9,gene,SOX9,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000125398
+SYMBOL:PLP1,gene,PLP1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000123560
+SYMBOL:BRD2,gene,BRD2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000204256
+SYMBOL:COL5A1,gene,COL5A1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000130635
+SYMBOL:SNAP25,gene,SNAP25,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000132639
+SYMBOL:IL17C,gene,IL17C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000124391
+SYMBOL:BACE1,gene,BACE1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000186318
+SYMBOL:SNCB,gene,SNCB,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000074317
+SYMBOL:KCNJ10,gene,KCNJ10,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000177807
+SYMBOL:ACAN,gene,ACAN,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000157766
+SYMBOL:TMEM119,gene,TMEM119,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000183160
+SYMBOL:SLITRK1,gene,SLITRK1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000178235
+SYMBOL:PHF1,gene,PHF1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000112511
+SYMBOL:NEFL,gene,NEFL,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000277586
+SYMBOL:MDH2,gene,MDH2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000146701
+SYMBOL:GH1,gene,GH1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000259384
+SYMBOL:SNCA,gene,SNCA,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000145335
+SYMBOL:PSEN1,gene,PSEN1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000080815
+SYMBOL:NPTX2,gene,NPTX2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000106236
+SYMBOL:GFAP,gene,GFAP,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000131095
+SYMBOL:NF1,gene,NF1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000196712
+SYMBOL:MUC5AC,gene,MUC5AC,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000215182
+SYMBOL:TIMP3,gene,TIMP3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000100234
+SYMBOL:UBC,gene,UBC,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000150991
+SYMBOL:GLI1,gene,GLI1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000111087
+SYMBOL:IGFALS,gene,IGFALS,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000099769
+SYMBOL:DLG4,gene,DLG4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000132535
+SYMBOL:C7,gene,C7,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000112936
+SYMBOL:KLF10,gene,KLF10,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000155090
+SYMBOL:MMP9,gene,MMP9,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000100985
+SYMBOL:GRN,gene,GRN,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000030582
+SYMBOL:NPHS2,gene,NPHS2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000116218
+SYMBOL:HCRT,gene,HCRT,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000161610
+SYMBOL:TGFB1,gene,TGFB1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000105329
+SYMBOL:CISD1,gene,CISD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000122873
+SYMBOL:DDIT3,gene,DDIT3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000175197
+SYMBOL:ACE,gene,ACE,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000159640
+SYMBOL:PRL,gene,PRL,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000172179
+SYMBOL:MMP3,gene,MMP3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000149968
+SYMBOL:MOG,gene,MOG,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000204655
+SYMBOL:AIF1,gene,AIF1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000204472
+SYMBOL:PLOD1,gene,PLOD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000083444
+SYMBOL:SCN1A,gene,SCN1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000144285
+MONDO_0005027,disease,epilepsy,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005027
+SYMBOL:SCN2A,gene,SCN2A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000136531
+SYMBOL:SCN8A,gene,SCN8A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000196876
+SYMBOL:GABRG2,gene,GABRG2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000113327
+SYMBOL:SCN3A,gene,SCN3A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000153253
+SYMBOL:KCNQ2,gene,KCNQ2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000075043
+SYMBOL:SLC2A1,gene,SLC2A1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000117394
+SYMBOL:GABRA1,gene,GABRA1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000022355
+SYMBOL:CACNA1A,gene,CACNA1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000141837
+SYMBOL:GABRB3,gene,GABRB3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000166206
+SYMBOL:TPP1,gene,TPP1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000166340
+SYMBOL:CLN6,gene,CLN6,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000128973
+SYMBOL:STXBP1,gene,STXBP1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000136854
+SYMBOL:KCNT1,gene,KCNT1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000107147
+SYMBOL:CDKL5,gene,CDKL5,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000008086
+SYMBOL:GABRB2,gene,GABRB2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000145864
+SYMBOL:PCDH19,gene,PCDH19,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000165194
+SYMBOL:DEPDC5,gene,DEPDC5,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000100150
+SYMBOL:PPT1,gene,PPT1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000131238
+SYMBOL:CLN8,gene,CLN8,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000182372
+SYMBOL:WWOX,gene,WWOX,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000186153
+SYMBOL:CLN5,gene,CLN5,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000102805
+SYMBOL:NHLRC1,gene,NHLRC1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000187566
+SYMBOL:PRRT2,gene,PRRT2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000167371
+SYMBOL:KCNMA1,gene,KCNMA1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000156113
+SYMBOL:GABRD,gene,GABRD,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000187730
+SYMBOL:EPM2A,gene,EPM2A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000112425
+SYMBOL:CTSD,gene,CTSD,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000117984
+SYMBOL:PNKP,gene,PNKP,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000039650
+SYMBOL:MFSD8,gene,MFSD8,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000164073
+SYMBOL:ALDH7A1,gene,ALDH7A1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000164904
+SYMBOL:TBC1D24,gene,TBC1D24,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000162065
+SYMBOL:LGI1,gene,LGI1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000108231
+SYMBOL:CACNA1E,gene,CACNA1E,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000198216
+SYMBOL:SCN1B,gene,SCN1B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000105711
+SYMBOL:CLN3,gene,CLN3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000188603
+SYMBOL:HCN1,gene,HCN1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000164588
+SYMBOL:ARX,gene,ARX,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000004848
+SYMBOL:KCTD7,gene,KCTD7,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000243335
+SYMBOL:GABRB1,gene,GABRB1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000163288
+SYMBOL:KDM5C,gene,KDM5C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000126012
+SYMBOL:KCNQ3,gene,KCNQ3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000184156
+SYMBOL:GNAO1,gene,GNAO1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000087258
+SYMBOL:PIGA,gene,PIGA,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000165195
+SYMBOL:PPP3CA,gene,PPP3CA,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000138814
+SYMBOL:CSTB,gene,CSTB,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000160213
+SYMBOL:SYNGAP1,gene,SYNGAP1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000197283
+SYMBOL:GABRA2,gene,GABRA2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000151834
+MONDO_0005090,disease,schizophrenia,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005090
+SYMBOL:SHANK3,gene,SHANK3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000251322
+SYMBOL:RTN4R,gene,RTN4R,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000040608
+SYMBOL:DRD3,gene,DRD3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000151577
+SYMBOL:MTHFR,gene,MTHFR,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000177000
+SYMBOL:DRD4,gene,DRD4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000069696
+SYMBOL:HTR1A,gene,HTR1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000178394
+SYMBOL:HTR2A,gene,HTR2A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000102468
+SYMBOL:HTR2C,gene,HTR2C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000147246
+SYMBOL:HTR4,gene,HTR4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000164270
+SYMBOL:GRM3,gene,GRM3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000198822
+SYMBOL:HTR1B,gene,HTR1B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000135312
+SYMBOL:HTR5A,gene,HTR5A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000157219
+SYMBOL:HTR6,gene,HTR6,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000158748
+SYMBOL:HTR3A,gene,HTR3A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000166736
+SYMBOL:HTR7,gene,HTR7,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000148680
+SYMBOL:HTR3B,gene,HTR3B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000149305
+SYMBOL:SETD1A,gene,SETD1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000099381
+SYMBOL:HTR3D,gene,HTR3D,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000186090
+SYMBOL:HTR3E,gene,HTR3E,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000186038
+SYMBOL:HTR3C,gene,HTR3C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000178084
+SYMBOL:HTR2B,gene,HTR2B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000135914
+SYMBOL:HTR1F,gene,HTR1F,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000179097
+SYMBOL:HTR1D,gene,HTR1D,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000179546
+SYMBOL:HTR1E,gene,HTR1E,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000168830
+SYMBOL:RBM12,gene,RBM12,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000244462
+SYMBOL:RGS6,gene,RGS6,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000182732
+SYMBOL:GPM6A,gene,GPM6A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000150625
+SYMBOL:ZNF804A,gene,ZNF804A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000170396
+SYMBOL:NRXN1,gene,NRXN1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000179915
+SYMBOL:CSMD1,gene,CSMD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000183117
+SYMBOL:PJA1,gene,PJA1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000181191
+SYMBOL:BCL11B,gene,BCL11B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000127152
+SYMBOL:TMTC1,gene,TMTC1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000133687
+SYMBOL:OPRM1,gene,OPRM1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000112038
+SYMBOL:IMMP2L,gene,IMMP2L,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000184903
+SYMBOL:NMUR2,gene,NMUR2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000132911
+SYMBOL:ESAM,gene,ESAM,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000149564
+SYMBOL:CACNA1I,gene,CACNA1I,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000100346
+SYMBOL:OPRK1,gene,OPRK1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000082556
+SYMBOL:ZNF536,gene,ZNF536,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000198597
+SYMBOL:OPRD1,gene,OPRD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000116329
+SYMBOL:APP,gene,APP,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000142192
+MONDO_0004975,disease,Alzheimer disease,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0004975
+SYMBOL:PSEN2,gene,PSEN2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000143801
+SYMBOL:ABCA7,gene,ABCA7,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000064687
+SYMBOL:SORL1,gene,SORL1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000137642
+SYMBOL:GRIN1,gene,GRIN1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000176884
+SYMBOL:ADAM10,gene,ADAM10,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000137845
+SYMBOL:CDK5,gene,CDK5,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000164885
+SYMBOL:GRIN3B,gene,GRIN3B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000116032
+SYMBOL:APH1B,gene,APH1B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000138613
+SYMBOL:ACHE,gene,ACHE,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000087085
+SYMBOL:GRIN2B,gene,GRIN2B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000273079
+SYMBOL:BCHE,gene,BCHE,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000114200
+SYMBOL:CD33,gene,CD33,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000105383
+SYMBOL:GRIN2C,gene,GRIN2C,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000161509
+SYMBOL:GRIN2D,gene,GRIN2D,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000105464
+SYMBOL:CDK5R1,gene,CDK5R1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000176749
+SYMBOL:EPHA1,gene,EPHA1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000146904
+SYMBOL:GRIN3A,gene,GRIN3A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000198785
+SYMBOL:HFE,gene,HFE,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000010704
+SYMBOL:CDC25B,gene,CDC25B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000101224
+SYMBOL:CR1,gene,CR1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000203710
+SYMBOL:TREM2,gene,TREM2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000095970
+SYMBOL:NCK2,gene,NCK2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000071051
+SYMBOL:HMGCR,gene,HMGCR,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000113161
+SYMBOL:CLU,gene,CLU,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000120885
+SYMBOL:PLCG2,gene,PLCG2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000197943
+SYMBOL:FOXO3,gene,FOXO3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000118689
+SYMBOL:APOC1,gene,APOC1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000130208
+SYMBOL:MS4A6A,gene,MS4A6A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000110077
+SYMBOL:PSAP,gene,PSAP,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000197746
+SYMBOL:ABI3,gene,ABI3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000108798
+SYMBOL:GSK3B,gene,GSK3B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000082701
+SYMBOL:BIN1,gene,BIN1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000136717
+SYMBOL:MME,gene,MME,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000196549
+SYMBOL:CDKN2B,gene,CDKN2B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000147883
+SYMBOL:JAZF1,gene,JAZF1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000153814
+SYMBOL:SMPD1,gene,SMPD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000166311
+SYMBOL:CTSH,gene,CTSH,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000103811
+SYMBOL:CDKN1A,gene,CDKN1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000124762
+SYMBOL:NDUFAB1,gene,NDUFAB1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000004779
+SYMBOL:PLK1,gene,PLK1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000166851
+SYMBOL:CDK4,gene,CDK4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000135446
+MONDO_0002009,disease,major depressive disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0002009
+SYMBOL:SCN11A,gene,SCN11A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000168356
+SYMBOL:GABRA6,gene,GABRA6,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000145863
+SYMBOL:MAOA,gene,MAOA,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000189221
+SYMBOL:GABRG3,gene,GABRG3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000182256
+SYMBOL:GABRA5,gene,GABRA5,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000186297
+SYMBOL:GABRA3,gene,GABRA3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000011677
+SYMBOL:GABRE,gene,GABRE,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000102287
+SYMBOL:GABRA4,gene,GABRA4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000109158
+SYMBOL:GABRQ,gene,GABRQ,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000268089
+SYMBOL:GABRG1,gene,GABRG1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000163285
+SYMBOL:GABRP,gene,GABRP,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000094755
+SYMBOL:SCN5A,gene,SCN5A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000183873
+SYMBOL:SCN10A,gene,SCN10A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000185313
+SYMBOL:SCN9A,gene,SCN9A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000169432
+SYMBOL:SCN7A,gene,SCN7A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000136546
+SYMBOL:SCN4A,gene,SCN4A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000007314
+SYMBOL:MAOB,gene,MAOB,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000069535
+SYMBOL:MTNR1B,gene,MTNR1B,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000134640
+SYMBOL:CHD8,gene,CHD8,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000100888
+MONDO_0005260,disease,autism,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005260
+SYMBOL:TMLHE,gene,TMLHE,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000185973
+SYMBOL:TBR1,gene,TBR1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000136535
+SYMBOL:SHANK1,gene,SHANK1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000161681
+SYMBOL:SLC9A9,gene,SLC9A9,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000181804
+SYMBOL:SHANK2,gene,SHANK2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000162105
+SYMBOL:NLGN3,gene,NLGN3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000196338
+SYMBOL:CNTNAP2,gene,CNTNAP2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000174469
+SYMBOL:PTCHD1,gene,PTCHD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000165186
+SYMBOL:CAMK4,gene,CAMK4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000152495
+SYMBOL:NLGN4X,gene,NLGN4X,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000146938
+SYMBOL:KMT2E,gene,KMT2E,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000005483
+SYMBOL:PRR12,gene,PRR12,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000126464
+SYMBOL:PIDD1,gene,PIDD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000177595
+SYMBOL:KAT8,gene,KAT8,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000103510
+SYMBOL:MECP2,gene,MECP2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000169057
+SYMBOL:CSDE1,gene,CSDE1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000009307
+SYMBOL:TCF7L2,gene,TCF7L2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000148737
+SYMBOL:STX1A,gene,STX1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000106089
+SYMBOL:TCF20,gene,TCF20,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000100207
+SYMBOL:TRRAP,gene,TRRAP,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000196367
+SYMBOL:SYNCRIP,gene,SYNCRIP,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000135316
+SYMBOL:AUTS2,gene,AUTS2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000158321
+SYMBOL:MTNR1A,gene,MTNR1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000168412
+SYMBOL:EIF4E,gene,EIF4E,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000151247
+SYMBOL:TBL1XR1,gene,TBL1XR1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000177565
+SYMBOL:BRSK2,gene,BRSK2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000174672
+SYMBOL:RPL10,gene,RPL10,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000147403
+SYMBOL:NCKAP1,gene,NCKAP1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000061676
+SYMBOL:MSL2,gene,MSL2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000174579
+SYMBOL:SIN3A,gene,SIN3A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000169375
+SYMBOL:NONO,gene,NONO,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000147140
+SYMBOL:FBXW11,gene,FBXW11,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000072803
+SYMBOL:CSNK1G1,gene,CSNK1G1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000169118
+SYMBOL:POLR2A,gene,POLR2A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000181222
+SYMBOL:SMARCD1,gene,SMARCD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000066117
+MONDO_0005071,disease,nervous system disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005071
+SYMBOL:TP53,gene,TP53,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000141510
+SYMBOL:RB1,gene,RB1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000139687
+SYMBOL:TTR,gene,TTR,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000118271
+SYMBOL:POLG,gene,POLG,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000140521
+SYMBOL:ATM,gene,ATM,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000149311
+SYMBOL:VHL,gene,VHL,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000134086
+SYMBOL:TSC2,gene,TSC2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000103197
+SYMBOL:RYR1,gene,RYR1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000196218
+SYMBOL:TSC1,gene,TSC1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000165699
+SYMBOL:KIF1A,gene,KIF1A,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000130294
+SYMBOL:MPZ,gene,MPZ,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000158887
+SYMBOL:ABCA4,gene,ABCA4,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000198691
+SYMBOL:SHH,gene,SHH,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000164690
+SYMBOL:SPAST,gene,SPAST,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000021574
+SYMBOL:OPA1,gene,OPA1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000198836
+SYMBOL:PEX6,gene,PEX6,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000124587
+SYMBOL:ATP1A3,gene,ATP1A3,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000105409
+SYMBOL:BEST1,gene,BEST1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000167995
+SYMBOL:SOD1,gene,SOD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000142168
+SYMBOL:CACNA1F,gene,CACNA1F,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000102001
+SYMBOL:NF2,gene,NF2,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000186575
+SYMBOL:ATRX,gene,ATRX,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000085224
+SYMBOL:RPE65,gene,RPE65,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000116745
+SYMBOL:LMNA,gene,LMNA,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000160789
+SYMBOL:PTCH1,gene,PTCH1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000185920
+SYMBOL:TTN,gene,TTN,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000155657
+SYMBOL:DMD,gene,DMD,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000198947
+SYMBOL:ARSA,gene,ARSA,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000100299
+SYMBOL:GMPPB,gene,GMPPB,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000173540
+SYMBOL:PEX1,gene,PEX1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000127980
+SYMBOL:KCNA1,gene,KCNA1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000111262
+SYMBOL:CRB1,gene,CRB1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000134376
+SYMBOL:ABCD1,gene,ABCD1,HGNC symbol,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/target/ENSG00000101986
+MONDO_0013150,disease,"parkinsonism-dystonia, infantile",EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0013150
+MONDO_0002050,disease,depressive disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0002050
+MONDO_0005559,disease,neurodegenerative disease,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005559
+MONDO_0005146,disease,post-traumatic stress disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005146
+MONDO_0004985,disease,bipolar disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0004985
+MONDO_0011918,disease,anxiety,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0011918
+EFO_0009963,disease,bipolar I disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/EFO_0009963
+MONDO_0005180,disease,Parkinson disease,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005180
+MONDO_0005258,disease,autism spectrum disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005258
+EFO_0005762,disease,neuropathic pain,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/EFO_0005762
+MONDO_0005618,disease,anxiety disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005618
+MONDO_0006626,disease,diabetic neuropathy,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0006626
+MONDO_0001942,disease,generalized anxiety disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0001942
+MONDO_0011479,disease,postural orthostatic tachycardia syndrome due to NET deficiency,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0011479
+MONDO_0005072,disease,neuroblastoma,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005072
+MONDO_0005485,disease,psychotic disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0005485
+EFO_0004149,disease,neuropathy,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/EFO_0004149
+EFO_0007634,disease,major depressive episode,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/EFO_0007634
+MONDO_0001098,disease,separation anxiety disorder,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/MONDO_0001098
+EFO_0009854,disease,treatment resistant depression,EFO/MONDO ID,Homo sapiens,Open Targets Platform,https://platform.opentargets.org/disease/EFO_0009854

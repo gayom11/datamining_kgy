@@ -33,6 +33,8 @@ OFFLINE = [
     "experiment/analysis/phase13_validate.py",
     # R04 supplement runs offline too: its inputs are the stored extracts.
     "experiment/analysis/r04_safety_evidence_analysis.py",
+    "experiment/analysis/phase16_molecular_mechanism.py",
+    "experiment/analysis/phase16_requirement_audit.py",
     "scripts/phase14_build_evidence_package.py",
 ]
 
@@ -44,6 +46,18 @@ KEY_VALUES = [
     ("evidence_master databases", "data/integrated/evidence_master.csv", "db"),
     ("r04 source comparison rows",
      "experiment/tables/r04_source_comparison.csv", "rows"),
+    ("molecular entity rows",
+     "data/integrated/molecular_entity_registry.csv", "rows"),
+    ("molecular relation rows",
+     "data/integrated/molecular_relation_registry.csv", "rows"),
+    ("molecular overlap rows", "experiment/tables/molecular_overlap.csv",
+     "rows"),
+    ("documented interaction mechanism rows",
+     "experiment/tables/documented_interaction_evidence.csv", "rows"),
+    ("assay potency rows", "experiment/tables/assay_potency_evidence.csv",
+     "rows"),
+    ("requirement alignment rows",
+     "experiment/tables/requirement_alignment.csv", "rows"),
     ("r04 label coverage rows",
      "experiment/tables/r04_label_coverage.csv", "rows"),
     ("r04 matching correction rows",

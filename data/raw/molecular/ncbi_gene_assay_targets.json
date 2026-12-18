@@ -1,0 +1,1518 @@
+{
+ "header": {
+  "type": "esummary",
+  "version": "0.3"
+ },
+ "result": {
+  "uids": [
+   "1080",
+   "115004",
+   "214763",
+   "24898",
+   "2876",
+   "2879",
+   "3458",
+   "43740568",
+   "6530",
+   "6531",
+   "6532",
+   "956309"
+  ],
+  "1080": {
+   "uid": "1080",
+   "name": "CFTR",
+   "description": "CF transmembrane conductance regulator",
+   "status": "",
+   "currentid": "",
+   "chromosome": "7",
+   "geneticsource": "genomic",
+   "maplocation": "7q31.2",
+   "otheraliases": "ABC35, ABCC7, CF, CFTR/MRP, MRP7, TNR-CFTR, dJ760C5.1",
+   "otherdesignations": "cystic fibrosis transmembrane conductance regulator|cAMP-dependent chloride channel|channel conductance-controlling ATPase|cystic fibrosis transmembrane conductance regulating|cystic fibrosis transmembrane conductance regulator (ATP-binding cassette sub-family C, member 7)",
+   "nomenclaturesymbol": "CFTR",
+   "nomenclaturename": "CF transmembrane conductance regulator",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "602421"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "7",
+     "chraccver": "NC_000007.14",
+     "chrstart": 117480024,
+     "chrstop": 117668664,
+     "exoncount": 27
+    }
+   ],
+   "geneweight": 409257,
+   "summary": "This gene encodes a member of the ATP-binding cassette (ABC) transporter superfamily. The encoded protein functions as a chloride channel, making it unique among members of this protein family, and controls ion and water secretion and absorption in epithelial tissues. Channel activation is mediated by cycles of regulatory domain phosphorylation, ATP-binding by the nucleotide-binding domains, and ATP hydrolysis. Mutations in this gene cause cystic fibrosis, the most common lethal genetic disorder in populations of Northern European descent. The most frequently occurring mutation in cystic fibrosis, DeltaF508, results in impaired folding and trafficking of the encoded protein. Multiple pseudogenes have been identified in the human genome. [provided by RefSeq, Aug 2017]",
+   "chrsort": "07",
+   "chrstart": 117480024,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000007.14",
+     "chrstart": 117480024,
+     "chrstop": 117668664
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060931.1",
+     "chrstart": 118795360,
+     "chrstop": 118984025
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000007.14",
+     "chrstart": 117480024,
+     "chrstop": 117668664
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060931.1",
+     "chrstart": 118795360,
+     "chrstop": 118984025
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000007.14",
+     "chrstart": 117480024,
+     "chrstop": 117668664
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060931.1",
+     "chrstart": 118795360,
+     "chrstop": 118984025
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000007.14",
+     "chrstart": 117480024,
+     "chrstop": 117668664
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060931.1",
+     "chrstart": 118795360,
+     "chrstop": 118984025
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000007.14",
+     "chrstart": 117480024,
+     "chrstop": 117668664
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060931.1",
+     "chrstart": 118795360,
+     "chrstop": 118984025
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000007.14",
+     "chrstart": 117480024,
+     "chrstop": 117668664
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060931.1",
+     "chrstart": 118795360,
+     "chrstop": 118984025
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000007.13",
+     "chrstart": 117120078,
+     "chrstop": 117308718
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000007.13",
+     "chrstart": 117120078,
+     "chrstop": 117308718
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000007.13",
+     "chrstart": 117120016,
+     "chrstop": 117308718
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002135.2",
+     "chraccver": "AC_000068.1",
+     "chrstart": 116515450,
+     "chrstop": 116704153
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000139.1",
+     "chrstart": 111485639,
+     "chrstop": 111674188
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018918.2",
+     "chrstart": 117053368,
+     "chrstop": 117242162
+    }
+   ]
+  },
+  "115004": {
+   "uid": "115004",
+   "name": "CGAS",
+   "description": "cyclic GMP-AMP synthase",
+   "status": "",
+   "currentid": "",
+   "chromosome": "6",
+   "geneticsource": "genomic",
+   "maplocation": "6q13",
+   "otheraliases": "C6orf150, D4, MB21D1, h-cGAS",
+   "otherdesignations": "cyclic GMP-AMP synthase|2'3'-cGAMP synthase|DANGER family member 4|Mab-21 domain containing 1|cGAMP synthase|mab-21 domain-containing protein 1|protein MB21D1",
+   "nomenclaturesymbol": "CGAS",
+   "nomenclaturename": "cyclic GMP-AMP synthase",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "613973"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "6",
+     "chraccver": "NC_000006.12",
+     "chrstart": 73452296,
+     "chrstop": 73423710,
+     "exoncount": 5
+    }
+   ],
+   "geneweight": 40491,
+   "summary": "Enables several functions, including 2',3'-cyclic GMP-AMP synthase activity; molecular condensate scaffold activity; and phosphatidylinositol-4,5-bisphosphate binding activity. Involved in several processes, including antiviral innate immune response; paracrine signaling; and regulation of defense response. Located in nuclear body; plasma membrane; and site of double-strand break. Is active in cytoplasmic side of plasma membrane and cytosol. [provided by Alliance of Genome Resources, Oct 2026]",
+   "chrsort": "06",
+   "chrstart": 73423710,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000006.12",
+     "chrstart": 73452296,
+     "chrstop": 73423710
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060930.1",
+     "chrstart": 74628712,
+     "chrstop": 74600409
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000006.12",
+     "chrstart": 73452296,
+     "chrstop": 73423710
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060930.1",
+     "chrstart": 74628712,
+     "chrstop": 74600409
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000006.12",
+     "chrstart": 73452296,
+     "chrstop": 73423710
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060930.1",
+     "chrstart": 74628712,
+     "chrstop": 74600409
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000006.12",
+     "chrstart": 73452296,
+     "chrstop": 73423710
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060930.1",
+     "chrstart": 74628712,
+     "chrstop": 74600409
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000006.12",
+     "chrstart": 73452296,
+     "chrstop": 73423710
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060930.1",
+     "chrstart": 74628712,
+     "chrstop": 74600409
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000006.12",
+     "chrstart": 73452296,
+     "chrstop": 73423710
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060930.1",
+     "chrstart": 74628712,
+     "chrstop": 74600409
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000006.11",
+     "chrstart": 74162019,
+     "chrstop": 74133433
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000006.11",
+     "chrstart": 74162019,
+     "chrstop": 74133433
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000006.11",
+     "chrstart": 74162042,
+     "chrstop": 74134855
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000138.1",
+     "chrstart": 71360195,
+     "chrstop": 71333336
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018917.2",
+     "chrstart": 74328871,
+     "chrstop": 74301680
+    }
+   ]
+  },
+  "214763": {
+   "uid": "214763",
+   "name": "Cgas",
+   "description": "cyclic GMP-AMP synthase",
+   "status": "",
+   "currentid": "",
+   "chromosome": "9",
+   "geneticsource": "genomic",
+   "maplocation": "9 43.65 cM",
+   "otheraliases": "E330016A19Rik, Mb21d1",
+   "otherdesignations": "cyclic GMP-AMP synthase|2'3'-cGAMP synthase|Mab-21 domain containing 1|cGAMP synthase|mab-21 domain-containing protein 1",
+   "nomenclaturesymbol": "Cgas",
+   "nomenclaturename": "cyclic GMP-AMP synthase",
+   "nomenclaturestatus": "Official",
+   "mim": [],
+   "genomicinfo": [
+    {
+     "chrloc": "9",
+     "chraccver": "NC_000075.7",
+     "chrstart": 78350518,
+     "chrstop": 78337799,
+     "exoncount": 5
+    }
+   ],
+   "geneweight": 24465,
+   "summary": "The protein encoded by this gene is a DNA binding cytosolic protein that catalyzes the synthesis of cyclic guanosine monophosphate-adenosine monophosphate (cGAMP) after sensing the presence of DNA in the cytoplasm. cGAMP binds another protein, Stimulator of interferon genes (STING), leading to the induction of interferons, and a host immune response. Reduced expression of this gene inhibits interferon induction in the presence of some viral infections. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Jul 2014]",
+   "chrsort": "09",
+   "chrstart": 78337799,
+   "organism": {
+    "scientificname": "Mus musculus",
+    "commonname": "house mouse",
+    "taxid": 10090
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2024_02",
+     "assemblyaccver": "GCF_000001635.27",
+     "chraccver": "NC_000075.7",
+     "chrstart": 78350518,
+     "chrstop": 78337799
+    },
+    {
+     "annotationrelease": "RS_2023_04",
+     "assemblyaccver": "GCF_000001635.27",
+     "chraccver": "NC_000075.7",
+     "chrstart": 78350518,
+     "chrstop": 78337799
+    },
+    {
+     "annotationrelease": "108.20200622",
+     "assemblyaccver": "GCF_000001635.26",
+     "chraccver": "NC_000075.6",
+     "chrstart": 78443236,
+     "chrstop": 78430517
+    }
+   ]
+  },
+  "24898": {
+   "uid": "24898",
+   "name": "Slc6a3",
+   "description": "solute carrier family 6 member 3",
+   "status": "",
+   "currentid": "",
+   "chromosome": "1",
+   "geneticsource": "genomic",
+   "maplocation": "1p11",
+   "otheraliases": "Dat1",
+   "otherdesignations": "sodium-dependent dopamine transporter|DA transporter|DAT|solute carrier family 6 (neurotransmitter transporter), member 3|solute carrier family 6 (neurotransmitter transporter, dopamine), member 3",
+   "nomenclaturesymbol": "Slc6a3",
+   "nomenclaturename": "solute carrier family 6 member 3",
+   "nomenclaturestatus": "Official",
+   "mim": [],
+   "genomicinfo": [
+    {
+     "chrloc": "1",
+     "chraccver": "NC_086019.1",
+     "chrstart": 31578961,
+     "chrstop": 31537989,
+     "exoncount": 15
+    }
+   ],
+   "geneweight": 20101,
+   "summary": "Enables several functions, including amine binding activity; enzyme binding activity; and sodium:chloride symporter activity. Involved in several processes, including dopamine uptake involved in synaptic transmission; response to cAMP; and response to ethanol. Located in neuron projection and plasma membrane. Is active in dopaminergic synapse; postsynaptic membrane; and presynaptic membrane. Biomarker of Parkinsonism; heroin dependence; high grade glioma; hyperprolactinemia; and hypertension. Human ortholog(s) of this gene implicated in attention deficit hyperactivity disorder; classic dopamine transporter deficiency syndrome; mild cognitive impairment; nicotine dependence; and obesity. Orthologous to human SLC6A3 (solute carrier family 6 member 3). [provided by Alliance of Genome Resources, Oct 2026]",
+   "chrsort": "01",
+   "chrstart": 31537989,
+   "organism": {
+    "scientificname": "Rattus norvegicus",
+    "commonname": "Norway rat",
+    "taxid": 10116
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_08",
+     "assemblyaccver": "GCF_036323735.1",
+     "chraccver": "NC_086019.1",
+     "chrstart": 31578961,
+     "chrstop": 31537989
+    },
+    {
+     "annotationrelease": "RS_2026_08",
+     "assemblyaccver": "GCF_021556685.1",
+     "chraccver": "NC_141534.1",
+     "chrstart": 31012510,
+     "chrstop": 30971538
+    },
+    {
+     "annotationrelease": "RS_2024_02",
+     "assemblyaccver": "GCF_036323735.1",
+     "chraccver": "NC_086019.1",
+     "chrstart": 31578961,
+     "chrstop": 31537989
+    },
+    {
+     "annotationrelease": "RS_2023_06",
+     "assemblyaccver": "GCF_015227675.2",
+     "chraccver": "NC_051336.1",
+     "chrstart": 29750412,
+     "chrstop": 29709442
+    }
+   ]
+  },
+  "2876": {
+   "uid": "2876",
+   "name": "GPX1",
+   "description": "glutathione peroxidase 1",
+   "status": "",
+   "currentid": "",
+   "chromosome": "3",
+   "geneticsource": "genomic",
+   "maplocation": "3p21.31",
+   "otheraliases": "GPXD, GSHPX1",
+   "otherdesignations": "glutathione peroxidase 1|GSHPx-1|cellular glutathione peroxidase|phospholipid-hydroperoxide glutathione peroxidase GPX1|selenoprotein GPX1",
+   "nomenclaturesymbol": "GPX1",
+   "nomenclaturename": "glutathione peroxidase 1",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "138320"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "3",
+     "chraccver": "NC_000003.12",
+     "chrstart": 49358352,
+     "chrstop": 49357175,
+     "exoncount": 2
+    }
+   ],
+   "geneweight": 26018,
+   "summary": "The protein encoded by this gene belongs to the glutathione peroxidase family, members of which catalyze the reduction of organic hydroperoxides and hydrogen peroxide (H2O2) by glutathione, and thereby protect cells against oxidative damage. Other studies indicate that H2O2 is also essential for growth-factor mediated signal transduction, mitochondrial function, and maintenance of thiol redox-balance; therefore, by limiting H2O2 accumulation, glutathione peroxidases are also involved in modulating these processes. Several isozymes of this gene family exist in vertebrates, which vary in cellular location and substrate specificity. This isozyme is the most abundant, is ubiquitously expressed and localized in the cytoplasm, and whose preferred substrate is hydrogen peroxide. It is also a selenoprotein, containing the rare amino acid selenocysteine (Sec) at its active site. Sec is encoded by the UGA codon, which normally signals translation termination. The 3' UTRs of selenoprotein mRNAs contain a conserved stem-loop structure, designated the Sec insertion sequence (SECIS) element, that is necessary for the recognition of UGA as a Sec codon, rather than as a stop signal. This gene contains an in-frame GCG trinucleotide repeat in the coding region, and three alleles with 4, 5 or 6 repeats have been found in the human population. The allele with 4 GCG repeats has been significantly associated with breast cancer risk in premenopausal women. Alternatively spliced transcript variants have been found for this gene. Pseudogenes of this locus have been identified on chromosomes X and 21. [provided by RefSeq, Aug 2017]",
+   "chrsort": "03",
+   "chrstart": 49357175,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000003.12",
+     "chrstart": 49358352,
+     "chrstop": 49357175
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060927.1",
+     "chrstart": 49387725,
+     "chrstop": 49386554
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000003.12",
+     "chrstart": 49358352,
+     "chrstop": 49357175
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060927.1",
+     "chrstart": 49387725,
+     "chrstop": 49386554
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000003.12",
+     "chrstart": 49358352,
+     "chrstop": 49357175
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060927.1",
+     "chrstart": 49387725,
+     "chrstop": 49386554
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000003.12",
+     "chrstart": 49358352,
+     "chrstop": 49357175
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060927.1",
+     "chrstart": 49387725,
+     "chrstop": 49386554
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000003.12",
+     "chrstart": 49358352,
+     "chrstop": 49357175
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060927.1",
+     "chrstart": 49387725,
+     "chrstop": 49386554
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000003.12",
+     "chrstart": 49358352,
+     "chrstop": 49357175
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060927.1",
+     "chrstart": 49387725,
+     "chrstop": 49386554
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000003.11",
+     "chrstart": 49395785,
+     "chrstop": 49394608
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000003.11",
+     "chrstart": 49395785,
+     "chrstop": 49394608
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000003.11",
+     "chrstart": 49395790,
+     "chrstop": 49394608
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000135.1",
+     "chrstart": 49455269,
+     "chrstop": 49454090
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018914.2",
+     "chrstart": 49348600,
+     "chrstop": 49347421
+    }
+   ]
+  },
+  "2879": {
+   "uid": "2879",
+   "name": "GPX4",
+   "description": "glutathione peroxidase 4",
+   "status": "",
+   "currentid": "",
+   "chromosome": "19",
+   "geneticsource": "genomic",
+   "maplocation": "19p13.3",
+   "otheraliases": "GPx-4, GSHPx-4, MCSP, PHGPx, SMDS, snGPx, snPHGPx",
+   "otherdesignations": "phospholipid hydroperoxide glutathione peroxidase GPX4|epididymis secretory sperm binding protein|phospholipid hydroperoxidase|phospholipid hydroperoxide glutathione peroxidase, mitochondrial|selenoprotein GPX4|sperm nucleus glutathione peroxidase",
+   "nomenclaturesymbol": "GPX4",
+   "nomenclaturename": "glutathione peroxidase 4",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "138322"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "19",
+     "chraccver": "NC_000019.10",
+     "chrstart": 1103993,
+     "chrstop": 1106778,
+     "exoncount": 8
+    }
+   ],
+   "geneweight": 10227,
+   "summary": "The protein encoded by this gene belongs to the glutathione peroxidase family, members of which catalyze the reduction of hydrogen peroxide, organic hydroperoxides and lipid hydroperoxides, and thereby protect cells against oxidative damage. Several isozymes of this gene family exist in vertebrates, which vary in cellular location and substrate specificity. This isozyme has a high preference for lipid hydroperoxides and protects cells against membrane lipid peroxidation and cell death. It is also required for normal sperm development; thus, it has been identified as a 'moonlighting' protein because of its ability to serve dual functions as a peroxidase, as well as a structural protein in mature spermatozoa. Mutations in this gene are associated with Sedaghatian type of spondylometaphyseal dysplasia (SMDS). This isozyme is also a selenoprotein, containing the rare amino acid selenocysteine (Sec) at its active site. Sec is encoded by the UGA codon, which normally signals translation termination. The 3' UTRs of selenoprotein mRNAs contain a conserved stem-loop structure, designated the Sec insertion sequence (SECIS) element, that is necessary for the recognition of UGA as a Sec codon, rather than as a stop signal. Transcript variants resulting from alternative splicing or use of alternate promoters have been described to encode isoforms with different subcellular localization. [provided by RefSeq, Dec 2018]",
+   "chrsort": "19",
+   "chrstart": 1103993,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000019.10",
+     "chrstart": 1103993,
+     "chrstop": 1106778
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060943.1",
+     "chrstart": 1068659,
+     "chrstop": 1071444
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000019.10",
+     "chrstart": 1103993,
+     "chrstop": 1106778
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060943.1",
+     "chrstart": 1068659,
+     "chrstop": 1071444
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000019.10",
+     "chrstart": 1103993,
+     "chrstop": 1106778
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060943.1",
+     "chrstart": 1068659,
+     "chrstop": 1071444
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000019.10",
+     "chrstart": 1103993,
+     "chrstop": 1106778
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060943.1",
+     "chrstart": 1068659,
+     "chrstop": 1071444
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000019.10",
+     "chrstart": 1103993,
+     "chrstop": 1106778
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060943.1",
+     "chrstart": 1068659,
+     "chrstop": 1071444
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000019.10",
+     "chrstart": 1103993,
+     "chrstop": 1106778
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060943.1",
+     "chrstart": 1068659,
+     "chrstop": 1071444
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000019.9",
+     "chrstart": 1103992,
+     "chrstop": 1106777
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000019.9",
+     "chrstart": 1103992,
+     "chrstop": 1106777
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000019.9",
+     "chrstart": 1103935,
+     "chrstop": 1106786
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000151.1",
+     "chrstart": 877427,
+     "chrstop": 880270
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018930.2",
+     "chrstart": 1103528,
+     "chrstop": 1106379
+    }
+   ]
+  },
+  "3458": {
+   "uid": "3458",
+   "name": "IFNG",
+   "description": "interferon gamma",
+   "status": "",
+   "currentid": "",
+   "chromosome": "12",
+   "geneticsource": "genomic",
+   "maplocation": "12q15",
+   "otheraliases": "IFG, IFI, IMD69",
+   "otherdesignations": "interferon gamma|IFN-gamma|immune interferon",
+   "nomenclaturesymbol": "IFNG",
+   "nomenclaturename": "interferon gamma",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "147570"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "12",
+     "chraccver": "NC_000012.12",
+     "chrstart": 68159739,
+     "chrstop": 68154767,
+     "exoncount": 4
+    }
+   ],
+   "geneweight": 128863,
+   "summary": "This gene encodes a soluble cytokine that is a member of the type II interferon class. The encoded protein is secreted by cells of both the innate and adaptive immune systems. The active protein is a homodimer that binds to the interferon gamma receptor which triggers a cellular response to viral and microbial infections. Mutations in this gene are associated with an increased susceptibility to viral, bacterial and parasitic infections and to several autoimmune diseases. [provided by RefSeq, Dec 2015]",
+   "chrsort": "12",
+   "chrstart": 68154767,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000012.12",
+     "chrstart": 68159739,
+     "chrstop": 68154767
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060936.1",
+     "chrstart": 68139251,
+     "chrstop": 68134279
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000012.12",
+     "chrstart": 68159739,
+     "chrstop": 68154767
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060936.1",
+     "chrstart": 68139251,
+     "chrstop": 68134279
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000012.12",
+     "chrstart": 68159739,
+     "chrstop": 68154767
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060936.1",
+     "chrstart": 68139251,
+     "chrstop": 68134279
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000012.12",
+     "chrstart": 68159739,
+     "chrstop": 68154767
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060936.1",
+     "chrstart": 68139251,
+     "chrstop": 68134279
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000012.12",
+     "chrstart": 68159739,
+     "chrstop": 68154767
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060936.1",
+     "chrstart": 68139251,
+     "chrstop": 68134279
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000012.12",
+     "chrstart": 68159739,
+     "chrstop": 68154767
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060936.1",
+     "chrstart": 68139251,
+     "chrstop": 68134279
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000012.11",
+     "chrstart": 68553519,
+     "chrstop": 68548547
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000012.11",
+     "chrstart": 68553519,
+     "chrstop": 68548547
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000012.11",
+     "chrstart": 68553520,
+     "chrstop": 68548549
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000144.1",
+     "chrstart": 65604156,
+     "chrstop": 65599187
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018923.2",
+     "chrstart": 68521497,
+     "chrstop": 68516524
+    }
+   ]
+  },
+  "43740568": {
+   "uid": "43740568",
+   "name": "S",
+   "description": "surface glycoprotein",
+   "status": "",
+   "currentid": "",
+   "chromosome": "",
+   "geneticsource": "genomic",
+   "maplocation": "",
+   "otheraliases": "GU280_gp02, spike glycoprotein",
+   "otherdesignations": "surface glycoprotein",
+   "nomenclaturesymbol": "",
+   "nomenclaturename": "",
+   "nomenclaturestatus": "",
+   "mim": [],
+   "genomicinfo": [
+    {
+     "chrloc": "",
+     "chraccver": "NC_045512.2",
+     "chrstart": 21562,
+     "chrstop": 25383,
+     "exoncount": ""
+    }
+   ],
+   "geneweight": 56754,
+   "summary": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) is an enveloped, positive-sense, single-stranded RNA virus that causes coronavirus disease 2019 (COVID-19). Virus particles include the RNA genetic material and structural proteins needed for invasion of host cells. Once inside the cell the infecting RNA is used to encode structural proteins that make up virus particles, nonstructural proteins that direct virus assembly, transcription, replication and host control and accessory proteins whose function has not been determined.~ The structural proteins of SARS-CoV-2 include the envelope protein (E), spike or surface glycoprotein (S), membrane protein (M) and the nucleocapsid protein (N).  The spike glycoprotein is found on the outside of the virus particle and gives coronavirus viruses their crown-like appearance. This glycoprotein mediates attachment of the virus particle and entry into the host cell.  S protein is an important target for vaccine development, antibody therapies and diagnostic antigen-based tests.",
+   "chrsort": "~~last",
+   "chrstart": 999999999,
+   "organism": {
+    "scientificname": "Severe acute respiratory syndrome coronavirus 2",
+    "commonname": "",
+    "taxid": 2697049
+   },
+   "locationhist": []
+  },
+  "6530": {
+   "uid": "6530",
+   "name": "SLC6A2",
+   "description": "solute carrier family 6 member 2",
+   "status": "",
+   "currentid": "",
+   "chromosome": "16",
+   "geneticsource": "genomic",
+   "maplocation": "16q12.2",
+   "otheraliases": "NAT1, NET, NET1, SLC6A5",
+   "otherdesignations": "sodium-dependent noradrenaline transporter|neurotransmitter transporter|norepinephrine transporter|solute carrier family 6 (neurotransmitter transporter), member 2|solute carrier family 6 (neurotransmitter transporter, noradrenalin), member 2|solute carrier family 6 member 5",
+   "nomenclaturesymbol": "SLC6A2",
+   "nomenclaturename": "solute carrier family 6 member 2",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "163970"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "16",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55655987,
+     "chrstop": 55706191,
+     "exoncount": 18
+    }
+   ],
+   "geneweight": 26392,
+   "summary": "This gene encodes a member of the sodium:neurotransmitter symporter family. This member is a multi-pass membrane protein, which is responsible for reuptake of norepinephrine into presynaptic nerve terminals and is a regulator of norepinephrine homeostasis. Mutations in this gene cause orthostatic intolerance, a syndrome characterized by lightheadedness, fatigue, altered mentation and syncope. Alternatively spliced transcript variants encoding different isoforms have been identified in this gene.[provided by RefSeq, Feb 2010]",
+   "chrsort": "16",
+   "chrstart": 55655987,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55655987,
+     "chrstop": 55706191
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61454122,
+     "chrstop": 61504415
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55655987,
+     "chrstop": 55706191
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61454122,
+     "chrstop": 61504415
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55655987,
+     "chrstop": 55706191
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61454122,
+     "chrstop": 61504415
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55655987,
+     "chrstop": 55706191
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61454122,
+     "chrstop": 61504415
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55655987,
+     "chrstop": 55706191
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61454122,
+     "chrstop": 61504415
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000016.10",
+     "chrstart": 55655987,
+     "chrstop": 55706191
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060940.1",
+     "chrstart": 61454122,
+     "chrstop": 61504415
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000016.9",
+     "chrstart": 55689899,
+     "chrstop": 55740103
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000016.9",
+     "chrstart": 55689899,
+     "chrstop": 55740103
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000016.9",
+     "chrstart": 55689541,
+     "chrstop": 55740103
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000148.1",
+     "chrstart": 41576865,
+     "chrstop": 41627543
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018927.2",
+     "chrstart": 57096803,
+     "chrstop": 57147471
+    }
+   ]
+  },
+  "6531": {
+   "uid": "6531",
+   "name": "SLC6A3",
+   "description": "solute carrier family 6 member 3",
+   "status": "",
+   "currentid": "",
+   "chromosome": "5",
+   "geneticsource": "genomic",
+   "maplocation": "5p15.33",
+   "otheraliases": "DAT, DAT1, PKDYS, PKDYS1",
+   "otherdesignations": "sodium-dependent dopamine transporter|DA transporter|dopamine transporter 1|solute carrier family 6 (neurotransmitter transporter), member 3|solute carrier family 6 (neurotransmitter transporter, dopamine), member 3",
+   "nomenclaturesymbol": "SLC6A3",
+   "nomenclaturename": "solute carrier family 6 member 3",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "126455"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "5",
+     "chraccver": "NC_000005.10",
+     "chrstart": 1445439,
+     "chrstop": 1392793,
+     "exoncount": 15
+    }
+   ],
+   "geneweight": 69047,
+   "summary": "This gene encodes a dopamine transporter which is a member of the sodium- and chloride-dependent neurotransmitter transporter family. The 3' UTR of this gene contains a 40 bp tandem repeat, referred to as a variable number tandem repeat or VNTR, which can be present in 3 to 11 copies. Variation in the number of repeats is associated with idiopathic epilepsy, attention-deficit hyperactivity disorder, dependence on alcohol and cocaine, susceptibility to Parkinson disease and protection against nicotine dependence.[provided by RefSeq, Nov 2009]",
+   "chrsort": "05",
+   "chrstart": 1392793,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000005.10",
+     "chrstart": 1445439,
+     "chrstop": 1392793
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NT_187547.1",
+     "chrstart": 64332,
+     "chrstop": 121214
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060929.1",
+     "chrstart": 1357404,
+     "chrstop": 1303171
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000005.10",
+     "chrstart": 1445439,
+     "chrstop": 1392793
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NT_187547.1",
+     "chrstart": 64332,
+     "chrstop": 121214
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060929.1",
+     "chrstart": 1357404,
+     "chrstop": 1303171
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000005.10",
+     "chrstart": 1445439,
+     "chrstop": 1392793
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NT_187547.1",
+     "chrstart": 64332,
+     "chrstop": 121214
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060929.1",
+     "chrstart": 1357404,
+     "chrstop": 1303171
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000005.10",
+     "chrstart": 1445439,
+     "chrstop": 1392793
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NT_187547.1",
+     "chrstart": 64332,
+     "chrstop": 121214
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060929.1",
+     "chrstart": 1357404,
+     "chrstop": 1303171
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000005.10",
+     "chrstart": 1445439,
+     "chrstop": 1392793
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NT_187547.1",
+     "chrstart": 64332,
+     "chrstop": 121214
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060929.1",
+     "chrstart": 1357404,
+     "chrstop": 1303171
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000005.10",
+     "chrstart": 1445439,
+     "chrstop": 1392793
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NT_187547.1",
+     "chrstart": 64332,
+     "chrstop": 121214
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060929.1",
+     "chrstart": 1357404,
+     "chrstop": 1303171
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000005.9",
+     "chrstart": 1445554,
+     "chrstop": 1392908
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000005.9",
+     "chrstart": 1445554,
+     "chrstop": 1392908
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000005.9",
+     "chrstart": 1445542,
+     "chrstop": 1392904
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000137.1",
+     "chrstart": 1426891,
+     "chrstop": 1373679
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018916.2",
+     "chrstart": 1445527,
+     "chrstop": 1392819
+    }
+   ]
+  },
+  "6532": {
+   "uid": "6532",
+   "name": "SLC6A4",
+   "description": "solute carrier family 6 member 4",
+   "status": "",
+   "currentid": "",
+   "chromosome": "17",
+   "geneticsource": "genomic",
+   "maplocation": "17q11.2",
+   "otheraliases": "5-HTT, 5-HTTLPR, 5HTT, HTT, OCD1, SERT, SERT1, hSERT",
+   "otherdesignations": "sodium-dependent serotonin transporter|5-hydroxytryptamine (serotonin) transporter|5HT transporter|Na+/Cl- dependent serotonin transporter|serotonin transporter 1|solute carrier family 6 (neurotransmitter transporter), member 4|solute carrier family 6 (neurotransmitter transporter, serotonin), member 4",
+   "nomenclaturesymbol": "SLC6A4",
+   "nomenclaturename": "solute carrier family 6 member 4",
+   "nomenclaturestatus": "Official",
+   "mim": [
+    "182138"
+   ],
+   "genomicinfo": [
+    {
+     "chrloc": "17",
+     "chraccver": "NC_000017.11",
+     "chrstart": 30235696,
+     "chrstop": 30194318,
+     "exoncount": 15
+    }
+   ],
+   "geneweight": 177425,
+   "summary": "This gene encodes an integral membrane protein that transports the neurotransmitter serotonin from synaptic spaces into presynaptic neurons. The encoded protein terminates the action of serotonin and recycles it in a sodium-dependent manner. This protein is a target of psychomotor stimulants, such as amphetamines and cocaine, and is a member of the sodium:neurotransmitter symporter family. A repeat length polymorphism in the promoter of this gene has been shown to affect the rate of serotonin uptake. There have been conflicting results in the literature about the possible effect, if any, that this polymorphism may play in behavior and depression. [provided by RefSeq, May 2019]",
+   "chrsort": "17",
+   "chrstart": 30194318,
+   "organism": {
+    "scientificname": "Homo sapiens",
+    "commonname": "human",
+    "taxid": 9606
+   },
+   "locationhist": [
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000017.11",
+     "chrstart": 30235696,
+     "chrstop": 30194318
+    },
+    {
+     "annotationrelease": "RS_2026_11",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060941.1",
+     "chrstart": 31180230,
+     "chrstop": 31138871
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000017.11",
+     "chrstart": 30235696,
+     "chrstop": 30194318
+    },
+    {
+     "annotationrelease": "RS_2025_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060941.1",
+     "chrstart": 31180230,
+     "chrstop": 31138871
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000017.11",
+     "chrstart": 30235696,
+     "chrstop": 30194318
+    },
+    {
+     "annotationrelease": "RS_2024_08",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060941.1",
+     "chrstart": 31180230,
+     "chrstop": 31138871
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000017.11",
+     "chrstart": 30235696,
+     "chrstop": 30194318
+    },
+    {
+     "annotationrelease": "RS_2023_10",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060941.1",
+     "chrstart": 31180230,
+     "chrstop": 31138871
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000017.11",
+     "chrstart": 30235696,
+     "chrstop": 30194318
+    },
+    {
+     "annotationrelease": "RS_2023_03",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060941.1",
+     "chrstart": 31180230,
+     "chrstop": 31138871
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_000001405.40",
+     "chraccver": "NC_000017.11",
+     "chrstart": 30235696,
+     "chrstop": 30194318
+    },
+    {
+     "annotationrelease": "110",
+     "assemblyaccver": "GCF_009914755.1",
+     "chraccver": "NC_060941.1",
+     "chrstart": 31180230,
+     "chrstop": 31138871
+    },
+    {
+     "annotationrelease": "RS_2024_09",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000017.10",
+     "chrstart": 28562714,
+     "chrstop": 28521336
+    },
+    {
+     "annotationrelease": "105.20220307",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000017.10",
+     "chrstart": 28562714,
+     "chrstop": 28521336
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000001405.25",
+     "chraccver": "NC_000017.10",
+     "chrstart": 28562985,
+     "chrstop": 28521336
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000002125.1",
+     "chraccver": "AC_000149.1",
+     "chrstart": 24773326,
+     "chrstop": 24731683
+    },
+    {
+     "annotationrelease": "105",
+     "assemblyaccver": "GCF_000306695.2",
+     "chraccver": "NC_018928.2",
+     "chrstart": 28625470,
+     "chrstop": 28583809
+    }
+   ]
+  },
+  "956309": {
+   "uid": "956309",
+   "name": "CHIKVgp1",
+   "description": "nonstructural polyprotein",
+   "status": "",
+   "currentid": "",
+   "chromosome": "",
+   "geneticsource": "",
+   "maplocation": "",
+   "otheraliases": "CHIKVgp1",
+   "otherdesignations": "nonstructural polyprotein",
+   "nomenclaturesymbol": "",
+   "nomenclaturename": "",
+   "nomenclaturestatus": "",
+   "mim": [],
+   "genomicinfo": [
+    {
+     "chrloc": "",
+     "chraccver": "NC_004162.2",
+     "chrstart": 76,
+     "chrstop": 7500,
+     "exoncount": ""
+    }
+   ],
+   "geneweight": 1913,
+   "summary": "",
+   "chrsort": "~~last",
+   "chrstart": 999999999,
+   "organism": {
+    "scientificname": "Chikungunya virus",
+    "commonname": "",
+    "taxid": 37124
+   },
+   "locationhist": []
+  }
+ }
+}

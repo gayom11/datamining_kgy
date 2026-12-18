@@ -1,7 +1,7 @@
 You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
 
 SECTION 9: Discussion and Limitations
-LENGTH: 756 words, and a HARD CEILING of 869 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
+LENGTH: 630 words, and a HARD CEILING of 724 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
 LANGUAGE: English. Plain declarative prose. No clinical recommendations.
 
 WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
@@ -20,8 +20,11 @@ Do not write any other file. Do not modify any existing file.
 - [C30] Requirement R04 was addressed by an alternative analysis whose acceptance has not been confirmed.
     VALUE: ALTERNATIVE_ANALYSIS_COMPLETED - INSTRUCTOR_APPROVAL_PENDING; new combinations proposed: 0; hazard rankings produced: 0; dose conditions explored: 0
     (qualify this in your own words, never copy this line's wording or any label: MUST STATE THIS CAVEAT: R04 as literally worded could be read as asking for a proposed drug combination. Proposing or ranking combinations is outside the declared safety scope, so it was not done, and R04 is NOT recorded as satisfied. Two separate things: R04 was not satisfied by a scope decision, whereas patient-level risk prediction is impossible because no patient-level genotype-plus-outcome data exist. Neither is the reason for the other.)
+- [C34] The project's own extended goal and the course requirement it was meant to serve are assessed separately and reach different verdicts.
+    VALUE: course requirement 3 (mixture-toxicity molecular analysis): FULFILLED; project extended goal R04 (individual-level risk prediction): NOT_FULFILLED; new combinations proposed 0, hazard rankings 0, dose conditions 0
+    (qualify this in your own words, never copy this line's wording or any label: MUST STATE THIS CAVEAT: these two verdicts are independent. The extended goal is still not fulfilled, because no patient-level genotype-plus-outcome data exist in public sources, and it is not retroactively marked satisfied. The requirement being met does not make the extended goal met, and the extended goal failing does not make the requirement unmet.)
 - [C21] Validation status of the whole pipeline.
-    VALUE: 22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 20/20 regression tests
+    VALUE: 22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 78/78 regression tests
 - [C22] Requirement R04 is not satisfied and is not treated as satisfied.
     VALUE: REQUIRES_CLARIFICATION_NOT_SATISFIED
     (qualify this in your own words, never copy this line's wording or any label: The safety scope excludes proposing or ranking combinations. The instructor's clarification is required.)
@@ -51,6 +54,11 @@ Section 1 gives the verdicts as a COMPACT TALLY plus the two that were lowered o
 A supplementary analysis traced where the interaction safety statements that official labels ALREADY make can be sourced. It is POST-HOC EXPLORATORY: it is not one of the six pre-declared hypotheses, it has no pre-declared threshold, and it must never be written as a confirmatory result or given a verdict word.
 Section 9 owns the CONSEQUENCES: the Phase 9 matching correction (counts changed, no classification changed), the two mediating genes missing from the integrated table, and the status of requirement R04 itself. Use claims C28, C29 and C30. Do not restate section 6's per-class counts.
 What the supplement did NOT do, and what the report must not suggest it did: propose a drug combination, rank or score combinations by hazard, explore dose or administration conditions, or link adverse-event reports to genotype at patient level. R04 is recorded as an alternative analysis whose acceptance by the course instructor has NOT been confirmed; it is not recorded as satisfied.
+
+=== THE MOLECULAR MECHANISM SUPPLEMENT (post-hoc exploratory) ===
+A later analysis asked the course's own mixture-toxicity question directly: does the drug act on several molecules tied to its own metabolism or to neurological adverse effects? It is POST-HOC EXPLORATORY, has no pre-declared threshold, and takes no verdict word. It counts SHARED NODES between the two sides. A shared node shows two lines of evidence meeting at one molecule. It does not show that a clinical interaction, additivity or synergy occurs, and pathway membership is not a measured effect of the drug.
+Section 9 owns the REQUIREMENT SEPARATION: claim C34. The course requirement and the project's own extended goal are assessed separately and reach different verdicts; neither verdict is the reason for the other, and the extended goal is still not fulfilled. Say once, not repeatedly, that no patient-level genotype-plus-outcome data exist. Do not restate section 6's overlap counts.
+Forbidden readings, which the report must not state or imply: that overlapping genes mean mixture toxicity exists; that shared pathway membership means clinical adverse effects increase; that database association means individual risk is higher; that more connected nodes mean stronger toxicity; that few publications mean an official warning lacks scientific basis; or that a partially known mechanism explains the whole clinical interaction. The number of product labels stating an interaction is not a measure of its risk, and the evidence tiers order traceability, not hazard.
 
 === HYPOTHESIS VERDICTS (use these words exactly) ===
 THE TALLY IS: NOT_EVALUABLE = 1, PARTIALLY_SUPPORTED = 2, SUPPORTED = 3. If you state a count, use exactly these numbers.

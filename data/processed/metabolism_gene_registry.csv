@@ -1,0 +1,4 @@
+gene_symbol,ncbi_gene_id,resolved_symbol,gene_description,organism,taxid,role,evidence_basis,lookup_status,db_name,record_id,source_url,retrieved
+CES1,1066,CES1,carboxylesterase 1,Homo sapiens,9606,DOCUMENTED_METABOLIC_ROUTE,named as a metabolic route in collected labelling or in collected ClinPGx annotations,RESOLVED,NCBI Gene,GeneID:1066,https://www.ncbi.nlm.nih.gov/gene/1066,2026-12-18
+CES2,1066,CES1,carboxylesterase 1,Homo sapiens,9606,DOCUMENTED_METABOLIC_ROUTE,named as a metabolic route in collected labelling or in collected ClinPGx annotations,RESOLVED,NCBI Gene,GeneID:1066,https://www.ncbi.nlm.nih.gov/gene/1066,2026-12-18
+CYP2D6,1565,CYP2D6,cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene),Homo sapiens,9606,DOCUMENTED_METABOLIC_ROUTE,named as a metabolic route in collected labelling or in collected ClinPGx annotations,RESOLVED,NCBI Gene,GeneID:1565,https://www.ncbi.nlm.nih.gov/gene/1565,2026-12-18

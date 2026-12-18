@@ -1,0 +1,8 @@
+source_db,compound,gene,protein,pathway,disease,total_entities,relations
+Open Targets Platform,0,312,0,0,28,340,1245
+Reactome,0,0,0,15,0,15,20
+NCBI Gene,0,14,0,0,0,14,0
+PubChem BioAssay,0,0,13,0,0,13,48
+KEGG,0,0,0,9,0,9,0
+UniProt,0,0,3,0,0,3,3
+PubChem,1,0,0,0,0,1,0

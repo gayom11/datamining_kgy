@@ -1,14 +1,14 @@
 check_id,check,expected,actual,status,note
 S01,required files present,0,0,PASS,
 S02,no stub-sized required files,0,0,PASS,
-S03,every script named in README exists,0,0,PASS,18 distinct scripts referenced
+S03,every script named in README exists,0,0,PASS,21 distinct scripts referenced
 S04,no broken file references in documentation,0,0,PASS,
-S05,all registered figures exist,0,0,PASS,17 figures
+S05,all registered figures exist,0,0,PASS,19 figures
 S06,no username or institution in tracked files,0,0,PASS,
 S07,no credentials in project-authored files,0,0,PASS,
 S08,redistribution-restricted inputs are git-ignored,0,0,PASS,
 S09,input manifest remains trackable,trackable,trackable,PASS,checksums and official URLs preserve the reproduction path
 S10,only the user-approved remote is configured,github.com/gayom11/datamining_kgy or none,['https://github.com/gayom11/datamining_kgy.git'],PASS,approved 2026-12-18; any other remote needs its own approval
 S12,local commits are pushed to the approved remote,0 unpushed,0 unpushed,PASS,run: git push origin main
-S11,local API cache lets collection be replayed on this machine,>0,138,PASS,"not in the submission (gitignored); the clone reproduces the analysis from committed extracts, verified separately"
-S13,"every analysis input is tracked, so a clone can rerun",all tracked,raw 54/54 processed 19/19 integrated 5/5,PASS,"clone verified: 8/8 scripts, 30 tests, 28/28 report checks, all 26 DOCX parts byte-identical"
+S11,local API cache lets collection be replayed on this machine,>0,151,PASS,"not in the submission (gitignored); the clone reproduces the analysis from committed extracts, verified separately"
+S13,"every analysis input is tracked, so a clone can rerun",all tracked,raw 65/65 processed 24/24 integrated 7/7,PASS,"clone verified: 8/8 scripts, 30 tests, 28/28 report checks, all 26 DOCX parts byte-identical"
