@@ -69,7 +69,7 @@ H6은 **가설이 예상한 방향과 반대**의 실측 결과다. 근거는 `d
 ## 검증
 
 ```
-python experiment/analysis/phase13_validate.py   # 22/22 PASS
+python experiment/analysis/phase13_validate.py   # 21 PASS / 1 INFO / 0 FAIL
 pytest tests/ -v                                  # 16/16 passed
 ```
 

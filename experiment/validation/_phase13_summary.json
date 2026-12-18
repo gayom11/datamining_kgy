@@ -1,7 +1,8 @@
 {
  "checks": 22,
- "passed": 22,
+ "passed": 21,
  "failed": 0,
+ "informational": 1,
  "figures": 14,
  "verdicts": {
   "H1": "PARTIALLY_SUPPORTED",

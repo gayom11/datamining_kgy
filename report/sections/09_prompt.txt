@@ -1,17 +1,18 @@
 You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
 
 SECTION 9: Discussion and Limitations
-LENGTH: about 630 words (this section is budgeted at 1.5 pages).
+LENGTH: about 630 words (this section is budgeted at 1.5 pages). Write close to that length; a section far shorter than its budget loses required content.
 LANGUAGE: English. Plain declarative prose. No clinical recommendations.
 
 WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
   report/sections/09_section.md
 Start the file with the heading:  ## 9. Discussion and Limitations
+Organise the body with numbered sub-headings in the form '### 9.1 <short title>'. Use one per distinct topic.
 Do not write any other file. Do not modify any existing file.
 
 === VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
 - [C21] Validation status of the whole pipeline.
-    VALUE: 22/22 automated checks, 20/20 tests
+    VALUE: 22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 20/20 regression tests
 - [C22] Requirement R04 is not satisfied and is not treated as satisfied.
     VALUE: REQUIRES_CLARIFICATION_NOT_SATISFIED
     (qualify this in your own words, never copy this line's wording or any label: The safety scope excludes proposing or ranking combinations. The instructor's clarification is required.)
@@ -83,5 +84,7 @@ The assembler replaces each {{table_name}} marker with the real table and a numb
 10. The conflict rate measures DISAGREEMENT between study results. Never call it an agreement rate or concordance rate.
 11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
 12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
+13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
+14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
 
 Write report/sections/09_section.md now.

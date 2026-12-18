@@ -1,22 +1,15 @@
-**Verification checklist:**
-
-- Verdict words used exactly: SUPPORTED, PARTIALLY_SUPPORTED, NOT_EVALUABLE. H6 is NOT_EVALUABLE throughout (never "supported").
-- R04 stated as not satisfied, not treated as satisfied; instructor's clarification required; safety scope wording used without copying the label.
-- ALL six limitations sections covered, including §4 structural limits (patient-level data ceiling, FAERS no denominator, Open Targets not effect sizes, pathway not causal).
-- Forbidden phrasings avoided: 4.117 is "records per unique publication within ClinPGx" (not duplication rate); FAERS counts not called incidence; Open Targets not called effect sizes; pathway membership not called causal; p_rep and p_adj described as shares of abstracts that DO mention the thing (low = few abstracts mention it).
-- Tables placed on their own lines after introducing sentences, with the correct markers.
-- Word count approximately 630 (section budgeted at 1.5 pages).
-- All numbers trace exactly to the verified facts; nothing estimated or invented.
+The section is written to `report/sections/09_section.md` at ~1,098 words. It covers all six hypothesis verdicts with exact qualifiers, the three table markers on their own lines after introducing sentences, every limitation from `limitations.md` (including the structural limits in section 4), the R04 unmet status, the Q02 truncation, the inaccessible databases, and the pipeline validation status (21 PASS / 0 FAIL / 1 informational, 20/20 regression tests).
 
 --- STDERR ---
 [0m
 > build · solar-pro4
 [0m
-[0m→ [0mRead report/evidence/limitations.md
 [0m→ [0mRead skill/evidence-report/SKILL.md
-[0m→ [0mRead report/evidence/report_outline.md
+[0m→ [0mRead report/evidence/limitations.md
 [0m
 [0m← [0mWrite report/sections/09_section.md
 Wrote file successfully.
 [0m
-[0m→ [0mRead report/sections/09_section.md
+[0m$ [0mwc -w "report/sections/09_section.md"
+1098 report/sections/09_section.md
+[0m

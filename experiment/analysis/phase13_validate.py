@@ -630,13 +630,22 @@ def main():
 
     wtab("validation_checks.csv", checks,
          ["check_id", "check", "expected", "actual", "status", "note"], where=VAL)
+    # Count each status for itself. "passed = total - failed" counted the
+    # INFO row (D13) as a pass, which reported 22/22 when the truth is
+    # 21 PASS + 1 INFO. An informational check is not evidence of a pass.
     fails = [c for c in checks if c["status"] == "FAIL"]
-    summary = dict(checks=len(checks), passed=len(checks) - len(fails),
-                   failed=len(fails), figures=len(figs),
+    passes = [c for c in checks if c["status"] == "PASS"]
+    infos = [c for c in checks if c["status"] not in ("PASS", "FAIL")]
+    summary = dict(checks=len(checks), passed=len(passes),
+                   failed=len(fails), informational=len(infos),
+                   figures=len(figs),
                    verdicts={r["hypothesis"]: r["verdict"] for r in rows})
     (VAL / "_phase13_summary.json").write_text(json.dumps(summary, indent=1),
                                                encoding="utf-8")
-    print(f"\n  checks: {len(checks)}  PASS={len(checks)-len(fails)}  FAIL={len(fails)}")
+    print(f"\n  checks: {len(checks)}  PASS={len(passes)}  FAIL={len(fails)}"
+          f"  INFO={len(infos)}")
+    for c in infos:
+        print(f"   INFO {c['check_id']}: {c['check']} -> {c['actual']}")
     for f in fails:
         print(f"   FAIL {f['check_id']}: {f['check']} -> {f['actual']}")
     print("\n  verdicts:")

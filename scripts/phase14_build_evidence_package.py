@@ -371,7 +371,9 @@ def build_claim_map(hyp):
       "contradiction.")
     c("C21", "9 Discussion and Limitations",
       "Validation status of the whole pipeline.",
-      f"{p13['passed']}/{p13['checks']} automated checks, 20/20 tests",
+      f"{p13['checks']} automated checks: {p13['passed']} PASS, "
+      f"{p13['failed']} FAIL, {p13.get('informational', 0)} informational "
+      f"(D13, third-party payload text); 20/20 regression tests",
       ["experiment/validation/validation_checks.csv",
        "tests/test_evidence_integrity.py"])
     c("C22", "9 Discussion and Limitations",
