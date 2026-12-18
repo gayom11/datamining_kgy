@@ -13,7 +13,8 @@
 | Phase 15 (재현성 + 제출 점검) | **완료** |
 | 최종 보고서 | `report/report.docx` · `report/report.pdf` — **19쪽**, 그림 9 / 표 11 |
 | `skill/evidence-report/SKILL.md` | **완료** (13개 절) |
-| GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` (사용자 승인 후 push 완료) |
+| GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` — **커밋 3건 미push (자격증명 만료, 사용자 인증 필요)** |
+| 최종 제출 판정 | **CONDITIONAL GO** — `docs/final_submission_report.md` |
 
 > **최종 보고서 본문은 Solar Pro4(`upstage/solar-pro4`)가 작성했다.**
 > 실행 에이전트는 프롬프트 구성·근거 제공·조립·검증만 수행했고 본문 문장을
