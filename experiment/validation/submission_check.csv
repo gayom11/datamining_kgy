@@ -8,5 +8,6 @@ S06,no username or institution in tracked files,0,0,PASS,
 S07,no credentials in project-authored files,0,0,PASS,
 S08,redistribution-restricted inputs are git-ignored,0,0,PASS,
 S09,input manifest remains trackable,trackable,trackable,PASS,checksums and official URLs preserve the reproduction path
-S10,no GitHub remote configured without approval,none,origin,FAIL,creating a remote and pushing requires the user's approval
+S10,only the user-approved remote is configured,github.com/gayom11/datamining_kgy or none,['https://github.com/gayom11/datamining_kgy.git'],PASS,approved 2026-12-18; any other remote needs its own approval
+S12,local commits are pushed to the approved remote,0 unpushed,1 unpushed,FAIL,run: git push origin main
 S11,API response cache present for offline rerun,>0,138,PASS,Phase 6-13 rerun without network access

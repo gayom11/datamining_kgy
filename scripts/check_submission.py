@@ -145,11 +145,21 @@ def main():
         "ignored" if rc == 0 else "trackable", rc != 0,
         "checksums and official URLs preserve the reproduction path")
 
-    rc, out = git("status", "--short")
-    rc2, remotes = git("remote")
-    chk("S10", "no GitHub remote configured without approval", "none",
-        remotes.strip() or "none", not remotes.strip(),
-        "creating a remote and pushing requires the user's approval")
+    # The user approved pushing to this repository on 2026-12-18, so the test
+    # is no longer "is there a remote" but "is it the approved one".
+    APPROVED = "github.com/gayom11/datamining_kgy"
+    rc2, remote_urls = git("remote", "-v")
+    urls = sorted({l.split()[1] for l in remote_urls.splitlines() if l.strip()})
+    unapproved = [u for u in urls if APPROVED not in u]
+    chk("S10", "only the user-approved remote is configured",
+        f"{APPROVED} or none", urls or "none", not unapproved,
+        "approved 2026-12-18; any other remote needs its own approval")
+
+    rc3, ahead = git("rev-list", "--count", "origin/main..HEAD")
+    pending = ahead.strip() if rc3 == 0 else "?"
+    chk("S12", "local commits are pushed to the approved remote", "0 unpushed",
+        f"{pending} unpushed", pending == "0",
+        "run: git push origin main")
 
     # --- offline reproducibility -------------------------------------------
     cache = list((ROOT / "data" / "cache").glob("*.json"))
