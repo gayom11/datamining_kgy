@@ -501,10 +501,11 @@ def verdicts():
       "or replication. They measure what abstracts say, not what the studies "
       "did. A full text may report correction without saying so in the "
       "abstract, so these are lower bounds on reporting. Absence of a mention "
-      "is NOT evidence that replication or clinical validation did not occur, "
-      "and this verdict must never be written as 'these associations were not "
-      "replicated'. What it supports is narrower: the assembled abstracts "
-      "mostly do not state that correction or replication was done.")
+      "is NOT evidence that replication or clinical validation did not occur. "
+      "The claim this verdict supports is narrower: the assembled abstracts "
+      "mostly do not state that correction or replication was done. The "
+      "stronger claim, that these associations were not replicated, has no "
+      "support here.")
 
     # --- H5: apply the >50% missingness gate per axis ------------------------
     axis_means = p12["axis_mean_conflict_rates"]

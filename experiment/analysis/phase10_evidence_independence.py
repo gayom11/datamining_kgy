@@ -142,6 +142,31 @@ def main():
           "n_cohort_keys", "n_significant", "n_null", "n_not_stated",
           "concordance", "replication_status"])
 
+    # A compact joint distribution of the two classification axes. The full
+    # 45-row table stays on disk; this is the whole cross-tabulation, not a
+    # selection, so no class and no negative result is dropped by using it.
+    axes = ["ALL_NULL", "ALL_POSITIVE", "CONFLICTING", "NOT_EVALUABLE"]
+    reps = ["SINGLE_STUDY", "CONFLICTING"]
+    srows = []
+    for cc in axes:
+        sub = [r for r in prows if r["concordance"] == cc]
+        row = dict(concordance=cc)
+        for rp in reps:
+            row[f"replication_{rp.lower()}"] = sum(
+                1 for r in sub if r["replication_status"] == rp)
+        row["pairs"] = len(sub)
+        row["of_which_adverse_reaction"] = sum(
+            1 for r in sub if "Toxicity" in r["phenotype_category"])
+        srows.append(row)
+    tot = dict(concordance="TOTAL")
+    for k in ("replication_single_study", "replication_conflicting", "pairs",
+              "of_which_adverse_reaction"):
+        tot[k] = sum(r[k] for r in srows)
+    srows.append(tot)
+    wtab("table_variant_replication_summary.csv", srows,
+         ["concordance", "replication_single_study", "replication_conflicting",
+          "pairs", "of_which_adverse_reaction"])
+
     single = sum(1 for r in prows if r["n_unique_pmids"] <= 1)
     frac_single = single / len(prows) if prows else 0
 

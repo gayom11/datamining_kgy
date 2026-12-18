@@ -1,0 +1,6 @@
+concordance,replication_single_study,replication_conflicting,pairs,of_which_adverse_reaction
+ALL_NULL,31,0,31,0
+ALL_POSITIVE,6,0,6,2
+CONFLICTING,1,4,5,1
+NOT_EVALUABLE,3,0,3,2
+TOTAL,41,4,45,5

@@ -1,7 +1,7 @@
 You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
 
 SECTION 1: Abstract and Introduction
-LENGTH: 504 words, and a HARD CEILING of 579 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
+LENGTH: 420 words, and a HARD CEILING of 482 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
 LANGUAGE: English. Plain declarative prose. No clinical recommendations.
 
 WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
@@ -14,6 +14,9 @@ Do not write any other file. Do not modify any existing file.
 
 === WHERE EACH THING IS SAID (do not repeat it) ===
 Section 1 gives the verdicts as a COMPACT TALLY plus the two that were lowered or withdrawn in the audit - no paragraph per hypothesis and no metric values. Section 9 is the ONLY place that argues each verdict with its metric and its caveats. Section 10 states what the study establishes and what it cannot, with NO metric values and NO per-hypothesis walkthrough. Writing the same six verdicts out in all three places is the single biggest source of wasted pages in this report; do not do it in your section.
+
+=== THE ABSTRACT IS NOT A SUMMARY OF THE AUDIT ===
+Do not narrate the history of how verdicts were revised or withdrawn; sections 8 and 9 own that. State what was collected, what was asked and what was found. Mention a verdict only as a result, never with its correction history.
 
 === ABSOLUTE RULES ===
 1. Use ONLY the values given above. If a number is not listed, do not write it. Never estimate, round differently, or infer a figure.
@@ -48,5 +51,8 @@ Section 1 gives the verdicts as a COMPACT TALLY plus the two that were lowered o
    - H6: the pre-declared gate (fewer than 5 records on either side) does NOT fire; both sides exceed it. The verdict is a post-hoc withdrawal of a circular test rather than a gate being met. An earlier draft recorded H6 as SUPPORTED using abs(difference), which discarded the direction the rule specifies; that verdict is withdrawn and H6 counts as no hypothesis passed.
 15. The report has a hard 20-page limit and is already near it. Say each thing ONCE, in the section that owns it. Do not restate the hypothesis list in the Abstract and again in the Conclusion; do not re-narrate which databases were collected outside section 2; do not repeat a safety limitation that section 9 already carries; do not describe execution mechanics that do not bear on a conclusion. Compression means removing repetition, never removing a number, a counterexample, a limitation, a source or a method.
 14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
+16. NEVER write a numbered cross-reference such as 'Table 2.1', 'Figure 3' or 'see Table 5'. You do not know the numbers: figures and tables are numbered by the assembler after all sections exist, and any number you invent will point at the wrong object or at nothing. Refer to a figure or table ONLY by placing its marker. If you must refer to one in prose, describe it ('the coverage table below') and place the marker; do not number it.
+17. NEVER write a caption line yourself. The assembler writes every caption from the registry. A line you write such as 'Table 2.1 records per database.' becomes a duplicate caption next to the real one. Place the marker and nothing else.
+18. Output plain prose and markers only. No markdown code fences, no backticks, no bullet syntax, no heading markup beyond the single section heading. A stray ``` reaches the reader as literal text.
 
 Write report/sections/01_section.md now.

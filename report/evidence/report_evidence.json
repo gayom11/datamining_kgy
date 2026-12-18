@@ -25,7 +25,7 @@
   "processed_rows": 5971,
   "evidence_master_rows": 3886,
   "figures": 19,
-  "tables": 39,
+  "tables": 40,
   "references": 1046
  },
  "integration": {
@@ -226,7 +226,7 @@
    "verdict": "SUPPORTED",
    "metric_value": "p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)",
    "pre_declared_rule": "SUPPORTED iff p_rep<0.5 OR p_adj<0.5; NOT_EVALUABLE if <5 assessable",
-   "interpretation_note": "p_adj and p_rep are REPORTING rates, as the pre-declared metric names them: the share of abstracts that MENTION multiple-testing correction or replication. They measure what abstracts say, not what the studies did. A full text may report correction without saying so in the abstract, so these are lower bounds on reporting. Absence of a mention is NOT evidence that replication or clinical validation did not occur, and this verdict must never be written as 'these associations were not replicated'. What it supports is narrower: the assembled abstracts mostly do not state that correction or replication was done.",
+   "interpretation_note": "p_adj and p_rep are REPORTING rates, as the pre-declared metric names them: the share of abstracts that MENTION multiple-testing correction or replication. They measure what abstracts say, not what the studies did. A full text may report correction without saying so in the abstract, so these are lower bounds on reporting. Absence of a mention is NOT evidence that replication or clinical validation did not occur. The claim this verdict supports is narrower: the assembled abstracts mostly do not state that correction or replication was done. The stronger claim, that these associations were not replicated, has no support here.",
    "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
    "status": "CONFIRMATORY"
   },
@@ -258,7 +258,7 @@
    "claim": "Sixteen of nineteen registered databases were reachable; fourteen yielded collected records; thirteen contribute rows to the integrated evidence table.",
    "value": "16 / 14 / 13",
    "evidence_files": "config/database_registry.csv;docs/feasibility_report.md;experiment/tables/table_db_coverage.csv",
-   "caveat": "The three counts measure different things. Ensembl was collected but used only for identifier mapping, so it appears in entity_mapping.csv and not in evidence_master.csv."
+   "caveat": "MUST STATE THIS CAVEAT: the three counts measure different things and the arithmetic is 14 = 13 + 1. The 14 collected databases are the 13 that contribute rows to evidence_master.csv PLUS Ensembl. Ensembl is NOT one of the 13: it was collected for identifier mapping only, so it appears in entity_mapping.csv and contributes zero rows to evidence_master.csv. Two statements that would be false: that one of the thirteen contributing databases was mapping-only, and that the thirteen are 'the collecting databases'. Fourteen collected; thirteen contribute."
   },
   {
    "claim_id": "C02",
@@ -266,7 +266,7 @@
    "claim": "Three databases were unreachable and recorded as BLOCKED; two more were reachable but deliberately left uncollected, so five of nineteen yielded no records.",
    "value": "BLOCKED (unreachable) 3: ChEMBL, CTD, IUPHAR/BPS. Reachable but NOT_COLLECTED by scope decision 2: gnomAD, NCBI BioProject. NOT_COLLECTED total = 5 of 19.",
    "evidence_files": "config/database_registry.csv;docs/feasibility_report.md",
-   "caveat": "Do not write that three databases were not collected: three were BLOCKED, five were not collected. gnomAD and NCBI BioProject were reachable and were dropped by a scope decision, which is a different fact from an access failure. ChEMBL returned HTTP 500/504 from the API while its website returned 200, indicating a server-side gateway fault. Its role was covered by PubChem BioAssay; ChEMBL's unit-normalised activity values were not obtained."
+   "caveat": "The count of databases not collected is five, not three: three were BLOCKED and two more were dropped by scope. gnomAD and NCBI BioProject were reachable and were dropped by a scope decision, which is a different fact from an access failure. ChEMBL returned HTTP 500/504 from the API while its website returned 200, indicating a server-side gateway fault. Its role was covered by PubChem BioAssay; ChEMBL's unit-normalised activity values were not obtained."
   },
   {
    "claim_id": "C03",
@@ -321,7 +321,7 @@
    "section": "5 Pharmacogenomic Evidence Analysis",
    "claim": "Most gene x phenotype pairs rest on a single publication.",
    "value": "41 of 45 pairs (91.1%)",
-   "evidence_files": "experiment/tables/table_variant_replication.csv;experiment/tables/table_cohort_independence.csv",
+   "evidence_files": "experiment/tables/table_variant_replication_summary.csv;experiment/tables/table_cohort_independence.csv",
    "caveat": "the 45 is a count of DISTINCT pairs, not of studies or records Counting by cohort signature instead gives 39 of 45."
   },
   {
@@ -354,7 +354,7 @@
    "claim": "A zero publication-traceability rate has two different causes that must not be merged: some record types have no PMID field at all, while DailyMed has the field and leaves it empty.",
    "value": "NO PMID FIELD (3 classes): Reactome/KEGG pathway 21 rows, STRING interaction 260 rows, openFDA FAERS aggregate 58 rows. FIELD PRESENT BUT EMPTY IN EVERY ROW (1 class): DailyMed label section, linked_pmid empty in all 66 rows. POPULATED (2 classes): PubChem BioAssay 158/274, ClinPGx 197/197.",
    "evidence_files": "experiment/tables/table_pmid_schema_availability.csv;experiment/tables/table_evidence_traceability.csv",
-   "caveat": "Do NOT write that DailyMed has no PMID field: it has linked_pmid and every value is NA. An absent field means there was never a place to record a citation; an empty field means the source supplied none. Only the first three classes make a 0% rate a property of the format. This is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE."
+   "caveat": "DailyMed does have a PMID field, linked_pmid, and every value in it is NA; the statement that DailyMed has no PMID field is false. An absent field means there was never a place to record a citation; an empty field means the source supplied none. Only the first three classes make a 0% rate a property of the format. This is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE."
   },
   {
    "claim_id": "C14",
@@ -474,7 +474,7 @@
    "claim": "Only one of the axes surviving the missingness gate reduced disagreement; the other two increased it.",
    "value": "base conflict rate 0.833 over 6 evaluable groups. Per-axis mean conflict rate: {\"ancestry\": 0.583, \"cohort_size\": 0.933, \"study_design\": 0.667, \"age_group\": 1.0}. REDUCED below base: {\"ancestry\": 0.583, \"study_design\": 0.667}. INCREASED above base: {\"cohort_size\": 0.9333333333333332, \"age_group\": 1.0}.",
    "evidence_files": "experiment/tables/table_h5_stratification.csv;experiment/figures/fig_pgx_evidence_matrix.png",
-   "caveat": "age_group is 1.0 and cohort_size is 0.933 against a base of 0.833, so both INCREASED disagreement. Never write that age_group reduced it. After the gate removed ancestry, study_design is the ONLY remaining axis that reduced disagreement, which is what satisfies the pre-declared 'at least one axis' condition - by a single axis."
+   "caveat": "age_group is 1.0 and cohort_size is 0.933 against a base of 0.833, so both INCREASED disagreement, so age_group did not reduce it. After the gate removed ancestry, study_design is the ONLY remaining axis that reduced disagreement, which is what satisfies the pre-declared 'at least one axis' condition - by a single axis."
   },
   {
    "claim_id": "C18",
@@ -496,7 +496,7 @@
    "claim_id": "C20",
    "section": "8 Attempts, Errors and Improvements",
    "claim": "Errors found and corrected during the study, including two that changed a hypothesis verdict.",
-   "value": "56 logged attempts; H3 and H6 verdicts lowered in the final audit",
+   "value": "60 logged attempts; H3 and H6 verdicts lowered in the final audit",
    "evidence_files": "experiment/attempt_log.md;docs/final_scientific_audit.md;docs/decision_log.md",
    "caveat": ""
   },
@@ -505,14 +505,14 @@
    "section": "5 Pharmacogenomic Evidence Analysis",
    "claim": "The 45 gene-by-phenotype pairs are classified on TWO independent axes, and each axis has its own 'conflicting' count.",
    "value": "replication_status axis: CONFLICTING 4, SINGLE_STUDY 41. concordance axis: ALL_NULL 31, ALL_POSITIVE 6, CONFLICTING 5, NOT_EVALUABLE 3. Both sum to 45.",
-   "evidence_files": "experiment/tables/table_variant_replication.csv",
-   "caveat": "These are different classifications of the same 45 pairs, not inconsistent counts. State which axis each number comes from whenever a 'conflicting' count is given, or the two will read as a contradiction."
+   "evidence_files": "experiment/tables/table_variant_replication_summary.csv",
+   "caveat": "The summary table is the full joint distribution of the two axes, not a selection: every class and every null result is in it, and the full 45-row table remains at experiment/tables/table_variant_replication.csv. These are different classifications of the same 45 pairs, not inconsistent counts. State which axis each number comes from whenever a 'conflicting' count is given, or the two will read as a contradiction."
   },
   {
    "claim_id": "C21",
    "section": "9 Discussion and Limitations",
    "claim": "Validation status of the whole pipeline.",
-   "value": "22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 78/78 regression tests",
+   "value": "22 automated checks: 21 PASS, 0 FAIL, 1 informational (D13, third-party payload text); 95/95 regression tests",
    "evidence_files": "experiment/validation/validation_checks.csv;tests/test_evidence_integrity.py",
    "caveat": ""
   },
@@ -554,7 +554,7 @@
    "claim": "H4 verdict: Some reported associations lack independent replication or clinical validation.",
    "value": "SUPPORTED — p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)",
    "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
-   "caveat": "p_adj and p_rep are REPORTING rates, as the pre-declared metric names them: the share of abstracts that MENTION multiple-testing correction or replication. They measure what abstracts say, not what the studies did. A full text may report correction without saying so in the abstract, so these are lower bounds on reporting. Absence of a mention is NOT evidence that replication or clinical validation did not occur, and this verdict must never be written as 'these associations were not replicated'. What it supports is narrower: the assembled abstracts mostly do not state that correction or replication was done."
+   "caveat": "p_adj and p_rep are REPORTING rates, as the pre-declared metric names them: the share of abstracts that MENTION multiple-testing correction or replication. They measure what abstracts say, not what the studies did. A full text may report correction without saying so in the abstract, so these are lower bounds on reporting. Absence of a mention is NOT evidence that replication or clinical validation did not occur. The claim this verdict supports is narrower: the assembled abstracts mostly do not state that correction or replication was done. The stronger claim, that these associations were not replicated, has no support here."
   },
   {
    "claim_id": "C-H5",

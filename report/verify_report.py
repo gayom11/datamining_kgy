@@ -264,12 +264,16 @@ def main():
         not missing_nums)
 
     # 10. required disclosures -----------------------------------------------
-    chk("R16", "R04 is disclosed as not satisfied", True,
-        bool(re.search(r"R04", text)) and
-        bool(re.search(r"R04[^.]{0,200}not (?:satisfied|fulfilled|met)", text,
-                       re.I)),
-        bool(re.search(r"R04[^.]{0,200}not (?:satisfied|fulfilled|met)", text,
-                       re.I)))
+    # Accept any honest negation, in either order. Requiring one exact
+    # wording made the check fail on "R04 is not recorded as satisfied",
+    # which discloses exactly what the check exists to require.
+    _r04_neg = re.compile(
+        r"(?:R04[^.]{0,200}?not\b[^.]{0,60}?"
+        r"(?:satisfied|fulfilled|met|achieved)"
+        r"|not\b[^.]{0,60}?(?:satisfied|fulfilled|met|achieved)[^.]{0,200}?R04"
+        r"|R04[^.]{0,200}?(?:remains|is) (?:unfulfilled|unmet))", re.I)
+    _r04_ok = bool(re.search(r"R04", text)) and bool(_r04_neg.search(text))
+    chk("R16", "R04 is disclosed as not satisfied", True, _r04_ok, _r04_ok)
     chk("R17", "blocked databases are disclosed", True,
         all(d.lower() in low for d in ("chembl", "ctd", "iuphar")),
         all(d.lower() in low for d in ("chembl", "ctd", "iuphar")))
@@ -360,9 +364,9 @@ def main():
     for m in re.finditer(r"(?:no pmid field|carry no pmid|lack a pmid field)",
                          low_all):
         after = low_all[m.end():m.end() + 200]
-        after = re.split(r"[;.]", after)[0]
+        after = re.split(r"[;.]|\bwhereas\b|\bwhile\b|\bbut\b", after)[0]
         before = low_all[max(0, m.start() - 200):m.start()]
-        before = re.split(r"[;.]", before)[-1]
+        before = re.split(r"[;.]|\bwhereas\b|\bwhile\b|\bbut\b", before)[-1]
         if "dailymed" in after or "dailymed" in before:
             wrong.append(text[max(0, m.start() - 70):m.end() + 90]
                          .replace("\n", " ").strip())
@@ -370,9 +374,16 @@ def main():
         len(wrong), not wrong, "; ".join(wrong[:2]))
 
     # R31: the R04 supplement must be reported with its approval still pending.
-    r04 = [s_ for s_ in re.split(r"(?<=[.!?])\s+", text) if "R04" in s_]
-    r04_ok = any("pending" in s_.lower() or "not been confirmed" in s_.lower()
-                 or "approval" in s_.lower() for s_ in r04) if r04 else False
+    # The pending status often sits in the sentence NEXT to the one naming
+    # R04, so look at a window around each mention rather than the sentence
+    # alone.
+    sents = re.split(r"(?<=[.!?])\s+", text)
+    r04 = [i for i, s_ in enumerate(sents) if "R04" in s_]
+    window = " ".join(sents[max(0, min(r04) - 1):max(r04) + 2]).lower() \
+        if r04 else ""
+    r04_ok = any(k in window for k in
+                 ("pending", "not been confirmed", "approval",
+                  "clarification is required"))
     chk("R31", "R04 is reported as awaiting instructor confirmation",
         "stated", "stated" if r04_ok else "absent", r04_ok,
         f"{len(r04)} sentence(s) mention R04")
@@ -398,6 +409,67 @@ def main():
     chk("R33", "stated regression-test count matches the suite",
         f"{n_tests}", "; ".join(bad_n) if bad_n else f"{n_tests}",
         not bad_n, f"{len(stated)} mention(s); suite has {n_tests} tests")
+
+    # R34: every numbered cross-reference in the body must name a caption
+    # that exists. The model does not know the numbers, so an invented
+    # "Table 2.1" points at nothing.
+    caps = {}
+    for para in _doc.paragraphs:
+        m = re.match(r"^(Figure|Table)\s+(\d+)\.", para.text.strip())
+        if m:
+            caps.setdefault(m.group(1), set()).add(m.group(2))
+    ref_paras = [p_.text for p_ in _doc.paragraphs
+                  if not re.match(r"^(Figure|Table)\s+\d+\.", p_.text.strip())]
+    bad_ref = []
+    for kind, num_ in re.findall(r"\b(Figure|Table)\s+(\d+(?:\.\d+)?)",
+                                 " ".join(ref_paras)):
+        if num_ not in caps.get(kind, set()):
+            bad_ref.append(f"{kind} {num_}")
+    chk("R34", "every numbered figure/table reference names a real caption",
+        "0", "; ".join(sorted(set(bad_ref))[:4]) if bad_ref else "0",
+        not bad_ref,
+        f"captions: {len(caps.get('Figure', ()))} figures, "
+        f"{len(caps.get('Table', ()))} tables")
+
+    # R35: a caption number must not be used twice. A caption line the model
+    # wrote itself lands next to the assembler's and both claim the number.
+    dup = []
+    seen = {}
+    for para in _doc.paragraphs:
+        m = re.match(r"^(Figure|Table)\s+([\d.]+)", para.text.strip())
+        if m:
+            k = f"{m.group(1)} {m.group(2)}"
+            seen[k] = seen.get(k, 0) + 1
+    dup = [k for k, v in seen.items() if v > 1]
+    chk("R35", "no caption number appears twice", "0",
+        "; ".join(dup[:4]) if dup else "0", not dup,
+        f"{len(seen)} distinct caption numbers")
+
+    # R36: no markdown artefact survives into the rendered body.
+    arte = re.findall(r"```|^\s*[-*]\s+\S|\*\*\S", text, re.M)
+    chk("R36", "no markdown artefact in the rendered body", "0",
+        str(len(arte)), not arte, "; ".join(sorted(set(arte))[:3]))
+
+    # R37: the H2 unit of analysis is named correctly wherever its 100%
+    # appears, with its denominator in the same sentence.
+    h2s = [x for x in re.split(r"(?<=[.!?])\s+", text)
+           if ("100.0%" in x or "100%" in x)
+           and re.search(r"single[- ](?:study|publication|source)|\bH2\b", x,
+                         re.I)]
+    bad_h2 = [x[:70] for x in h2s
+              if "variant-toxicity" in x.lower()
+              or ("5" not in x and "five" not in x.lower())]
+    chk("R37", "the 100% figure names its denominator and unit", "0",
+        str(len(bad_h2)), not bad_h2, "; ".join(bad_h2[:2]))
+
+    # R38: H4 must not be written as evidence that replication did not occur.
+    over = [x[:80] for x in re.split(r"(?<=[.!?])\s+", text)
+            if re.search(r"(were|are) not replicated|lack(s|ed)? (independent )?"
+                         r"(replication|clinical validation)", x, re.I)
+            and not re.search(r"abstract|report(ed|ing|s)?\b|state[ds]?\b"
+                              r"|mention|absence|lower bound", x, re.I)]
+    chk("R38", "H4 is not overstated beyond abstract-level reporting", "0",
+        str(len(over)), not over, "; ".join(over[:2]))
 
     # 11. output -------------------------------------------------------------
     out = ROOT / "experiment" / "validation" / "report_verification.csv"

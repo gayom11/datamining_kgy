@@ -22,7 +22,7 @@ experiment/tables/table_evidence_traceability.csv,supporting detail,,OPTIONAL,6,
 experiment/tables/table_evidence_types.csv,supporting detail,,OPTIONAL,12,38b7590e217a2717
 experiment/tables/table_generalizability_limits.csv,Generalisability limits of the PGx evidence,Section 9,RECOMMENDED,4,67075089511904c3
 experiment/tables/table_h5_stratification.csv,Conflict rate by stratification axis,Section 7,RECOMMENDED,19,0e9548c677b9fa76
-experiment/tables/table_hypothesis_verdicts.csv,Six hypothesis verdicts with pre-declared rules,Section 9,RECOMMENDED,6,683956c7e754228d
+experiment/tables/table_hypothesis_verdicts.csv,Six hypothesis verdicts with pre-declared rules,Section 9,RECOMMENDED,6,1a0aee5db962bd3c
 experiment/tables/table_identifier_mapping.csv,supporting detail,,OPTIONAL,4,8672cecb370ac235
 experiment/tables/table_missingness.csv,supporting detail,,OPTIONAL,9,e695794fba9eb096
 experiment/tables/table_mph_target_psychiatric_links.csv,supporting detail,,OPTIONAL,56,e42e11f878a32bcc
@@ -38,3 +38,4 @@ experiment/tables/table_safety_limitations.csv,Recorded limitations and countere
 experiment/tables/table_shared_nodes.csv,supporting detail,,OPTIONAL,99,8ded6082998077b3
 experiment/tables/table_study_heterogeneity.csv,supporting detail,,OPTIONAL,24,3d21661ed69b8bad
 experiment/tables/table_variant_replication.csv,supporting detail,,OPTIONAL,45,1b2ec6aa5781d32a
+experiment/tables/table_variant_replication_summary.csv,supporting detail,,OPTIONAL,5,343f440569b99865

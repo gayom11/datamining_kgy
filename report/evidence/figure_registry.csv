@@ -2,7 +2,7 @@ figure_file,caption,backing_table,suggested_section,priority,bytes,sha256_16,lib
 experiment/figures/fig_clinical_safety_evidence.png,Label statements versus retrievable primary literature,experiment/tables/table_safety_evidence.csv,Section 6,RECOMMENDED,75678,f9eb0c0f928f4c54,matplotlib
 experiment/figures/fig_database_coverage.png,"Evidence records contributed per database, by collection track",experiment/tables/table_db_coverage.csv,Section 2,RECOMMENDED,72156,84cbcbde180e0aef,matplotlib
 experiment/figures/fig_disease_association.png,"Psychiatric relevance from recorded relations, not from indication",experiment/tables/table_psychiatric_evidence.csv,Section 7,RECOMMENDED,97067,0bfc96bff27378f8,matplotlib
-experiment/figures/fig_evidence_concordance.png,Direction of reported findings; negative results retained,experiment/tables/table_variant_replication.csv,Section 5,RECOMMENDED,56413,48d3db8f5045c0c2,matplotlib
+experiment/figures/fig_evidence_concordance.png,Direction of reported findings; negative results retained,experiment/tables/table_variant_replication_summary.csv,Section 5,RECOMMENDED,56413,48d3db8f5045c0c2,matplotlib
 experiment/figures/fig_evidence_deduplication.png,Database records are not publications; replication status of 45 pairs,experiment/tables/table_evidence_deduplication.csv,Section 5,RECOMMENDED,58756,808f1e3ea9e6b4c3,matplotlib
 experiment/figures/fig_evidence_network.png,Evidence network; every edge carries a source record,experiment/tables/table_network_edges.csv,Section 4,RECOMMENDED,367611,edf4591d92390976,matplotlib
 experiment/figures/fig_evidence_types.png,"Evidence counted by type, not pooled into one score",experiment/tables/table_evidence_types.csv,Section 3,OPTIONAL,54340,0373116a25d60356,matplotlib

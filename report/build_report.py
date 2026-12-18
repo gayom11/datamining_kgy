@@ -35,21 +35,21 @@ MODEL = "upstage/solar-pro4"
 CALL_TIMEOUT = 1800
 
 SECTIONS = [
-    (1, "Abstract and Introduction", "1 Abstract and Introduction", 1.2),
+    (1, "Abstract and Introduction", "1 Abstract and Introduction", 1.0),
     (2, "Database Collection", "2 Database Collection", 1.3),
     (3, "Cross-Database Integration", "3 Cross-Database Integration", 1.5),
     (4, "Biological and Neurological Evidence",
      "4 Biological and Neurological Evidence", 1.6),
     (5, "Pharmacogenomic Evidence Analysis",
-     "5 Pharmacogenomic Evidence Analysis", 1.9),
+     "5 Pharmacogenomic Evidence Analysis", 1.7),
     (6, "Existing Clinical Safety Evidence",
      "6 Existing Clinical Safety Evidence", 2.2),
     (7, "Psychiatric Relevance and Interindividual Variability",
-     "7 Psychiatric Relevance and Interindividual Variability", 1.8),
+     "7 Psychiatric Relevance and Interindividual Variability", 1.6),
     (8, "Attempts, Errors and Improvements",
-     "8 Attempts, Errors and Improvements", 0.8),
-    (9, "Discussion and Limitations", "9 Discussion and Limitations", 1.5),
-    (10, "Conclusion", "10 Conclusion", 0.4),
+     "8 Attempts, Errors and Improvements", 0.6),
+    (9, "Discussion and Limitations", "9 Discussion and Limitations", 1.3),
+    (10, "Conclusion", "10 Conclusion", 0.7),
     (11, "References", "11 References", 1.2),
 ]
 WORDS_PER_PAGE = 420
@@ -131,6 +131,139 @@ def build_prompt(num, title, section_key, pages):
             "metric values and NO per-hypothesis walkthrough. Writing the same "
             "six verdicts out in all three places is the single biggest source "
             "of wasted pages in this report; do not do it in your section.")
+    if num == 2:
+        lines.append("")
+        lines.append("=== THE DATABASE COUNTS (get the arithmetic right) ===")
+        lines.append(
+            "19 registered, 16 reachable, 14 collected, 13 contribute rows to "
+            "evidence_master.csv. The arithmetic is 14 = 13 + 1: the 14 "
+            "collected are the 13 contributors PLUS Ensembl. Ensembl is NOT "
+            "one of the 13. It was collected for identifier mapping only and "
+            "contributes zero rows to evidence_master.csv, appearing instead "
+            "in entity_mapping.csv. Do not write that one of the thirteen "
+            "contributors was mapping-only, and do not call the thirteen 'the "
+            "collecting databases' - fourteen collected, thirteen contribute.")
+
+    if num == 7:
+        lines.append("")
+        lines.append("=== DO NOT RE-TELL SECTION 6 ===")
+        lines.append(
+            "Section 6 already walks through the individual pharmacogenomic "
+            "annotations and the non-significant results. Do not list those "
+            "same genes, PMIDs and significance values again. Give the "
+            "psychiatric-relevance result and the interindividual-variability "
+            "analysis, state the null findings once as a group rather than "
+            "case by case, and let section 6 keep the case detail.")
+
+    if num == 1:
+        lines.append("")
+        lines.append("=== THE ABSTRACT IS NOT A SUMMARY OF THE AUDIT ===")
+        lines.append(
+            "Do not narrate the history of how verdicts were revised or "
+            "withdrawn; sections 8 and 9 own that. State what was collected, "
+            "what was asked and what was found. Mention a verdict only as a "
+            "result, never with its correction history.")
+
+    if num == 8:
+        lines.append("")
+        lines.append("=== ERRORS AND VERDICT CHANGES ARE DIFFERENT COUNTS ===")
+        lines.append(
+            "The number of logged attempts, the number of corrections, and "
+            "the number of hypothesis verdicts that changed are three "
+            "different counts and must never be conflated. Take the attempt "
+            "count from the evidence package, and state the verdict change "
+            "exactly as the package gives it: TWO verdicts were lowered in "
+            "the final audit, H3 and H6. Do not write 'three corrections "
+            "changed a hypothesis verdict' or any other number next to a "
+            "two-verdict list. This section is tight on space: cover only "
+            "the corrections that changed a reported result, and say that "
+            "the full log is in experiment/attempt_log.md rather than "
+            "narrating API faults, field parsing or debugging steps.")
+
+    if num == 9:
+        lines.append("")
+        lines.append("=== SECTION 9 IS OVER-LONG AND MUST SHRINK ===")
+        lines.append(
+            "The previous draft of this section ran to more than three times "
+            "its budget and pushed the report to its page limit. The content "
+            "below is already carried elsewhere and is not repeated here: "
+            "the six verdicts with their metric values and pre-declared "
+            "rules, which the verdict table and section 10 carry; the "
+            "per-class interaction counts, which section 6 carries; the "
+            "database collection narrative, which section 2 carries; and the "
+            "list of forbidden readings, which is guidance and not findings. "
+            "State each limitation once, in one sentence, without restating "
+            "the number it qualifies. Nothing is removed by dropping a "
+            "number, a counterexample, a limitation or a source: only "
+            "repetition goes.")
+        lines.append(
+            "In particular there is NO per-hypothesis walkthrough. The "
+            "previous draft spent well over half the section on six "
+            "paragraphs of the form 'H1 is PARTIALLY_SUPPORTED. It asks "
+            "whether...', restating each verdict, its metric and its rule. "
+            "The verdict table in this section already carries all of that, "
+            "row by row. Place the table and then discuss what the six "
+            "verdicts mean TOGETHER in a few sentences: what the pattern "
+            "across them shows about the evidence base, which single "
+            "hypothesis could not be evaluated and why that matters, and "
+            "what the whole set cannot establish. Name a hypothesis "
+            "individually only where its specific caveat would otherwise be "
+            "lost, such as the H6 direction reversal or the H5 missingness "
+            "gate, and then in one clause, not a paragraph.")
+        lines.append("")
+        lines.append("=== H2's UNIT OF ANALYSIS ===")
+        lines.append(
+            "H2's denominator is 5 distinct (gene symbol x phenotype "
+            "category) pairs whose category includes Toxicity. Call them "
+            "gene-by-phenotype-category pairs, never 'variant-toxicity "
+            "pairs' and never 'variants': the unit is a gene paired with a "
+            "category, not a variant. Whenever the 100% appears, the "
+            "denominator 5 must appear in the same sentence, and the small "
+            "basis must be stated. The 41 of 45 figure is the all-category "
+            "context, a different denominator; keep the two apart. A result "
+            "resting on one publication is not a verified clinical causal "
+            "relationship.")
+
+    if num == 10:
+        lines.append("")
+        lines.append("=== H4's SCOPE, AND THE CLOSING SYNTHESIS ===")
+        lines.append(
+            "H4 is measured on what ABSTRACTS REPORT: the share of abstracts "
+            "that mention multiple-testing correction or replication, and the "
+            "section says so explicitly. An abstract that does not mention "
+            "replication is not evidence that replication or clinical "
+            "validation did not happen, because a full text may report it "
+            "without the abstract saying so; these reporting rates are "
+            "therefore a LOWER BOUND. The accurate statement is that the "
+            "assembled abstracts mostly do not state that correction or "
+            "replication was done. The inaccurate statement, which has no "
+            "support here, is that these associations were not replicated or "
+            "lack clinical validation. The verdict itself is unchanged. "
+            "Phrase all of this as plain findings about the abstracts; "
+            "sentences about how the verdict should or should not be worded "
+            "belong to these notes and not to the report.")
+        lines.append(
+            "This is a CONCLUSION, not a second discussion. It does not "
+            "re-list the six verdicts, does not repeat their metric values "
+            "or pre-declared rules, and does not re-narrate the limitations "
+            "section 9 has just given. State what the study found, what that "
+            "means for the question it asked, and what it cannot support.")
+        lines.append(
+            "Close with the molecular supplement in two or three sentences: "
+            "that the metabolism axis and the neurological axis were linked "
+            "by identifier and their shared nodes counted; that the "
+            "structural levels shared none, which is an observed "
+            "counterexample and NOT proof of biological independence, since "
+            "the metabolism axis was collected only for the documented "
+            "enzymes; and that the one gene annotated on both sides is a "
+            "co-occurrence of two separate annotations, NOT evidence of a "
+            "clinical interaction, added toxicity or synergy. Distinguish "
+            "direct clinical evidence from indirect biological association. "
+            "No combination was proposed and nothing was ranked by hazard. "
+            "The Conclusion states findings and significance; it does not "
+            "re-list the six verdicts with their metric values, which "
+            "sections 9 and the verdict table already carry.")
+
     if num in (6, 9):
         lines.append("")
         lines.append("=== THE R04 SUPPLEMENT (post-hoc exploratory) ===")
@@ -448,6 +581,20 @@ def build_prompt(num, title, section_key, pages):
         "with 'shown in' or 'the backing table is' and then place the marker, "
         "because the marker is replaced by an image or a table, not by a "
         "phrase.",
+        "16. NEVER write a numbered cross-reference such as 'Table 2.1', "
+        "'Figure 3' or 'see Table 5'. You do not know the numbers: figures "
+        "and tables are numbered by the assembler after all sections exist, "
+        "and any number you invent will point at the wrong object or at "
+        "nothing. Refer to a figure or table ONLY by placing its marker. If "
+        "you must refer to one in prose, describe it ('the coverage table "
+        "below') and place the marker; do not number it.",
+        "17. NEVER write a caption line yourself. The assembler writes every "
+        "caption from the registry. A line you write such as 'Table 2.1 "
+        "records per database.' becomes a duplicate caption next to the real "
+        "one. Place the marker and nothing else.",
+        "18. Output plain prose and markers only. No markdown code fences, "
+        "no backticks, no bullet syntax, no heading markup beyond the single "
+        "section heading. A stray ``` reaches the reader as literal text.",
         "",
         f"Write {outfile} now.",
     ]
@@ -734,6 +881,7 @@ def assemble():
         cr.italic = True
         cr.font.size = Pt(CAPTION_PT)
 
+    in_refs = False
     for num, title, _key, _p in SECTIONS:
         f = SEC / f"{num:02d}_section.md"
         if not f.exists():
@@ -790,6 +938,9 @@ def assemble():
                     for tk, fk in trailing:
                         if tk and tk in tnumbering:
                             names.append(f"Table {tnumbering[tk]}")
+                        elif fk and fk in EXPERIMENT_ONLY:
+                            names.append(
+                                f"the figure at experiment/figures/{fk}.png")
                         elif fk and fk in numbering:
                             names.append(f"Figure {numbering[fk]}")
                     s = (stem + " " + " and ".join(names) + "."
@@ -815,6 +966,11 @@ def assemble():
                                       if m.group(1) in tnumbering else "the table"),
                            s)
             keys = re.findall(r"\[\[([A-Za-z0-9_]+)\]\]", s)
+            # The model sometimes signs off with a word count or another
+            # note about its own output. That is not report text.
+            if re.fullmatch(r"\s*[(\[]?\s*(?:본문\s*)?(?:word count|단어\s*수|"
+                            r"본문\s*단어\s*수)[^)\]]*[)\]]?\s*", s, re.I):
+                continue
             if re.fullmatch(r"\s*\[\[[A-Za-z0-9_]+\]\]\s*", s):
                 emit_figure(keys[0])
                 continue
@@ -823,11 +979,19 @@ def assemble():
                 # place any not-yet-embedded figure after this paragraph.
                 def _ref(m):
                     k = m.group(1)
+                    # A held-back figure is never embedded, so it has no
+                    # number in this document. Numbering it anyway produced a
+                    # reference to a "Figure 12" that does not exist. Point at
+                    # the file instead, which does.
+                    if k in EXPERIMENT_ONLY:
+                        return f"the figure at experiment/figures/{k}.png"
                     return (f"Figure {numbering[k]}" if k in numbering
                             else "the figure")
                 s = re.sub(r"\[\[([A-Za-z0-9_]+)\]\]", _ref, s)
                 s = re.sub(r"\bFigure (Figure \d+)", r"\1", s)
                 s = re.sub(r"\s+([.,;:])", r"\1", s)
+            if re.match(r"^#{1,4}\s*\d*\.?\s*References\b", s, re.I):
+                in_refs = True
             if s.startswith("#### "):
                 doc.add_heading(s[5:].strip(), level=4)
             elif s.startswith("### "):
@@ -839,8 +1003,14 @@ def assemble():
             elif s.startswith(("- ", "* ")):
                 doc.add_paragraph(_clean(s[2:]), style="List Bullet")
             elif re.match(r"^\d+\.\s", s):
-                doc.add_paragraph(_clean(re.sub(r"^\d+\.\s", "", s)),
-                                  style="List Number")
+                _lp = doc.add_paragraph(_clean(re.sub(r"^\d+\.\s", "", s)),
+                                        style="List Number")
+                if in_refs:
+                    # The reference list spilled 153 words onto a page of its
+                    # own. Closing the gaps between entries recovers that page
+                    # without touching the body font, which stays at 11 pt.
+                    _lp.paragraph_format.space_before = Pt(0)
+                    _lp.paragraph_format.space_after = Pt(0)
             elif s.startswith("|"):
                 doc.add_paragraph(_clean(s), style="Intense Quote")
             elif s.strip():

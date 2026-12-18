@@ -26,9 +26,14 @@ R21,the two 'conflicting' counts name their axis,True,True,PASS,4 (replication_s
 R19,individual risk prediction disclaimed,True,True,PASS,
 R26,no table cell is truncated,0,0,PASS,verbose prose columns are omitted with a caption note instead
 R27,every rendered table keeps all its rows,0,0,PASS,
-R28,table headers repeat across page breaks,13,13,PASS,
+R28,table headers repeat across page breaks,12,12,PASS,
 R29,no generation instruction leaked into the body,0,0,PASS,
 R30,DailyMed is never listed as lacking a PMID field,0,0,PASS,
-R31,R04 is reported as awaiting instructor confirmation,stated,stated,PASS,4 sentence(s) mention R04
+R31,R04 is reported as awaiting instructor confirmation,stated,stated,PASS,2 sentence(s) mention R04
 R32,no unresolved figure or table placeholder in the body,0,0,PASS,
-R33,stated regression-test count matches the suite,78,78,PASS,0 mention(s); suite has 78 tests
+R33,stated regression-test count matches the suite,95,95,PASS,0 mention(s); suite has 95 tests
+R34,every numbered figure/table reference names a real caption,0,0,PASS,"captions: 11 figures, 12 tables"
+R35,no caption number appears twice,0,0,PASS,23 distinct caption numbers
+R36,no markdown artefact in the rendered body,0,0,PASS,
+R37,the 100% figure names its denominator and unit,0,0,PASS,
+R38,H4 is not overstated beyond abstract-level reporting,0,0,PASS,

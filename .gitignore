@@ -47,3 +47,6 @@ desktop.ini
 .DS_Store
 .vscode/
 .idea/
+
+# Windows reserved device name; a stray redirect creates it and git cannot index it
+NUL

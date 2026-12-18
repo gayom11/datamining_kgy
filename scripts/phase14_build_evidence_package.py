@@ -97,7 +97,7 @@ def build_figure_registry():
         "fig_evidence_deduplication.png": ("Database records are not publications; replication status of 45 pairs",
                                            "table_evidence_deduplication.csv", "Section 5", "RECOMMENDED"),
         "fig_evidence_concordance.png": ("Direction of reported findings; negative results retained",
-                                         "table_variant_replication.csv", "Section 5", "RECOMMENDED"),
+                                         "table_variant_replication_summary.csv", "Section 5", "RECOMMENDED"),
         "fig_clinical_safety_evidence.png": ("Label statements versus retrievable primary literature",
                                              "table_safety_evidence.csv", "Section 6", "RECOMMENDED"),
         "fig_disease_association.png": ("Psychiatric relevance from recorded relations, not from indication",
@@ -240,9 +240,15 @@ def build_claim_map(hyp):
       "16 / 14 / 13",
       ["config/database_registry.csv", "docs/feasibility_report.md",
        "experiment/tables/table_db_coverage.csv"],
-      "The three counts measure different things. Ensembl was collected but used "
-      "only for identifier mapping, so it appears in entity_mapping.csv and not "
-      "in evidence_master.csv.")
+      "MUST STATE THIS CAVEAT: the three counts measure different things and "
+      "the arithmetic is 14 = 13 + 1. The 14 collected databases are the 13 "
+      "that contribute rows to evidence_master.csv PLUS Ensembl. Ensembl is "
+      "NOT one of the 13: it was collected for identifier mapping only, so it "
+      "appears in entity_mapping.csv and contributes zero rows to "
+      "evidence_master.csv. Two statements that would be false: that one of "
+      "the thirteen contributing databases was mapping-only, and that the "
+      "thirteen are 'the collecting databases'. Fourteen collected; thirteen "
+      "contribute.")
     c("C02", "2 Database Collection",
       "Three databases were unreachable and recorded as BLOCKED; two more were "
       "reachable but deliberately left uncollected, so five of nineteen "
@@ -251,8 +257,8 @@ def build_claim_map(hyp):
       "Reachable but NOT_COLLECTED by scope decision 2: gnomAD, "
       "NCBI BioProject. NOT_COLLECTED total = 5 of 19.",
       ["config/database_registry.csv", "docs/feasibility_report.md"],
-      "Do not write that three databases were not collected: three were "
-      "BLOCKED, five were not collected. gnomAD and NCBI BioProject were "
+      "The count of databases not collected is five, not three: three were "
+      "BLOCKED and two more were dropped by scope. gnomAD and NCBI BioProject were "
       "reachable and were dropped by a scope decision, which is a different "
       "fact from an access failure. "
       "ChEMBL returned HTTP 500/504 from the API while its website returned 200, "
@@ -305,7 +311,7 @@ def build_claim_map(hyp):
       "Most gene x phenotype pairs rest on a single publication.",
       f"{p10['single_study_pairs']} of {p10['pairs']} pairs "
       f"({p10['frac_single_study']:.1%})",
-      ["experiment/tables/table_variant_replication.csv",
+      ["experiment/tables/table_variant_replication_summary.csv",
        "experiment/tables/table_cohort_independence.csv"],
       pops["gene x phenotype-category pairs"]["note"] +
       " Counting by cohort signature instead gives 39 of 45.")
@@ -343,8 +349,8 @@ def build_claim_map(hyp):
       "POPULATED (2 classes): PubChem BioAssay 158/274, ClinPGx 197/197.",
       ["experiment/tables/table_pmid_schema_availability.csv",
        "experiment/tables/table_evidence_traceability.csv"],
-      "Do NOT write that DailyMed has no PMID field: it has linked_pmid and "
-      "every value is NA. An absent field means there was never a place to "
+      "DailyMed does have a PMID field, linked_pmid, and every value in it "
+      "is NA; the statement that DailyMed has no PMID field is false. An absent field means there was never a place to "
       "record a citation; an empty field means the source supplied none. Only "
       "the first three classes make a 0% rate a property of the format. This "
       "is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE.")
@@ -552,7 +558,7 @@ def build_claim_map(hyp):
       ["experiment/tables/table_h5_stratification.csv",
        "experiment/figures/fig_pgx_evidence_matrix.png"],
       "age_group is 1.0 and cohort_size is 0.933 against a base of 0.833, so "
-      "both INCREASED disagreement. Never write that age_group reduced it. "
+      "both INCREASED disagreement, so age_group did not reduce it. "
       "After the gate removed ancestry, study_design is the ONLY remaining "
       "axis that reduced disagreement, which is what satisfies the "
       "pre-declared 'at least one axis' condition - by a single axis.")
@@ -582,7 +588,10 @@ def build_claim_map(hyp):
       "replication_status axis: CONFLICTING 4, SINGLE_STUDY 41. "
       "concordance axis: ALL_NULL 31, ALL_POSITIVE 6, CONFLICTING 5, "
       "NOT_EVALUABLE 3. Both sum to 45.",
-      ["experiment/tables/table_variant_replication.csv"],
+      ["experiment/tables/table_variant_replication_summary.csv"],
+      "The summary table is the full joint distribution of the two axes, not "
+      "a selection: every class and every null result is in it, and the full "
+      "45-row table remains at experiment/tables/table_variant_replication.csv. "
       "These are different classifications of the same 45 pairs, not "
       "inconsistent counts. State which axis each number comes from whenever "
       "a 'conflicting' count is given, or the two will read as a "
