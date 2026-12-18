@@ -416,7 +416,7 @@
    "claim_id": "C20",
    "section": "8 Attempts, Errors and Improvements",
    "claim": "Errors found and corrected during the study, including two that changed a hypothesis verdict.",
-   "value": "43 logged attempts; H3 and H6 verdicts lowered in the final audit",
+   "value": "45 logged attempts; H3 and H6 verdicts lowered in the final audit",
    "evidence_files": "experiment/attempt_log.md;docs/final_scientific_audit.md;docs/decision_log.md",
    "caveat": ""
   },

@@ -345,7 +345,13 @@ def main():
     for r in results:
         mark = "PASS" if r["status"] == "PASS" else "FAIL"
         print(f"  {mark}  {r['check_id']}  {r['check'][:52]:52} {r['actual']}")
-    print(f"\n  {len(results)-len(fails)}/{len(results)} passed   "
+    # Counted per status, not as total - failures: adding a third status to
+    # that subtraction silently inflates the pass count (A-039, A-045).
+    n_pass = sum(1 for r in results if r["status"] == "PASS")
+    other = sorted({r["status"] for r in results} - {"PASS", "FAIL"})
+    if other:
+        print(f"  note: statuses not counted as passed: {', '.join(other)}")
+    print(f"\n  {n_pass}/{len(results)} passed   "
           f"verified_at={datetime.now().isoformat(timespec='seconds')}")
     print(f"  words={len(text.split()):,}  figures={n_img}  "
           f"pages={pages if pages else 'not measured'}")

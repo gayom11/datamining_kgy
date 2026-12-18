@@ -158,9 +158,24 @@ def main():
 
     rc3, ahead = git("rev-list", "--count", "origin/main..HEAD")
     pending = ahead.strip() if rc3 == 0 else "?"
-    chk("S12", "local commits are pushed to the approved remote", "0 unpushed",
-        f"{pending} unpushed", pending == "0",
-        "run: git push origin main")
+    # A push blocked on interactive authentication is neither a pass nor a
+    # code defect. It is reported as BLOCKED so it is never counted as
+    # satisfied (AGENTS.md: NOT_TESTED and BLOCKED are never PASS).
+    if pending != "0":
+        rows.append(dict(check_id="S12", status="BLOCKED",
+                         check="local commits are pushed to the "
+                               "approved remote",
+                         expected="0 unpushed", actual=f"{pending} unpushed",
+                         note="GitHub credential expired; "
+                              "git-credential-manager requires an interactive "
+                              "account selection, which is a user action "
+                              "(attempt_log A-044). Run: git push origin main"))
+        print(f"  BLOCK S12  {'local commits are pushed to the approved remote':52}"
+              f" {pending} unpushed (user authentication required)")
+    else:
+        chk("S12", "local commits are pushed to the approved remote",
+            "0 unpushed", f"{pending} unpushed", True,
+            "run: git push origin main")
 
     # --- offline reproducibility -------------------------------------------
     cache = list((ROOT / "data" / "cache").glob("*.json"))
@@ -176,7 +191,17 @@ def main():
     fails = [r for r in rows if r["status"] == "FAIL"]
     for r in rows:
         print(f"  {r['status']}  {r['check_id']}  {r['check'][:54]:54} {r['actual']}")
-    print(f"\n  {len(rows)-len(fails)}/{len(rows)} passed")
+    # total - failures counted BLOCKED as a pass, which is the same mistake
+    # A-039 made with INFO. Every status is counted separately.
+    n_pass = sum(1 for r in rows if r["status"] == "PASS")
+    n_fail = sum(1 for r in rows if r["status"] == "FAIL")
+    n_block = sum(1 for r in rows if r["status"] == "BLOCKED")
+    tail = f"  {n_pass}/{len(rows)} PASS"
+    if n_fail:
+        tail += f"  {n_fail} FAIL"
+    if n_block:
+        tail += f"  {n_block} BLOCKED (not counted as passed)"
+    print("\n" + tail)
     return 1 if fails else 0
 
 

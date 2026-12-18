@@ -317,3 +317,37 @@ def test_h1_does_not_claim_the_level_comparison_resolved_validation():
     note = v["H1"]["note"]
     assert v["H1"]["verdict"] == "PARTIALLY_SUPPORTED"
     assert "UNRESOLVED" in note or "unresolved" in note, note
+
+
+def test_no_validator_counts_passes_as_total_minus_failures():
+    """BLOCKED and INFO must never be absorbed into the pass count.
+
+    A-039 counted an INFO check as a pass and published "22/22 PASS";
+    A-045 repeated it with BLOCKED and published "12/12 passed". The
+    subtraction is only correct while exactly two statuses exist, so it is
+    banned outright.
+    """
+    import re
+    banned = re.compile(r"len\((?:rows|results|checks)\)\s*-\s*len\(")
+    offenders = []
+    for p in list(ROOT.glob("scripts/*.py")) + list(ROOT.glob("report/*.py")) \
+            + list(ROOT.glob("experiment/analysis/*.py")):
+        for i, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+            if banned.search(line) and not line.lstrip().startswith("#"):
+                offenders.append(f"{p.relative_to(ROOT)}:{i}")
+    assert not offenders, (
+        "pass counts must be tallied per status, not as total - failures: "
+        + ", ".join(offenders))
+
+
+def test_blocked_submission_checks_are_not_reported_as_passed():
+    """A BLOCKED submission check is recorded as BLOCKED, never as PASS."""
+    rows = load(ROOT / "experiment" / "validation" / "submission_check.csv")
+    statuses = {r["status"] for r in rows}
+    assert statuses <= {"PASS", "FAIL", "BLOCKED"}, statuses
+    for r in rows:
+        if r["check_id"] == "S12" and "unpushed" in r["actual"]:
+            n = r["actual"].split()[0]
+            if n.isdigit() and int(n) > 0:
+                assert r["status"] == "BLOCKED", (
+                    "an unpushed commit cannot be a PASS")

@@ -150,7 +150,13 @@ def main():
         if r["status"] == "DIFFER":
             print(f"  DIFFER  {r['item']}: stored={r['stored']} "
                   f"regenerated={r['regenerated']}")
-    print(f"\n  {len(rows)-len(differ)}/{len(rows)} values identical after an "
+    # Counted per status rather than total - differences, so a status other
+    # than MATCH/DIFFER cannot be absorbed into "identical" (A-045).
+    n_match = sum(1 for r in rows if r["status"] == "MATCH")
+    other = sorted({r["status"] for r in rows} - {"MATCH", "DIFFER"})
+    if other:
+        print(f"  note: statuses not counted as identical: {', '.join(other)}")
+    print(f"\n  {n_match}/{len(rows)} values identical after an "
           f"independent rerun")
 
     out = ROOT / "experiment" / "validation" / "reproducibility_check.csv"
