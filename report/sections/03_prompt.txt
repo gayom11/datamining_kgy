@@ -1,0 +1,44 @@
+You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
+
+SECTION 3: Cross-Database Integration
+LENGTH: about 630 words (this section is budgeted at 1.5 pages).
+LANGUAGE: English. Plain declarative prose. No clinical recommendations.
+
+WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
+  report/sections/03_section.md
+Start the file with the heading:  ## 3. Cross-Database Integration
+Do not write any other file. Do not modify any existing file.
+
+=== VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
+- [C05] Compound-anchored (Track A) and disease-anchored (Track B) gene sets overlap in only three genes.
+    VALUE: 12 vs 345, shared 3 (SLC6A2, SLC6A3, SLC6A4), Jaccard 0.0085
+    (qualify this in your own words, never copy this line's wording or any label: Track A is small because the compound has few curated targets; the overlap ratio is affected by that asymmetry. Track B was anchored on disease IDs independently of Track A, so the overlap is measured, not constructed.)
+- [C06] Unmatched identifier links were preserved rather than merged.
+    VALUE: 351 unmatched records
+
+=== FIGURES TO REFERENCE IN THE TEXT ===
+- Refer to it as [[fig_integration_overlap]] on its own line where it belongs. Caption: Cross-database identifier mapping outcome and Track A/B gene overlap
+Write the [[figure_name]] marker on its own line. The assembler replaces it with the actual image and caption.
+
+=== ABSOLUTE RULES ===
+1. Use ONLY the values given above. If a number is not listed, do not write it. Never estimate, round differently, or infer a figure.
+2. State every caveat marked MUST STATE THIS CAVEAT.
+3. Forbidden phrasings:
+   - do not call 4.117 a duplication rate; it is records per unique publication within ClinPGx
+   - do not describe FAERS counts as incidence or frequency of occurrence
+   - do not describe Open Targets association scores as effect sizes
+   - do not describe pathway membership as a causal relationship
+   - do not state that H6 was supported
+   - do not state that R04 was satisfied
+   - do not claim the report's reproducibility was verified unless it was actually regenerated
+4. Never claim anything was done that was not done.
+5. No prompt text, instructions, placeholders or TODOs in the output.
+6. Do not use the words 'proves', 'demonstrates conclusively', 'clinically significant', 'safe' or 'unsafe'.
+7. Verdict words are exactly: SUPPORTED, PARTIALLY_SUPPORTED, NOT_SUPPORTED, NOT_EVALUABLE.
+8. Do not write any sentence about this report's own generation, its sections, or whether the report itself was regenerated. Write about the STUDY, not about the document.
+9. Q01-Q06 are PubMed literature queries. Q02 is a PubMed query about adverse effects; it has nothing to do with ClinPGx. Never attribute a query number to the wrong database.
+10. The conflict rate measures DISAGREEMENT between study results. Never call it an agreement rate or concordance rate.
+11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
+12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
+
+Write report/sections/03_section.md now.

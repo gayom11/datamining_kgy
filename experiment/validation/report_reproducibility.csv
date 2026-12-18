@@ -1,0 +1,19 @@
+item,original_docx,regenerated,status
+S09 verdict H6,NOT_EVALUABLE,NOT_EVALUABLE,MATCH
+S09 H6 matches stored truth,NOT_EVALUABLE,NOT_EVALUABLE,MATCH
+S09 key numbers,"['0.125', '0.147', '0.833', '111', '247', '28.5', '32', '4.117', '41', '45', '53', '60', '86', '91.1']","['0.125', '0.147', '0.833', '111', '247', '28.5', '32', '4.117', '41', '45', '53', '60', '86', '91.1']",MATCH
+S09 word count (wording may differ),850,858,INFO
+S10 verdict H1,PARTIALLY_SUPPORTED,PARTIALLY_SUPPORTED,MATCH
+S10 verdict H2,SUPPORTED,SUPPORTED,MATCH
+S10 verdict H3,PARTIALLY_SUPPORTED,PARTIALLY_SUPPORTED,MATCH
+S10 verdict H4,SUPPORTED,SUPPORTED,MATCH
+S10 verdict H5,SUPPORTED,SUPPORTED,MATCH
+S10 verdict H6,(absent),NOT_EVALUABLE,DIFFER
+S10 H1 matches stored truth,PARTIALLY_SUPPORTED,PARTIALLY_SUPPORTED,MATCH
+S10 H2 matches stored truth,SUPPORTED,SUPPORTED,MATCH
+S10 H3 matches stored truth,PARTIALLY_SUPPORTED,PARTIALLY_SUPPORTED,MATCH
+S10 H4 matches stored truth,SUPPORTED,SUPPORTED,MATCH
+S10 H5 matches stored truth,SUPPORTED,SUPPORTED,MATCH
+S10 H6 matches stored truth,NOT_EVALUABLE,NOT_EVALUABLE,MATCH
+S10 key numbers,"['0.125', '0.147', '0.833', '28.5', '32', '4.117', '41', '45', '53', '60', '86', '91.1']","['0.125', '0.147', '0.833', '111', '247', '28.5', '32', '4.117', '41', '45', '53', '60', '86', '91.1']",DIFFER
+S10 word count (wording may differ),280,488,INFO

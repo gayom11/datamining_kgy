@@ -1,0 +1,53 @@
+You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
+
+SECTION 6: Existing Clinical Safety Evidence
+LENGTH: about 630 words (this section is budgeted at 1.5 pages).
+LANGUAGE: English. Plain declarative prose. No clinical recommendations.
+
+WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
+  report/sections/06_section.md
+Start the file with the heading:  ## 6. Existing Clinical Safety Evidence
+Do not write any other file. Do not modify any existing file.
+
+=== VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
+- [C13] Label sections and FAERS aggregates carry no PMID field in their source schema, so a zero publication-traceability rate reflects record format, not absence of evidence.
+    VALUE: 4 of 6 evidence classes have no PMID field
+    (qualify this in your own words, never copy this line's wording or any label: This is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE.)
+- [C14] Label topic coverage versus matching primary literature in the corpus.
+    VALUE: {"DIRECT": 9, "INDIRECT": 1, "LABEL_ONLY_NO_PRIMARY_IN_CORPUS": 2}
+    (qualify this in your own words, never copy this line's wording or any label: Title-level term matching only; absence of a match is not absence of evidence.)
+- [C15] FAERS was collected as aggregate counts only and never linked to genotype.
+    VALUE: 58 aggregate rows
+    (qualify this in your own words, never copy this line's wording or any label: Report counts are not incidence rates: no denominator, reporting bias, possible duplicate reports.)
+
+=== TABLES TO PLACE IN THIS SECTION ===
+- Put {{table_pmid_schema_availability}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Which record types carry a PMID field at all
+- Put {{table_safety_evidence}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Label topics vs retrievable primary literature
+The assembler replaces each {{table_name}} marker with the real table and a numbered caption. Introduce each table in one sentence; do not retype its contents as prose, and do not write the marker inside a sentence.
+
+=== FIGURES TO REFERENCE IN THE TEXT ===
+- Refer to it as [[fig_clinical_safety_evidence]] on its own line where it belongs. Caption: Label statements versus retrievable primary literature
+Write the [[figure_name]] marker on its own line. The assembler replaces it with the actual image and caption.
+
+=== ABSOLUTE RULES ===
+1. Use ONLY the values given above. If a number is not listed, do not write it. Never estimate, round differently, or infer a figure.
+2. State every caveat marked MUST STATE THIS CAVEAT.
+3. Forbidden phrasings:
+   - do not call 4.117 a duplication rate; it is records per unique publication within ClinPGx
+   - do not describe FAERS counts as incidence or frequency of occurrence
+   - do not describe Open Targets association scores as effect sizes
+   - do not describe pathway membership as a causal relationship
+   - do not state that H6 was supported
+   - do not state that R04 was satisfied
+   - do not claim the report's reproducibility was verified unless it was actually regenerated
+4. Never claim anything was done that was not done.
+5. No prompt text, instructions, placeholders or TODOs in the output.
+6. Do not use the words 'proves', 'demonstrates conclusively', 'clinically significant', 'safe' or 'unsafe'.
+7. Verdict words are exactly: SUPPORTED, PARTIALLY_SUPPORTED, NOT_SUPPORTED, NOT_EVALUABLE.
+8. Do not write any sentence about this report's own generation, its sections, or whether the report itself was regenerated. Write about the STUDY, not about the document.
+9. Q01-Q06 are PubMed literature queries. Q02 is a PubMed query about adverse effects; it has nothing to do with ClinPGx. Never attribute a query number to the wrong database.
+10. The conflict rate measures DISAGREEMENT between study results. Never call it an agreement rate or concordance rate.
+11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
+12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
+
+Write report/sections/06_section.md now.

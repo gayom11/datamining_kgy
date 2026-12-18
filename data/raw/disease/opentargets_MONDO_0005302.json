@@ -1,0 +1,717 @@
+{
+ "data": {
+  "disease": {
+   "id": "MONDO_0005302",
+   "name": "attention deficit hyperactivity disorder, inattentive type",
+   "associatedTargets": {
+    "count": 353,
+    "rows": [
+     {
+      "score": 0.2838260356800689,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.46687227690246463
+       }
+      ],
+      "target": {
+       "id": "ENSG00000103546",
+       "approvedSymbol": "SLC6A2",
+       "approvedName": "solute carrier family 6 member 2"
+      }
+     },
+     {
+      "score": 0.273724186318687,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.012158615952232422
+       },
+       {
+        "id": "clinical",
+        "score": 0.44964757097013525
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142319",
+       "approvedSymbol": "SLC6A3",
+       "approvedName": "solute carrier family 6 member 3"
+      }
+     },
+     {
+      "score": 0.09751769994386901,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8020460579311575
+       }
+      ],
+      "target": {
+       "id": "ENSG00000130203",
+       "approvedSymbol": "APOE",
+       "approvedName": "apolipoprotein E"
+      }
+     },
+     {
+      "score": 0.08091776043962327,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.665517857933214
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186868",
+       "approvedSymbol": "MAPT",
+       "approvedName": "microtubule associated protein tau"
+      }
+     },
+     {
+      "score": 0.0806505371778616,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6633200480606799
+       }
+      ],
+      "target": {
+       "id": "ENSG00000154146",
+       "approvedSymbol": "NRGN",
+       "approvedName": "neurogranin"
+      }
+     },
+     {
+      "score": 0.07391597093694036,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000116690",
+       "approvedSymbol": "PRG4",
+       "approvedName": "proteoglycan 4"
+      }
+     },
+     {
+      "score": 0.07243765151820156,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5957721816593886
+       }
+      ],
+      "target": {
+       "id": "ENSG00000105221",
+       "approvedSymbol": "AKT2",
+       "approvedName": "AKT serine/threonine kinase 2"
+      }
+     },
+     {
+      "score": 0.06886504625624944,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.566388859774827
+       }
+      ],
+      "target": {
+       "id": "ENSG00000125398",
+       "approvedSymbol": "SOX9",
+       "approvedName": "SRY-box transcription factor 9"
+      }
+     },
+     {
+      "score": 0.05414344871130881,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.4453093092505124
+       }
+      ],
+      "target": {
+       "id": "ENSG00000123560",
+       "approvedSymbol": "PLP1",
+       "approvedName": "proteolipid protein 1"
+      }
+     },
+     {
+      "score": 0.048045381109011236,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3951550184475537
+       }
+      ],
+      "target": {
+       "id": "ENSG00000204256",
+       "approvedSymbol": "BRD2",
+       "approvedName": "bromodomain containing 2"
+      }
+     },
+     {
+      "score": 0.038436304887208984,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.31612401475804297
+       }
+      ],
+      "target": {
+       "id": "ENSG00000130635",
+       "approvedSymbol": "COL5A1",
+       "approvedName": "collagen type V alpha 1 chain"
+      }
+     },
+     {
+      "score": 0.03190192773424197,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.26238124355251563
+       }
+      ],
+      "target": {
+       "id": "ENSG00000132639",
+       "approvedSymbol": "SNAP25",
+       "approvedName": "synaptosome associated protein 25"
+      }
+     },
+     {
+      "score": 0.028827228665406743,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.23709301106853223
+       }
+      ],
+      "target": {
+       "id": "ENSG00000124391",
+       "approvedSymbol": "IL17C",
+       "approvedName": "interleukin 17C"
+      }
+     },
+     {
+      "score": 0.02658921732314938,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.21868621747418035
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186318",
+       "approvedSymbol": "BACE1",
+       "approvedName": "beta-secretase 1"
+      }
+     },
+     {
+      "score": 0.023653110699820915,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.19453785523571876
+       }
+      ],
+      "target": {
+       "id": "ENSG00000074317",
+       "approvedSymbol": "SNCB",
+       "approvedName": "synuclein beta"
+      }
+     },
+     {
+      "score": 0.022544371135766808,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18541889327154443
+       }
+      ],
+      "target": {
+       "id": "ENSG00000177807",
+       "approvedSymbol": "KCNJ10",
+       "approvedName": "potassium inwardly rectifying channel subfamily J member 10"
+      }
+     },
+     {
+      "score": 0.022174791281082105,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18237923928348632
+       }
+      ],
+      "target": {
+       "id": "ENSG00000157766",
+       "approvedSymbol": "ACAN",
+       "approvedName": "aggrecan"
+      }
+     },
+     {
+      "score": 0.022174791281082105,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18237923928348632
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183160",
+       "approvedSymbol": "TMEM119",
+       "approvedName": "transmembrane protein 119"
+      }
+     },
+     {
+      "score": 0.022174791281082105,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18237923928348632
+       }
+      ],
+      "target": {
+       "id": "ENSG00000178235",
+       "approvedSymbol": "SLITRK1",
+       "approvedName": "SLIT and NTRK like family member 1"
+      }
+     },
+     {
+      "score": 0.022174791281082105,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18237923928348632
+       }
+      ],
+      "target": {
+       "id": "ENSG00000112511",
+       "approvedSymbol": "PHF1",
+       "approvedName": "PHD finger protein 1"
+      }
+     },
+     {
+      "score": 0.021906660467971194,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1801739651456706
+       }
+      ],
+      "target": {
+       "id": "ENSG00000277586",
+       "approvedSymbol": "NEFL",
+       "approvedName": "neurofilament light chain"
+      }
+     },
+     {
+      "score": 0.0218052114263974,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1793395852954282
+       }
+      ],
+      "target": {
+       "id": "ENSG00000146701",
+       "approvedSymbol": "MDH2",
+       "approvedName": "malate dehydrogenase 2"
+      }
+     },
+     {
+      "score": 0.021129085614465894,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.17377870719394192
+       }
+      ],
+      "target": {
+       "id": "ENSG00000259384",
+       "approvedSymbol": "GH1",
+       "approvedName": "growth hormone 1"
+      }
+     },
+     {
+      "score": 0.020653723187226754,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1698690317086178
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145335",
+       "approvedSymbol": "SNCA",
+       "approvedName": "synuclein alpha"
+      }
+     },
+     {
+      "score": 0.020080505437868795,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.16515453335115707
+       }
+      ],
+      "target": {
+       "id": "ENSG00000080815",
+       "approvedSymbol": "PSEN1",
+       "approvedName": "presenilin 1"
+      }
+     },
+     {
+      "score": 0.0199573121529739,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1641413153551377
+       }
+      ],
+      "target": {
+       "id": "ENSG00000106236",
+       "approvedSymbol": "NPTX2",
+       "approvedName": "neuronal pentraxin 2"
+      }
+     },
+     {
+      "score": 0.019707229784637247,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.16208448282321838
+       }
+      ],
+      "target": {
+       "id": "ENSG00000131095",
+       "approvedSymbol": "GFAP",
+       "approvedName": "glial fibrillary acidic protein"
+      }
+     },
+     {
+      "score": 0.018520057162533386,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.15232043873491172
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196712",
+       "approvedSymbol": "NF1",
+       "approvedName": "neurofibromin 1"
+      }
+     },
+     {
+      "score": 0.01847899273423509,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.15198269940290526
+       }
+      ],
+      "target": {
+       "id": "ENSG00000215182",
+       "approvedSymbol": "MUC5AC",
+       "approvedName": "mucin 5AC, oligomeric mucus/gel-forming"
+      }
+     },
+     {
+      "score": 0.01810941287955039,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.14894304541484715
+       }
+      ],
+      "target": {
+       "id": "ENSG00000100234",
+       "approvedSymbol": "TIMP3",
+       "approvedName": "TIMP metallopeptidase inhibitor 3"
+      }
+     },
+     {
+      "score": 0.01810941287955039,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.14894304541484715
+       }
+      ],
+      "target": {
+       "id": "ENSG00000150991",
+       "approvedSymbol": "UBC",
+       "approvedName": "ubiquitin C"
+      }
+     },
+     {
+      "score": 0.01712386660039118,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.14083730144669218
+       }
+      ],
+      "target": {
+       "id": "ENSG00000111087",
+       "approvedSymbol": "GLI1",
+       "approvedName": "GLI family zinc finger 1"
+      }
+     },
+     {
+      "score": 0.017000673315496286,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.13982408345067285
+       }
+      ],
+      "target": {
+       "id": "ENSG00000099769",
+       "approvedSymbol": "IGFALS",
+       "approvedName": "insulin like growth factor binding protein acid labile subunit"
+      }
+     },
+     {
+      "score": 0.015583950539204926,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12817207649645013
+       }
+      ],
+      "target": {
+       "id": "ENSG00000132535",
+       "approvedSymbol": "DLG4",
+       "approvedName": "discs large MAGUK scaffold protein 4"
+      }
+     },
+     {
+      "score": 0.015522353896757475,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12766546749844043
+       }
+      ],
+      "target": {
+       "id": "ENSG00000112936",
+       "approvedSymbol": "C7",
+       "approvedName": "complement C7"
+      }
+     },
+     {
+      "score": 0.015522353896757475,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12766546749844043
+       }
+      ],
+      "target": {
+       "id": "ENSG00000155090",
+       "approvedSymbol": "KLF10",
+       "approvedName": "KLF transcription factor 10"
+      }
+     },
+     {
+      "score": 0.015337563969415128,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12614564050441138
+       }
+      ],
+      "target": {
+       "id": "ENSG00000100985",
+       "approvedSymbol": "MMP9",
+       "approvedName": "matrix metallopeptidase 9"
+      }
+     },
+     {
+      "score": 0.0151014435066999,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12420363934537426
+       }
+      ],
+      "target": {
+       "id": "ENSG00000030582",
+       "approvedSymbol": "GRN",
+       "approvedName": "granulin precursor"
+      }
+     },
+     {
+      "score": 0.014783194187388075,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12158615952232422
+       }
+      ],
+      "target": {
+       "id": "ENSG00000116218",
+       "approvedSymbol": "NPHS2",
+       "approvedName": "NPHS2 stomatin family member, podocin"
+      }
+     },
+     {
+      "score": 0.014783194187388075,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12158615952232422
+       }
+      ],
+      "target": {
+       "id": "ENSG00000161610",
+       "approvedSymbol": "HCRT",
+       "approvedName": "hypocretin neuropeptide precursor"
+      }
+     },
+     {
+      "score": 0.014783194187388075,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12158615952232422
+       }
+      ],
+      "target": {
+       "id": "ENSG00000105329",
+       "approvedSymbol": "TGFB1",
+       "approvedName": "transforming growth factor beta 1"
+      }
+     },
+     {
+      "score": 0.01404403447801867,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.115506851546208
+       }
+      ],
+      "target": {
+       "id": "ENSG00000122873",
+       "approvedSymbol": "CISD1",
+       "approvedName": "CDGSH iron sulfur domain 1"
+      }
+     },
+     {
+      "score": 0.013304874768649264,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1094275435700918
+       }
+      ],
+      "target": {
+       "id": "ENSG00000175197",
+       "approvedSymbol": "DDIT3",
+       "approvedName": "DNA damage inducible transcript 3"
+      }
+     },
+     {
+      "score": 0.013304874768649264,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1094275435700918
+       }
+      ],
+      "target": {
+       "id": "ENSG00000159640",
+       "approvedSymbol": "ACE",
+       "approvedName": "angiotensin I converting enzyme"
+      }
+     },
+     {
+      "score": 0.012935294913964564,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1063878895820337
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149295",
+       "approvedSymbol": "DRD2",
+       "approvedName": "dopamine receptor D2"
+      }
+     },
+     {
+      "score": 0.01293529491396456,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.10638788958203368
+       }
+      ],
+      "target": {
+       "id": "ENSG00000172179",
+       "approvedSymbol": "PRL",
+       "approvedName": "prolactin"
+      }
+     },
+     {
+      "score": 0.01293529491396456,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.10638788958203368
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149968",
+       "approvedSymbol": "MMP3",
+       "approvedName": "matrix metallopeptidase 3"
+      }
+     },
+     {
+      "score": 0.012894230485666264,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.10605015025002724
+       }
+      ],
+      "target": {
+       "id": "ENSG00000204655",
+       "approvedSymbol": "MOG",
+       "approvedName": "myelin oligodendrocyte glycoprotein"
+      }
+     },
+     {
+      "score": 0.012011345277252809,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.09878875461188842
+       }
+      ],
+      "target": {
+       "id": "ENSG00000204472",
+       "approvedSymbol": "AIF1",
+       "approvedName": "allograft inflammatory factor 1"
+      }
+     },
+     {
+      "score": 0.011826555349910457,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.09726892761785938
+       }
+      ],
+      "target": {
+       "id": "ENSG00000083444",
+       "approvedSymbol": "PLOD1",
+       "approvedName": "procollagen-lysine,2-oxoglutarate 5-dioxygenase 1"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

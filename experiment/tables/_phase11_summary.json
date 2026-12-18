@@ -1,0 +1,16 @@
+{
+ "diseases": 9,
+ "mph_targets": [
+  "SLC6A2",
+  "SLC6A3",
+  "SLC6A4"
+ ],
+ "adhd_gene_set_size": 50,
+ "mph_target_psychiatric_links": 56,
+ "pgx_genes_total": 42,
+ "pgx_genes_in_adhd_set": 3,
+ "pgx_genes_that_are_targets": [
+  "SLC6A2"
+ ],
+ "note": "an indication alone is not treated as evidence"
+}

@@ -1,0 +1,1013 @@
+{
+ "data": {
+  "disease": {
+   "id": "MONDO_0005090",
+   "name": "schizophrenia",
+   "associatedTargets": {
+    "count": 8161,
+    "rows": [
+     {
+      "score": 0.7489566059976499,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9584628345609872
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5737650867858479
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.653944599423199
+       },
+       {
+        "id": "clinical",
+        "score": 0.9994213901209557
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149295",
+       "approvedSymbol": "DRD2",
+       "approvedName": "dopamine receptor D2"
+      }
+     },
+     {
+      "score": 0.7033414891354057,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7969314846853958
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8130379161027215
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.793016584450227
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000251322",
+       "approvedSymbol": "SHANK3",
+       "approvedName": "SH3 and multiple ankyrin repeat domains 3"
+      }
+     },
+     {
+      "score": 0.6774218281294652,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9037520141051028
+       },
+       {
+        "id": "animal_model",
+        "score": 0.6175918312036658
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7838888540033275
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000040608",
+       "approvedSymbol": "RTN4R",
+       "approvedName": "reticulon 4 receptor"
+      }
+     },
+     {
+      "score": 0.6722692123991282,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.3039653988058105
+       },
+       {
+        "id": "clinical",
+        "score": 0.9977420537844269
+       },
+       {
+        "id": "literature",
+        "score": 0.4845735263861581
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.19453785523571876
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5285198371736031
+       }
+      ],
+      "target": {
+       "id": "ENSG00000151577",
+       "approvedSymbol": "DRD3",
+       "approvedName": "dopamine receptor D3"
+      }
+     },
+     {
+      "score": 0.670494644473139,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8649612458066747
+       },
+       {
+        "id": "animal_model",
+        "score": 0.6617732019200904
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.80582390227056
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000177000",
+       "approvedSymbol": "MTHFR",
+       "approvedName": "methylenetetrahydrofolate reductase"
+      }
+     },
+     {
+      "score": 0.6418299060254782,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.916507351678125
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7265514614241462
+       },
+       {
+        "id": "clinical",
+        "score": 0.6500067036527654
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183454",
+       "approvedSymbol": "GRIN2A",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2A"
+      }
+     },
+     {
+      "score": 0.6376695967404675,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7742510736945305
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5737650867858479
+       },
+       {
+        "id": "clinical",
+        "score": 0.9974551774610577
+       }
+      ],
+      "target": {
+       "id": "ENSG00000069696",
+       "approvedSymbol": "DRD4",
+       "approvedName": "dopamine receptor D4"
+      }
+     },
+     {
+      "score": 0.624658384009796,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6264254025538464
+       },
+       {
+        "id": "clinical",
+        "score": 0.9961943393197852
+       }
+      ],
+      "target": {
+       "id": "ENSG00000178394",
+       "approvedSymbol": "HTR1A",
+       "approvedName": "5-hydroxytryptamine receptor 1A"
+      }
+     },
+     {
+      "score": 0.6233580006249911,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5197442387958889
+       },
+       {
+        "id": "clinical",
+        "score": 0.9993893655818231
+       }
+      ],
+      "target": {
+       "id": "ENSG00000102468",
+       "approvedSymbol": "HTR2A",
+       "approvedName": "5-hydroxytryptamine receptor 2A"
+      }
+     },
+     {
+      "score": 0.6139758782536777,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2181166766806359
+       },
+       {
+        "id": "clinical",
+        "score": 0.9990378648004278
+       }
+      ],
+      "target": {
+       "id": "ENSG00000147246",
+       "approvedSymbol": "HTR2C",
+       "approvedName": "5-hydroxytryptamine receptor 2C"
+      }
+     },
+     {
+      "score": 0.6129509211366236,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6694007692755162
+       },
+       {
+        "id": "animal_model",
+        "score": 0.3737558543716246
+       },
+       {
+        "id": "clinical",
+        "score": 0.9664819978886001
+       }
+      ],
+      "target": {
+       "id": "ENSG00000164270",
+       "approvedSymbol": "HTR4",
+       "approvedName": "5-hydroxytryptamine receptor 4"
+      }
+     },
+     {
+      "score": 0.6120482030297064,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8312708866199754
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8552663842878999
+       },
+       {
+        "id": "clinical",
+        "score": 0.5321349944326125
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198822",
+       "approvedSymbol": "GRM3",
+       "approvedName": "glutamate metabotropic receptor 3"
+      }
+     },
+     {
+      "score": 0.609619157546935,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7429073931950586
+       },
+       {
+        "id": "clinical",
+        "score": 0.9656318542314315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000135312",
+       "approvedSymbol": "HTR1B",
+       "approvedName": "5-hydroxytryptamine receptor 1B"
+      }
+     },
+     {
+      "score": 0.6012163488382919,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.45919712869529206
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.016358892776968673
+       },
+       {
+        "id": "clinical",
+        "score": 0.9656318542314315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000157219",
+       "approvedSymbol": "HTR5A",
+       "approvedName": "5-hydroxytryptamine receptor 5A"
+      }
+     },
+     {
+      "score": 0.5982740659823433,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3402304412634536
+       },
+       {
+        "id": "clinical",
+        "score": 0.967103887672251
+       }
+      ],
+      "target": {
+       "id": "ENSG00000158748",
+       "approvedSymbol": "HTR6",
+       "approvedName": "5-hydroxytryptamine receptor 6"
+      }
+     },
+     {
+      "score": 0.596184241436813,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.17653240596931627
+       },
+       {
+        "id": "clinical",
+        "score": 0.9718511867464202
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166736",
+       "approvedSymbol": "HTR3A",
+       "approvedName": "5-hydroxytryptamine receptor 3A"
+      }
+     },
+     {
+      "score": 0.5949714456207083,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1830637232751091
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.03508028661199446
+       },
+       {
+        "id": "clinical",
+        "score": 0.9656318542314315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000148680",
+       "approvedSymbol": "HTR7",
+       "approvedName": "5-hydroxytryptamine receptor 7"
+      }
+     },
+     {
+      "score": 0.5936058694731206,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.14434541367352213
+       },
+       {
+        "id": "clinical",
+        "score": 0.9692193102647166
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149305",
+       "approvedSymbol": "HTR3B",
+       "approvedName": "5-hydroxytryptamine receptor 3B"
+      }
+     },
+     {
+      "score": 0.5911150012819699,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8945845670436874
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7619677078943059
+       }
+      ],
+      "target": {
+       "id": "ENSG00000099381",
+       "approvedSymbol": "SETD1A",
+       "approvedName": "SET domain containing 1A, histone lysine methyltransferase"
+      }
+     },
+     {
+      "score": 0.5910661676232379,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06079307976116211
+       },
+       {
+        "id": "clinical",
+        "score": 0.9692193102647166
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186090",
+       "approvedSymbol": "HTR3D",
+       "approvedName": "5-hydroxytryptamine receptor 3D"
+      }
+     },
+     {
+      "score": 0.5910661676232379,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06079307976116211
+       },
+       {
+        "id": "clinical",
+        "score": 0.9692193102647166
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186038",
+       "approvedSymbol": "HTR3E",
+       "approvedName": "5-hydroxytryptamine receptor 3E"
+      }
+     },
+     {
+      "score": 0.5910661676232379,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06079307976116211
+       },
+       {
+        "id": "clinical",
+        "score": 0.9692193102647166
+       }
+      ],
+      "target": {
+       "id": "ENSG00000178084",
+       "approvedSymbol": "HTR3C",
+       "approvedName": "5-hydroxytryptamine receptor 3C"
+      }
+     },
+     {
+      "score": 0.5909175494077833,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.07667347976251426
+       },
+       {
+        "id": "clinical",
+        "score": 0.9681808245852682
+       }
+      ],
+      "target": {
+       "id": "ENSG00000135914",
+       "approvedSymbol": "HTR2B",
+       "approvedName": "5-hydroxytryptamine receptor 2B"
+      }
+     },
+     {
+      "score": 0.58921889109545,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.07176960805137193
+       },
+       {
+        "id": "clinical",
+        "score": 0.9656318542314315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000179097",
+       "approvedSymbol": "HTR1F",
+       "approvedName": "5-hydroxytryptamine receptor 1F"
+      }
+     },
+     {
+      "score": 0.5891572944530025,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.0697431720593332
+       },
+       {
+        "id": "clinical",
+        "score": 0.9656318542314315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000179546",
+       "approvedSymbol": "HTR1D",
+       "approvedName": "5-hydroxytryptamine receptor 1D"
+      }
+     },
+     {
+      "score": 0.5877303055696366,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.02279740491043579
+       },
+       {
+        "id": "clinical",
+        "score": 0.9656318542314315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000168830",
+       "approvedSymbol": "HTR1E",
+       "approvedName": "5-hydroxytryptamine receptor 1E"
+      }
+     },
+     {
+      "score": 0.5702365638161622,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.02262853524443256
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6961320996437712
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000244462",
+       "approvedSymbol": "RBM12",
+       "approvedName": "RNA binding motif protein 12"
+      }
+     },
+     {
+      "score": 0.5597938127311808,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.23406840026602727
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9091148950489455
+       }
+      ],
+      "target": {
+       "id": "ENSG00000182732",
+       "approvedSymbol": "RGS6",
+       "approvedName": "regulator of G protein signaling 6"
+      }
+     },
+     {
+      "score": 0.5560639728804175,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.40259825447791237
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8945530990021547
+       }
+      ],
+      "target": {
+       "id": "ENSG00000138821",
+       "approvedSymbol": "SLC39A8",
+       "approvedName": "solute carrier family 39 member 8"
+      }
+     },
+     {
+      "score": 0.5511745493723945,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.832705080544082
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8614587643111733
+       },
+       {
+        "id": "clinical",
+        "score": 0.03191636687461011
+       }
+      ],
+      "target": {
+       "id": "ENSG00000151067",
+       "approvedSymbol": "CACNA1C",
+       "approvedName": "calcium voltage-gated channel subunit alpha1 C"
+      }
+     },
+     {
+      "score": 0.547920087124745,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3608649912563911
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8832436884856553
+       }
+      ],
+      "target": {
+       "id": "ENSG00000150625",
+       "approvedSymbol": "GPM6A",
+       "approvedName": "glycoprotein M6A"
+      }
+     },
+     {
+      "score": 0.5424294300265026,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.901810020889023
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8471647230000391
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196628",
+       "approvedSymbol": "TCF4",
+       "approvedName": "transcription factor 4"
+      }
+     },
+     {
+      "score": 0.5404827040512074,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7123079246259065
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8534376114047759
+       }
+      ],
+      "target": {
+       "id": "ENSG00000170396",
+       "approvedSymbol": "ZNF804A",
+       "approvedName": "zinc finger protein 804A"
+      }
+     },
+     {
+      "score": 0.53900563170874,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9164435053271632
+       },
+       {
+        "id": "animal_model",
+        "score": 0.4046235406203547
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7852087806026974
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.3039653988058105
+       }
+      ],
+      "target": {
+       "id": "ENSG00000179915",
+       "approvedSymbol": "NRXN1",
+       "approvedName": "neurexin 1"
+      }
+     },
+     {
+      "score": 0.535243509978366,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3670055920817471
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8620846516104165
+       }
+      ],
+      "target": {
+       "id": "ENSG00000140564",
+       "approvedSymbol": "FURIN",
+       "approvedName": "furin, paired basic amino acid cleaving enzyme"
+      }
+     },
+     {
+      "score": 0.5328212421215486,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8405808216665425
+       },
+       {
+        "id": "animal_model",
+        "score": 0.2870041295524463
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8280435738914136
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183117",
+       "approvedSymbol": "CSMD1",
+       "approvedName": "CUB and Sushi multiple domains 1"
+      }
+     },
+     {
+      "score": 0.5305525483307418,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2992317125057512
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5090812499199714
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8406149993961926
+       }
+      ],
+      "target": {
+       "id": "ENSG00000164588",
+       "approvedSymbol": "HCN1",
+       "approvedName": "hyperpolarization activated cyclic nucleotide gated potassium channel 1"
+      }
+     },
+     {
+      "score": 0.5296135850595304,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.20157455082848183
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8610954046792567
+       }
+      ],
+      "target": {
+       "id": "ENSG00000182511",
+       "approvedSymbol": "FES",
+       "approvedName": "FES proto-oncogene, tyrosine kinase"
+      }
+     },
+     {
+      "score": 0.5273207305717222,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.07204486560695719
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8638003174114418
+       }
+      ],
+      "target": {
+       "id": "ENSG00000181191",
+       "approvedSymbol": "PJA1",
+       "approvedName": "praja ring finger ubiquitin ligase 1"
+      }
+     },
+     {
+      "score": 0.5250755507092025,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.28862003625071003
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8492784084888801
+       }
+      ],
+      "target": {
+       "id": "ENSG00000127152",
+       "approvedSymbol": "BCL11B",
+       "approvedName": "BCL11 transcription factor B"
+      }
+     },
+     {
+      "score": 0.5247689693666766,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.07323276031769847
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8595434692567478
+       }
+      ],
+      "target": {
+       "id": "ENSG00000133687",
+       "approvedSymbol": "TMTC1",
+       "approvedName": "transmembrane O-mannosyltransferase targeting cadherins 1"
+      }
+     },
+     {
+      "score": 0.5232631319622011,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.4763472457644697
+       },
+       {
+        "id": "clinical",
+        "score": 0.8369107567969519
+       }
+      ],
+      "target": {
+       "id": "ENSG00000112038",
+       "approvedSymbol": "OPRM1",
+       "approvedName": "opioid receptor mu 1"
+      }
+     },
+     {
+      "score": 0.523045754051395,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5664967295818861
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8320457124489841
+       }
+      ],
+      "target": {
+       "id": "ENSG00000184903",
+       "approvedSymbol": "IMMP2L",
+       "approvedName": "inner mitochondrial membrane peptidase subunit 2"
+      }
+     },
+     {
+      "score": 0.523042242940407,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06839221473130737
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8569451626805474
+       }
+      ],
+      "target": {
+       "id": "ENSG00000132911",
+       "approvedSymbol": "NMUR2",
+       "approvedName": "neuromedin U receptor 2"
+      }
+     },
+     {
+      "score": 0.5208780153577527,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.055157899006634384
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8540468884298279
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149564",
+       "approvedSymbol": "ESAM",
+       "approvedName": "endothelial cell adhesion molecule"
+      }
+     },
+     {
+      "score": 0.5163483699913117,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8373237958000342
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8245568051605621
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.77966526764058
+       },
+       {
+        "id": "clinical",
+        "score": 0.15198269940290526
+       }
+      ],
+      "target": {
+       "id": "ENSG00000100346",
+       "approvedSymbol": "CACNA1I",
+       "approvedName": "calcium voltage-gated channel subunit alpha1 I"
+      }
+     },
+     {
+      "score": 0.5154831235540027,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.22039678433814602
+       },
+       {
+        "id": "clinical",
+        "score": 0.8369107567969519
+       }
+      ],
+      "target": {
+       "id": "ENSG00000082556",
+       "approvedSymbol": "OPRK1",
+       "approvedName": "opioid receptor kappa 1"
+      }
+     },
+     {
+      "score": 0.5131936014346776,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1287748304329101
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8377257644564401
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198597",
+       "approvedSymbol": "ZNF536",
+       "approvedName": "zinc finger protein 536"
+      }
+     },
+     {
+      "score": 0.5103826633346552,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.0697431720593332
+       },
+       {
+        "id": "clinical",
+        "score": 0.8360535676438309
+       }
+      ],
+      "target": {
+       "id": "ENSG00000116329",
+       "approvedSymbol": "OPRD1",
+       "approvedName": "opioid receptor delta 1"
+      }
+     },
+     {
+      "score": 0.505224707858296,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2835480758046875
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8168788773575103
+       }
+      ],
+      "target": {
+       "id": "ENSG00000172260",
+       "approvedSymbol": "NEGR1",
+       "approvedName": "neuronal growth regulator 1"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"entryType":"UniProtKB reviewed (Swiss-Prot)","primaryAccession":"Q01959","uniProtkbId":"SC6A3_HUMAN","extraAttributes":{"uniParcId":"UPI000013548F"}}

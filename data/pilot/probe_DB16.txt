@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "OFF LABEL USE",
+      "count": 7888
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 7595
+    },
+    {
+      "term": "NO ADVERSE EVENT",
+      "count": 7037
+    },
+    {
+      "term": "PRODUCT QUALITY ISSUE",
+      "count": 5599
+    },
+    {
+      "term": "FATIGUE",
+      "count": 3272
+    },
+    {
+      "term": "HEADACHE",
+      "count": 3112
+    },
+    {
+      "term": "NAUSEA",
+      "count": 3081
+    },
+    {
+      "term": "ANXIETY",
+      "count": 2920
+    },
+    {
+      "term": "INSOMNIA",
+      "count": 2420
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 2368
+    }
+  ]
+}

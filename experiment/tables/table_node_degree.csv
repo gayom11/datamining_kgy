@@ -1,0 +1,19 @@
+node,node_type,track,degree
+SLC6A3,protein,A,69
+SLC6A2,protein,A,66
+SLC6A4,protein,A,63
+Methylphenidate,compound,A,3
+SLC-mediated transport of neurotransmitters,pathway,A,3
+attention deficit-hyperactivity di,disease,B,3
+Alzheimer disease,disease,B,3
+major depressive disorder,disease,B,3
+obesity disorder,disease,B,3
+depressive disorder,disease,B,3
+post-traumatic stress disorder,disease,B,3
+bipolar disorder,disease,B,3
+breast cancer,disease,B,3
+Pain,disease,B,3
+Parkinson disease,disease,B,3
+neuropathic pain,disease,B,3
+SLC18A2,protein,B,3
+attention deficit hyperactivity di,disease,B,2

@@ -1,0 +1,11 @@
+Written to `report/sections/10_section.md`.
+
+--- STDERR ---
+[0m
+> build · solar-pro4
+[0m
+[0m→ [0mRead skill/evidence-report/SKILL.md
+[0m
+[0m← [0mWrite report/sections/10_section.md
+Wrote file successfully.
+[0m

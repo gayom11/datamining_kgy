@@ -1,0 +1,173 @@
+"""Phase 15 - Submission readiness check.
+
+Verifies that the repository alone is enough to reproduce the analysis, and
+that nothing private, restricted or broken is about to be published.
+"""
+import csv
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.stdout.reconfigure(encoding="utf-8")
+rows = []
+
+
+def chk(cid, name, expected, actual, ok, note=""):
+    rows.append(dict(check_id=cid, check=name, expected=str(expected),
+                     actual=str(actual), status="PASS" if ok else "FAIL",
+                     note=note))
+
+
+REQUIRED = [
+    "README.md", "AGENTS.md", "PROJECT_PLAN.md", "requirements.txt", ".gitignore",
+    "config/project_config.yaml", "config/database_registry.csv",
+    "skill/evidence-report/SKILL.md",
+    "report/build_report.py", "report/verify_report.py",
+    "report/evidence/report_evidence.json", "report/evidence/claim_evidence_map.csv",
+    "report/evidence/hypothesis_summary.csv", "report/evidence/figure_registry.csv",
+    "report/evidence/table_registry.csv", "report/evidence/references.csv",
+    "report/evidence/limitations.md", "report/evidence/report_outline.md",
+    "data/integrated/evidence_master.csv", "data/integrated/entity_mapping.csv",
+    "data/integrated/unmatched_records.csv", "data/integrated/data_quality_audit.csv",
+    "experiment/attempt_log.md", "experiment/validation/validation_checks.csv",
+    "docs/validation_report.md", "docs/final_scientific_audit.md",
+    "docs/feasibility_report.md", "docs/decision_log.md",
+    "docs/requirements_traceability.csv", "tests/test_evidence_integrity.py",
+]
+
+
+def git(*args):
+    try:
+        r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True,
+                           text=True, encoding="utf-8", errors="replace")
+        return r.returncode, r.stdout
+    except Exception as e:
+        return 1, str(e)
+
+
+def main():
+    print("Phase 15 - submission readiness\n")
+
+    missing = [f for f in REQUIRED if not (ROOT / f).exists()]
+    chk("S01", "required files present", 0, missing or 0, not missing)
+
+    empty = [f for f in REQUIRED
+             if (ROOT / f).exists() and (ROOT / f).stat().st_size < 150]
+    chk("S02", "no stub-sized required files", 0, empty or 0, not empty)
+
+    # --- README commands must actually exist --------------------------------
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    cmds = re.findall(r"python ([\w/\\.]+\.py)", readme)
+    bad = sorted({c for c in cmds if not (ROOT / c).exists()})
+    chk("S03", "every script named in README exists", 0, bad or 0, not bad,
+        f"{len(set(cmds))} distinct scripts referenced")
+
+    # --- internal file references in docs -----------------------------------
+    broken = set()
+    for md in list(ROOT.glob("*.md")) + list((ROOT / "docs").glob("*.md")) + \
+            list((ROOT / "report" / "evidence").glob("*.md")) + \
+            list((ROOT / "skill").rglob("*.md")):
+        for ref in re.findall(r"`([a-zA-Z0-9_./-]+\.(?:csv|json|py|md|png|yaml))`",
+                              md.read_text(encoding="utf-8")):
+            if "/" not in ref or "<" in ref:
+                continue
+            # docs/example_audit.md inventories the professor's example
+            # project, so its paths are relative to that project's root, not
+            # to this repository.
+            if (ROOT / ref).exists() or \
+                    (ROOT / "reference" / "professor_example" / ref).exists():
+                continue
+            broken.add(f"{md.name} -> {ref}")
+    chk("S04", "no broken file references in documentation", 0,
+        sorted(broken)[:5] or 0, not broken)
+
+    # --- figures referenced by the registry exist ---------------------------
+    figs = list(csv.DictReader((ROOT / "report" / "evidence" /
+                                "figure_registry.csv").open(encoding="utf-8")))
+    bad_fig = [f["figure_file"] for f in figs
+               if not (ROOT / f["figure_file"]).exists()]
+    chk("S05", "all registered figures exist", 0, bad_fig or 0, not bad_fig,
+        f"{len(figs)} figures")
+
+    # --- privacy ------------------------------------------------------------
+    user = Path.home().name
+    leaks = []
+    for p in ROOT.rglob("*"):
+        rel = p.relative_to(ROOT).as_posix()
+        if (not p.is_file() or rel.startswith(("data/cache/", "data/raw/",
+                                               ".git/", "report/sections/"))
+                or "__pycache__" in rel
+                or p.suffix in (".png", ".pdf", ".xlsx", ".docx", ".pyc")):
+            continue
+        if p.name in ("sanitize_paths.py", "check_submission.py"):
+            continue
+        try:
+            t = p.read_text(encoding="utf-8", errors="ignore")
+        except Exception:
+            continue
+        # "OneDrive - <" is the placeholder, and documentation that explains
+        # the placeholder mentions the bare prefix; neither is an exposure.
+        if user in t or re.search(r"OneDrive - (?!<)[^\s`,)\\/]", t):
+            leaks.append(rel)
+    chk("S06", "no username or institution in tracked files", 0, leaks[:5] or 0,
+        not leaks)
+
+    secret = re.compile(r"(api[_-]?key|secret|password|token|bearer)\s*[=:]\s*"
+                        r"['\"]?[A-Za-z0-9_\-\.]{12,}", re.I)
+    shits = []
+    for p in list(ROOT.glob("*.*")) + list((ROOT / "scripts").glob("*.py")) + \
+            list((ROOT / "config").glob("*")) + list((ROOT / "report").glob("*.py")):
+        if p.is_file() and p.name != "check_submission.py":
+            try:
+                if secret.search(p.read_text(encoding="utf-8", errors="ignore")):
+                    shits.append(p.name)
+            except Exception:
+                pass
+    chk("S07", "no credentials in project-authored files", 0, shits or 0,
+        not shits)
+
+    # --- redistribution-restricted material must stay ignored ---------------
+    restricted = ["INCB_수업안내.md", "INCB_PubChem_대조표.xlsx",
+                  "INCB_Green_List_36th_EN.pdf", "INCB_Yellow_List_65th_EN.pdf",
+                  "reference/professor_example/README.md"]
+    not_ignored = []
+    for f in restricted:
+        rc, _ = git("check-ignore", "-q", f)
+        if rc != 0 and (ROOT / f).exists():
+            not_ignored.append(f)
+    chk("S08", "redistribution-restricted inputs are git-ignored", 0,
+        not_ignored or 0, not not_ignored)
+
+    rc, _ = git("check-ignore", "-q", "reference/input_manifest.csv")
+    chk("S09", "input manifest remains trackable", "trackable",
+        "ignored" if rc == 0 else "trackable", rc != 0,
+        "checksums and official URLs preserve the reproduction path")
+
+    rc, out = git("status", "--short")
+    rc2, remotes = git("remote")
+    chk("S10", "no GitHub remote configured without approval", "none",
+        remotes.strip() or "none", not remotes.strip(),
+        "creating a remote and pushing requires the user's approval")
+
+    # --- offline reproducibility -------------------------------------------
+    cache = list((ROOT / "data" / "cache").glob("*.json"))
+    chk("S11", "API response cache present for offline rerun", ">0", len(cache),
+        len(cache) > 0, "Phase 6-13 rerun without network access")
+
+    out_p = ROOT / "experiment" / "validation" / "submission_check.csv"
+    with out_p.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["check_id", "check", "expected",
+                                          "actual", "status", "note"])
+        w.writeheader()
+        w.writerows(rows)
+    fails = [r for r in rows if r["status"] == "FAIL"]
+    for r in rows:
+        print(f"  {r['status']}  {r['check_id']}  {r['check'][:54]:54} {r['actual']}")
+    print(f"\n  {len(rows)-len(fails)}/{len(rows)} passed")
+    return 1 if fails else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

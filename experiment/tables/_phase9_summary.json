@@ -1,0 +1,13 @@
+{
+ "topics": 12,
+ "directness": {
+  "DIRECT": 9,
+  "INDIRECT": 1,
+  "LABEL_ONLY_NO_PRIMARY_IN_CORPUS": 2
+ },
+ "unique_pmids": 1361,
+ "primary": 1016,
+ "review": 326,
+ "limitations_recorded": 4,
+ "r04_status": "REQUIRES_CLARIFICATION_NOT_SATISFIED"
+}

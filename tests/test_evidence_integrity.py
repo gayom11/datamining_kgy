@@ -1,0 +1,208 @@
+"""Integrity tests for the collected and integrated evidence.
+
+These assert properties that must hold for the analysis to mean anything.
+They are deliberately few: each one can fail for a real reason.
+"""
+import csv
+import json
+import re
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+PROC = ROOT / "data" / "processed"
+INT = ROOT / "data" / "integrated"
+TAB = ROOT / "experiment" / "tables"
+
+
+def load(p):
+    with Path(p).open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+@pytest.fixture(scope="module")
+def master():
+    return load(INT / "evidence_master.csv")
+
+
+# --------------------------------------------------------------------------- #
+#  provenance                                                                  #
+# --------------------------------------------------------------------------- #
+def test_every_evidence_row_has_provenance(master):
+    bad = [r["evidence_id"] for r in master
+           if not (r["db_name"] and r["source_url"] and r["retrieved"])]
+    assert not bad, f"{len(bad)} rows without provenance, e.g. {bad[:5]}"
+
+
+def test_retrieval_dates_are_iso(master):
+    bad = {r["retrieved"] for r in master
+           if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["retrieved"])}
+    assert not bad, f"non-ISO retrieval dates: {bad}"
+
+
+def test_source_urls_are_https(master):
+    bad = [r["source_url"] for r in master
+           if not r["source_url"].startswith("https://")]
+    assert not bad, f"{len(bad)} non-https source URLs"
+
+
+# --------------------------------------------------------------------------- #
+#  the distinctions the whole study rests on                                   #
+# --------------------------------------------------------------------------- #
+def test_records_and_publications_are_counted_separately():
+    dedup = load(TAB / "table_evidence_deduplication.csv")
+    combined = next(r for r in dedup if r["scope"].startswith("ALL ClinPGx"))
+    assert int(combined["db_records"]) != int(combined["unique_pmids"]), (
+        "if these were equal the duplication audit would be vacuous")
+    assert float(combined["records_per_pmid"]) == pytest.approx(
+        int(combined["db_records"]) / int(combined["unique_pmids"]), rel=1e-3)
+
+
+def test_negative_findings_are_retained():
+    sp = load(PROC / "pgx_study_parameters.csv")
+    null = [r for r in sp if r["significance"] == "no"]
+    assert null, "non-significant findings must not be filtered out"
+    # They should not be a rounding error either.
+    assert len(null) / len(sp) > 0.1
+
+
+def test_missing_values_are_labelled_not_imputed():
+    studies = load(PROC / "study_metadata.csv")
+    for s in studies:
+        v = s["sample_size"]
+        assert v == "NOT_REPORTED_IN_ABSTRACT" or v.isdigit(), v
+    sp = load(PROC / "pgx_study_parameters.csv")
+    for r in sp:
+        v = r["n_subjects"]
+        assert v == "NOT_REPORTED_IN_SOURCE" or v.isdigit(), v
+        assert v != "0", "a zero cohort size would be an imputed value"
+
+
+def test_observed_and_inferred_relations_are_distinguished(master):
+    classes = {r["relation_class"] for r in master}
+    assert "OBSERVED" in classes
+    assert classes <= {"OBSERVED", "INFERRED", "PREDICTED"}, classes
+
+
+# --------------------------------------------------------------------------- #
+#  identifiers                                                                 #
+# --------------------------------------------------------------------------- #
+def test_identifier_formats():
+    for p in load(PROC / "protein_annotations.csv"):
+        assert re.fullmatch(r"[A-NR-Z][0-9][A-Z0-9]{3}[0-9]|[OPQ][0-9][A-Z0-9]{3}[0-9]"
+                            r"|[A-Z0-9]{10}", p["uniprot_acc"]), p["uniprot_acc"]
+    for v in load(PROC / "variant_annotations.csv"):
+        assert re.fullmatch(r"rs\d+", v["variant_rsid"]), v["variant_rsid"]
+    for s in load(PROC / "study_metadata.csv"):
+        assert s["pmid"].isdigit(), s["pmid"]
+
+
+def test_unmatched_records_are_preserved_not_merged():
+    unmatched = load(INT / "unmatched_records.csv")
+    mapping = load(INT / "entity_mapping.csv")
+    assert unmatched, "a zero-unmatched result would mean silent merging"
+    declared = sum(1 for m in mapping if m["mapping_status"] == "UNMATCHED")
+    assert declared >= len(unmatched) or declared > 0
+
+
+# --------------------------------------------------------------------------- #
+#  safety boundary                                                             #
+# --------------------------------------------------------------------------- #
+def test_faers_is_never_joined_to_genotype(master):
+    faers = [r for r in master if r["db_name"] == "openFDA FAERS"]
+    for r in faers:
+        assert r["subject_type"] == "compound", (
+            "FAERS rows must stay at compound level, never patient or variant")
+        assert r["object_type"] == "adverse_event_term"
+
+
+def test_faers_counts_are_labelled_as_report_counts():
+    faers = load(PROC / "faers_aggregate.csv")
+    assert faers
+    for r in faers:
+        assert r["metric_type"] == "REPORT_COUNT_NOT_INCIDENCE"
+
+
+def test_shared_node_counts_are_not_presented_as_a_risk_ranking():
+    rows = load(TAB / "table_shared_nodes.csv")
+    assert rows
+    for r in rows:
+        assert r["interpretation"] == "DESCRIPTIVE_OVERLAP_NOT_RISK_RANKING"
+
+
+# --------------------------------------------------------------------------- #
+#  hypothesis handling                                                         #
+# --------------------------------------------------------------------------- #
+def test_verdicts_use_the_declared_vocabulary():
+    allowed = {"SUPPORTED", "NOT_SUPPORTED", "PARTIALLY_SUPPORTED", "NOT_EVALUABLE"}
+    rows = load(TAB / "table_hypothesis_verdicts.csv")
+    assert len(rows) == 6
+    for r in rows:
+        assert r["verdict"] in allowed, r
+        assert r["pre_declared_rule"].strip(), "each verdict must cite its rule"
+
+
+def test_h1_conjunction_is_not_rounded_up():
+    """The ratio condition alone must not produce a SUPPORTED verdict."""
+    rows = {r["hypothesis"]: r for r in load(TAB / "table_hypothesis_verdicts.csv")}
+    h1 = rows["H1"]
+    if "L_ae=3, L_eff=3" in h1["metric_value"]:
+        assert h1["verdict"] == "PARTIALLY_SUPPORTED", (
+            "equal evidence levels fail the declared conjunction")
+
+
+def test_figures_and_coverage_table_agree(master):
+    cov = load(TAB / "table_db_coverage.csv")
+    assert sum(int(r["records"]) for r in cov) == len(master)
+
+
+def test_all_figures_exist_and_are_non_trivial():
+    figs = list((ROOT / "experiment" / "figures").glob("*.png"))
+    assert len(figs) >= 10
+    for f in figs:
+        assert f.stat().st_size > 5000, f.name
+
+
+# --------------------------------------------------------------------------- #
+#  regression guards for errors found in the final audit                       #
+# --------------------------------------------------------------------------- #
+def test_pgx_identifiers_are_pmids_not_pmc_ids():
+    """A PMC accession is not a PMID; mixing them inflates publication counts."""
+    for name, field in (("pgx_evidence.csv", "pmid_list"),
+                        ("pgx_variant_annotations.csv", "pmid_list"),
+                        ("pgx_study_parameters.csv", "pmid")):
+        for r in load(PROC / name):
+            for val in str(r[field]).split(";"):
+                val = val.strip()
+                if val and val != "NA":
+                    assert val.isdigit(), f"{name}: non-PMID identifier {val!r}"
+                    assert not val.upper().startswith("PMC")
+
+
+def test_h3_is_not_claimed_as_cross_database_duplication():
+    """The ratio is records-per-publication within one database."""
+    rows = {r["hypothesis"]: r for r in load(TAB / "table_hypothesis_verdicts.csv")}
+    h3 = rows["H3"]
+    cross = load(TAB / "table_cross_database_sharing.csv")
+    shared = next(r for r in cross
+                  if r["test"] == "PMIDs shared ACROSS the two databases")
+    if int(shared["value"]) == 0:
+        assert h3["verdict"] != "SUPPORTED", (
+            "with zero cross-database overlap H3 must not be fully supported")
+
+
+def test_h6_is_not_supported_on_a_reversed_direction():
+    """The pre-declared H6 rule is directional; abs() must not be used."""
+    rows = {r["hypothesis"]: r for r in load(TAB / "table_hypothesis_verdicts.csv")}
+    h6 = rows["H6"]
+    assert h6["verdict"] in ("NOT_EVALUABLE", "NOT_SUPPORTED",
+                             "PARTIALLY_SUPPORTED"), h6["verdict"]
+    assert "directional" in h6["pre_declared_rule"].lower()
+
+
+def test_zero_traceability_is_flagged_as_schema_not_evidence():
+    rows = load(TAB / "table_pmid_schema_availability.csv")
+    for r in rows:
+        if r["source_schema_has_pmid_field"] == "NO":
+            assert "schema" in r["interpretation"].lower()

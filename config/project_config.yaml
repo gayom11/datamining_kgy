@@ -1,0 +1,105 @@
+# Project configuration — single source of truth for identifiers and limits.
+# Analysis scripts read this instead of hard-coding values.
+
+project:
+  name: datamining_mph_pgx
+  title_en: >-
+    Multi-Database Integration of Neurological Adverse Reactions, Drug Interaction
+    Evidence, and Pharmacogenomic Safety of Methylphenidate
+  title_ko: >-
+    다중 생물학적 데이터베이스 기반 Methylphenidate의 신경계 이상반응, 약물 상호작용 및
+    약물유전체학적 안전성 근거 분석
+  current_phase: 15
+  phase_status: CONDITIONAL_PASS
+
+# --- Research compound -------------------------------------------------------
+# Values marked verified_against_primary_source were cross-checked in Phase 0
+# against the INCB Green List PDF. See docs/incb_source_audit.md.
+compound:
+  name: Methylphenidate
+  abbreviation: MPH
+  incb_list: Green List
+  incb_edition: 36th edition (2025)
+  ids_code: PM 007
+  schedule: Schedule II
+  cas_free_base: 113-45-1
+  cas_hydrochloride: 298-59-9          # Green List p.15, 86.5% anhydrous base
+  incb_source_page: 7
+  excel_sheet: Green List (향정신)
+  excel_row: 69
+  verified_against_primary_source: true
+
+  # Identifiers supplied by the professor's PUG REST query. NOT independently
+  # verified yet — do not treat as confirmed chemical identity.
+  pubchem_cid: 4158
+  inchikey: DUGOZIWVEXMGBE-UHFFFAOYSA-N
+  molecular_formula: C14H19NO2
+  molecular_weight: 233.31
+  structure_verification: INDEPENDENTLY_VERIFIED_PHASE3
+  stereochemistry_note: >-
+    The supplied SMILES carries no stereodescriptors although methylphenidate has
+    two stereocentres (threo d/l; the active enantiomer is d-threo /
+    dexmethylphenidate). Phase 3 queried PubChem directly and confirmed this is
+    a property of the record, not a transcription error: the stereo-bearing
+    SMILES field and the connectivity-only field are byte-identical, and the
+    InChIKey second block is UHFFFAOYSA (empty stereo layer). CID 4158 is
+    therefore a stereochemically unspecified free-base parent.
+
+# --- Provenance dates: never conflate these ---------------------------------
+dates:
+  source_retrieval_date: '2026-10-31'   # '작성일' inside the Excel 출처및방법 sheet
+  phase0_local_extraction_date: '2026-12-18'
+
+# --- Report constraints ------------------------------------------------------
+report:
+  language: English
+  max_pages: 20                 # professor's official limit — MANDATORY
+  internal_target_pages: [14, 16]   # our own goal, NOT a professor requirement
+  formats: [docx, pdf]
+  figure_library: matplotlib
+  required_model: Solar Pro4    # MANDATORY, not a recommendation
+  runtime_environment: OpenCode
+  model_access_verified: false
+
+# --- Grading criteria (sum verified = 100) -----------------------------------
+grading:
+  G01_database_diversity: 20
+  G02_cross_database_integration: 20
+  G03_visualization_readability: 20
+  G04_skill_reproducibility: 20
+  G05_additional_analyses: 20
+
+# --- Collection limits (prevents whole-database downloads) -------------------
+collection:
+  http_timeout_seconds: 30
+  max_retries_per_request: 3
+  retry_backoff: exponential
+  cache_dir: data/cache
+  # Do not retry on: 401/403 auth failure, 404 unsupported endpoint, 429 after
+  # backoff exhausted. Record as BLOCKED instead.
+  no_retry_status: [401, 403, 404]
+
+# --- Primary identifier per entity type (see docs/database_plan.md) ----------
+identifiers:
+  incb_substance: IDS Code
+  chemical_compound: [PubChem CID, InChIKey]
+  chembl_compound: ChEMBL ID
+  assay: source-specific Assay ID
+  gene: NCBI Gene ID
+  protein: UniProt accession
+  pathway: [Reactome Stable ID, KEGG Pathway ID]
+  disease: source-specific Disease ID (EFO/MONDO/MeSH)
+  variant: dbSNP rsID
+  literature: [PMID, DOI]
+  study_cohort: curated Study ID
+
+# --- Hypothesis verdict vocabulary ------------------------------------------
+hypothesis_verdicts: [SUPPORTED, NOT_SUPPORTED, PARTIALLY_SUPPORTED, NOT_EVALUABLE]
+
+# --- Safety boundary (see docs/project_scope.md; overrides any score goal) ---
+safety:
+  allow_new_toxic_combination_search: false
+  allow_combination_ranking: false
+  allow_dose_or_concentration_optimization: false
+  allow_patient_level_faers_pgx_linkage: false
+  allow_individual_risk_prediction_claims: false

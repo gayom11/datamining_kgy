@@ -1,0 +1,610 @@
+{
+ "data": [
+  {
+   "spl_version": 13,
+   "published_date": "Dec 09, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE CD (METHYLPHENIDATE HYDROCHLORIDE) CAPSULE, EXTENDED RELEASE [LANNETT COMPANY]",
+   "setid": "e45c75dc-d381-475b-b649-a871c8a36e60"
+  },
+  {
+   "spl_version": 9,
+   "published_date": "Nov 26, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, CHEWABLE [LUPIN PHARMACEUTICALS,INC.]",
+   "setid": "5bfe50ed-171f-4c40-bc0b-20c68e8e2025"
+  },
+  {
+   "spl_version": 7,
+   "published_date": "Nov 23, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [AMERICAN HEALTH PACKAGING]",
+   "setid": "f6581305-cd1e-4171-8c1b-e184c7bde033"
+  },
+  {
+   "spl_version": 30,
+   "published_date": "Nov 19, 2026",
+   "title": "DAYTRANA (METHYLPHENIDATE) PATCH DAYTRANA (METHYLPHENIDATE) PATCH [NOVEN THERAPEUTICS, LLC]",
+   "setid": "2c312c31-3198-4775-91ab-294e0b4b9e7f"
+  },
+  {
+   "spl_version": 6,
+   "published_date": "Nov 19, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, CHEWABLE [CAMBER PHARMACEUTICALS INC.]",
+   "setid": "bb73cd3e-aa7c-4f7e-826d-75e71fb6d1e0"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "Nov 16, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [CAMBER PHARMACEUTICALS, INC.]",
+   "setid": "b9af3104-172d-4975-9301-b9fe7db9ef12"
+  },
+  {
+   "spl_version": 15,
+   "published_date": "Nov 16, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE EXTENDED RELEASE TABLET [KVK-TECH, INC.]",
+   "setid": "be8580bc-0eb2-4eb6-a4cc-4ebbeb33424d"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "Oct 26, 2026",
+   "title": "METADATE CD (METHYLPHENIDATE HYDROCHLORIDE) CAPSULE, EXTENDED RELEASE [LANNETT COMPANY, LLC]",
+   "setid": "29f06562-6b6a-4ca6-b62e-d08a45fb3dd4"
+  },
+  {
+   "spl_version": 6,
+   "published_date": "Oct 16, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [AUROLIFE PHARMA, LLC]",
+   "setid": "35be77db-fbe3-487e-a220-a08a11aaec28"
+  },
+  {
+   "spl_version": 13,
+   "published_date": "Oct 12, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [GRANULES PHARMACEUTICALS INC.]",
+   "setid": "27ea91ad-f64e-43d7-ab10-6f988bca5379"
+  },
+  {
+   "spl_version": 16,
+   "published_date": "Oct 09, 2026",
+   "title": "COTEMPLA XR-ODT (METHYLPHENIDATE) TABLET, ORALLY DISINTEGRATING [NEOS THERAPEUTICS BRANDS, LLC]",
+   "setid": "33f70f58-c871-42c8-8adb-345caeafefcd"
+  },
+  {
+   "spl_version": 9,
+   "published_date": "Sep 21, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [RHODES PHARMACEUTICALS LLC]",
+   "setid": "f7a7ffd1-bc30-4db8-8391-dddf76acd639"
+  },
+  {
+   "spl_version": 33,
+   "published_date": "Sep 14, 2026",
+   "title": "QUILLICHEW ER (METHYLPHENIDATE HYDROCHLORIDE) TABLET, CHEWABLE, EXTENDED RELEASE [NEXTWAVE PHARMACEUTICALS, INC]",
+   "setid": "defc1205-8e90-4b1e-b862-05e4c35c7364"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "Aug 31, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [NORTHSTAR RX LLC]",
+   "setid": "768bf181-d0d8-49e5-9c87-cacbb069e0b2"
+  },
+  {
+   "spl_version": 8,
+   "published_date": "Aug 28, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+   "setid": "98be5c84-b348-6b8e-e053-2995a90ae4cc"
+  },
+  {
+   "spl_version": 12,
+   "published_date": "Aug 20, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [GRANULES PHARMACEUTICALS INC.]",
+   "setid": "45d33807-88b2-4b42-9c86-e5b05d7adec1"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "Aug 19, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+   "setid": "18024571-4505-6d51-e063-6294a90a1972"
+  },
+  {
+   "spl_version": 2,
+   "published_date": "Jul 01, 2026",
+   "title": "METHYLPHENIDATE EXTENDED-RELEASE TABLET, ORALLY DISINTEGRATING [NEOS THERAPEUTICS, LP]",
+   "setid": "c2fec19b-6610-4ce0-8e60-f8218a11f62f"
+  },
+  {
+   "spl_version": 35,
+   "published_date": "Jun 24, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE EXTENDED-RELEASE (METHYLPHENIDATE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [SPECGX LLC]",
+   "setid": "b1b0f2ff-d9df-42ab-b471-226ecf97e075"
+  },
+  {
+   "spl_version": 21,
+   "published_date": "Jun 15, 2026",
+   "title": "QUILLIVANT XR (METHYLPHENIDATE HYDROCHLORIDE) SUSPENSION, EXTENDED RELEASE [NEXTWAVE PHARMACEUTICALS, INC]",
+   "setid": "c2dc2109-44a6-4797-b04e-18761dd9d45a"
+  },
+  {
+   "spl_version": 11,
+   "published_date": "Jun 03, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [AMNEAL PHARMACEUTICALS OF NEW YORK LLC]",
+   "setid": "10aa0dc0-bd0e-4927-a19a-8722d78ad67d"
+  },
+  {
+   "spl_version": 13,
+   "published_date": "May 29, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [LANNETT COMPANY, INC.]",
+   "setid": "44737c1d-fe75-409e-8a58-591696d3d7aa"
+  },
+  {
+   "spl_version": 32,
+   "published_date": "May 15, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [LANNETT COMPANY, INC.]",
+   "setid": "3d1f5aff-5d39-496c-b5ed-7f3c70ec641c"
+  },
+  {
+   "spl_version": 10,
+   "published_date": "May 13, 2026",
+   "title": "METHYLPHENIDATE (METHYLPHENIDATE HYDROCHLORIDE) SOLUTION [KVK-TECH, INC.]",
+   "setid": "2cf1b26b-199d-4c7f-ab64-4805a9def2cc"
+  },
+  {
+   "spl_version": 32,
+   "published_date": "May 13, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, FILM COATED, EXTENDED RELEASE [ACTAVIS PHARMA, INC.]",
+   "setid": "85ef422d-af27-4126-9841-6892af1871d6"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "May 06, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+   "setid": "22e5ddfa-7264-fbb1-e063-6394a90a6483"
+  },
+  {
+   "spl_version": 54,
+   "published_date": "Apr 30, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [TRIGEN LABORATORIES, LLC]",
+   "setid": "c45dc1de-adfa-4b3c-a7dc-cffbc8eac74f"
+  },
+  {
+   "spl_version": 30,
+   "published_date": "Apr 22, 2026",
+   "title": "CONCERTA (METHYLPHENIDATE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [JANSSEN PHARMACEUTICALS, INC.]",
+   "setid": "1a88218c-5b18-4220-8f56-526de1a276cd"
+  },
+  {
+   "spl_version": 6,
+   "published_date": "Apr 13, 2026",
+   "title": "METHYLPHENIDATE PATCH [MYLAN PHARMACEUTICALS INC.]",
+   "setid": "1643b6a5-80da-4d4f-8c5f-feb907875702"
+  },
+  {
+   "spl_version": 102,
+   "published_date": "Mar 18, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [BRYANT RANCH PREPACK]",
+   "setid": "5a29687b-5294-4b27-a556-514b092a877d"
+  },
+  {
+   "spl_version": 102,
+   "published_date": "Mar 18, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [BRYANT RANCH PREPACK]",
+   "setid": "cd2c1226-fa19-4734-b62d-89fea73dcb0d"
+  },
+  {
+   "spl_version": 14,
+   "published_date": "Jan 05, 2026",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [KVK-TECH, INC.]",
+   "setid": "1bf37f9f-29cf-4b09-9c81-eb369e35a042"
+  },
+  {
+   "spl_version": 28,
+   "published_date": "Dec 03, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE EXTENDED-RELEASE (METHYLPHENIDATE HYDROCHLORIDE) CAPSULE, EXTENDED RELEASE [SPECGX LLC]",
+   "setid": "9e11e093-4ff3-4bed-8fe9-3ee460b47303"
+  },
+  {
+   "spl_version": 16,
+   "published_date": "Nov 18, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE CAPSULE, EXTENDED RELEASE [ACTAVIS PHARMA, INC.]",
+   "setid": "ecbb4a30-21ac-42e1-b4e9-6c35344ffc45"
+  },
+  {
+   "spl_version": 8,
+   "published_date": "Nov 17, 2025",
+   "title": "METHYLPHENIDATE CAPSULE, EXTENDED RELEASE [SANDOZ INC]",
+   "setid": "1f8983ce-71b8-4c62-830d-e4692ddededa"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "Nov 17, 2025",
+   "title": "METHYLPHENIDATE CAPSULE, EXTENDED RELEASE [SANDOZ INC]",
+   "setid": "44386394-d2a3-4483-abe1-6c5c634cc501"
+  },
+  {
+   "spl_version": 100,
+   "published_date": "Nov 17, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "9beb136f-020b-4631-b989-c1d26a9846f7"
+  },
+  {
+   "spl_version": 2,
+   "published_date": "Nov 17, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE (LA) (METHYLPHENIDATE HYDROCHLORIDE) CAPSULE, EXTENDED RELEASE [DR. REDDY'S LABORATORIES INC]",
+   "setid": "d8c14df4-ac05-d69d-9308-58a51d568329"
+  },
+  {
+   "spl_version": 16,
+   "published_date": "Nov 17, 2025",
+   "title": "JORNAY PM EXTENDED-RELEASE (METHYLPHENIDATE HYDROCHLORIDE) CAPSULE [IRONSHORE PHARMACEUTICALS INC.]",
+   "setid": "d95dede0-b1ff-4489-8f91-3bbe122852bf"
+  },
+  {
+   "spl_version": 11,
+   "published_date": "Nov 17, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [AMERICAN HEALTH PACKAGING]",
+   "setid": "eb9b7377-d918-43fb-8e82-d14c85ed64a8"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "Nov 17, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [SPECGX LLC]",
+   "setid": "ed004cf0-eb23-43d2-96dc-20c4ad63824f"
+  },
+  {
+   "spl_version": 18,
+   "published_date": "Sep 29, 2025",
+   "title": "RELEXXII (METHYLPHENIDATE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [VERTICAL PHARMACEUTICALS, LLC]",
+   "setid": "22d5fa47-b5b9-4fd9-980c-4eb88e95ae5d"
+  },
+  {
+   "spl_version": 7,
+   "published_date": "Sep 29, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [SOLCO HEALTHCARE US,LLC]",
+   "setid": "238ff743-4f25-43a3-87ac-6559d12a9d49"
+  },
+  {
+   "spl_version": 7,
+   "published_date": "Sep 29, 2025",
+   "title": "METHYLPHENIDATE TRANSDERMAL SYSTEM (METHYLPHENIDATE) PATCH [PADAGIS US LLC]",
+   "setid": "7bcff873-1fc2-45bc-a8e4-5db4edeb9bfb"
+  },
+  {
+   "spl_version": 48,
+   "published_date": "Sep 29, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [TRIGEN LABORATORIES, LLC]",
+   "setid": "dd8d7b6e-c23d-4e16-bb53-959e9127ebc6"
+  },
+  {
+   "spl_version": 9,
+   "published_date": "Sep 01, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [CAMBER PHARMACEUTICAL INC]",
+   "setid": "778190da-1528-4def-94bf-ee23ee5268a5"
+  },
+  {
+   "spl_version": 102,
+   "published_date": "May 23, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [BRYANT RANCH PREPACK]",
+   "setid": "83e70f8f-18dd-45fc-8bc5-4b8f7f23439e"
+  },
+  {
+   "spl_version": 102,
+   "published_date": "Apr 03, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "5a22dd9b-9b48-4c96-8b20-0d20131521dc"
+  },
+  {
+   "spl_version": 7,
+   "published_date": "Mar 31, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, CHEWABLE [RISING PHARMA HOLDINGS, INC.]",
+   "setid": "e5cb0740-813f-4dce-8c29-d7680c66e77c"
+  },
+  {
+   "spl_version": 22,
+   "published_date": "Mar 26, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [CRANBURY PHARMACEUTICALS, LLC]",
+   "setid": "e817377f-bc72-415a-acd2-7136746b2479"
+  },
+  {
+   "spl_version": 6,
+   "published_date": "Mar 21, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "1c7d7e6c-4e96-4d18-8dca-203ef50766ec"
+  },
+  {
+   "spl_version": 102,
+   "published_date": "Mar 17, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [BRYANT RANCH PREPACK]",
+   "setid": "ad3a3865-952e-46cf-8387-1228e2375312"
+  },
+  {
+   "spl_version": 12,
+   "published_date": "Mar 06, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [AMNEAL PHARMACEUTICALS OF NEW YORK LLC]",
+   "setid": "c614cf55-b462-4f7e-b19c-6d22a47e509f"
+  },
+  {
+   "spl_version": 16,
+   "published_date": "Feb 28, 2025",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+   "setid": "1a89b390-0cd5-45cb-9e70-20de44652c56"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "Feb 21, 2025",
+   "title": "RITALIN (METHYLPHENIDATE HYDROCHLORIDE) TABLET [SANDOZ INC]",
+   "setid": "d6fb2750-cdab-4749-ba0d-7534840a5892"
+  },
+  {
+   "spl_version": 100,
+   "published_date": "Nov 20, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "371346d1-ac7e-491c-a010-ad29cb3d567a"
+  },
+  {
+   "spl_version": 100,
+   "published_date": "Nov 20, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "b77128b3-fce4-4bee-bdad-5fe4af9d612d"
+  },
+  {
+   "spl_version": 100,
+   "published_date": "Nov 20, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "c87a2000-b75c-41df-8497-7e00a9b41ad4"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "Nov 18, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "ec3d9304-13bc-4f0b-bf14-1a1ea824bd91"
+  },
+  {
+   "spl_version": 44,
+   "published_date": "Jul 24, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [SPECGX LLC]",
+   "setid": "981a2ad8-33f7-4678-9162-9df9685bd4a6"
+  },
+  {
+   "spl_version": 32,
+   "published_date": "Jul 24, 2024",
+   "title": "METHYLIN (METHYLPHENIDATE HYDROCHLORIDE) SOLUTION [SHIONOGI INC.]",
+   "setid": "9e3c22d9-71d9-46a7-b315-8021c94c4bec"
+  },
+  {
+   "spl_version": 9,
+   "published_date": "Jul 16, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [ASCEND LABORATORIES, LLC]",
+   "setid": "8e97c9f3-956c-416a-a7c2-68bb92053ce5"
+  },
+  {
+   "spl_version": 7,
+   "published_date": "Jun 19, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [ACCORD HEALTHCARE, INC.]",
+   "setid": "4f3c91e6-4576-4326-bdab-7d8fb7c09bb8"
+  },
+  {
+   "spl_version": 102,
+   "published_date": "May 14, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [BRYANT RANCH PREPACK]",
+   "setid": "ea5a6d4e-60ba-46f3-b314-3c7a970b377d"
+  },
+  {
+   "spl_version": 101,
+   "published_date": "Apr 18, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "11f4ec97-ed86-48b5-af3a-446b882294cb"
+  },
+  {
+   "spl_version": 102,
+   "published_date": "Apr 18, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "13a17c5a-bba7-4c5a-a4f9-2141bcdffa1a"
+  },
+  {
+   "spl_version": 101,
+   "published_date": "Apr 18, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "1da9dc9e-7e8e-457a-93d4-9c2aee434e69"
+  },
+  {
+   "spl_version": 101,
+   "published_date": "Apr 18, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [BRYANT RANCH PREPACK]",
+   "setid": "b9c31526-d486-433c-9b3c-7a12765afe94"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Apr 17, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [NIVAGEN PHARMACEUTICALS, INC.]",
+   "setid": "4cc16009-44ad-4055-ac76-efa282f1ff47"
+  },
+  {
+   "spl_version": 8,
+   "published_date": "Mar 22, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [LUPIN PHARMACEUTICALS,INC.]",
+   "setid": "ec8a8896-077d-4dee-9e10-97172512c5ed"
+  },
+  {
+   "spl_version": 100,
+   "published_date": "Feb 06, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [BRYANT RANCH PREPACK]",
+   "setid": "213ca0da-dde8-48ee-ac8c-c66558e6f62d"
+  },
+  {
+   "spl_version": 100,
+   "published_date": "Feb 06, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, CHEWABLE [BRYANT RANCH PREPACK]",
+   "setid": "7293dffd-eb01-43d4-b9c4-04f79bec180c"
+  },
+  {
+   "spl_version": 6,
+   "published_date": "Jan 11, 2024",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [BRYANT RANCH PREPACK]",
+   "setid": "b49863bd-20ba-44d5-8dab-96fcbd276a5c"
+  },
+  {
+   "spl_version": 6,
+   "published_date": "Dec 27, 2023",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [LUPIN PHARMACEUTICALS,INC.]",
+   "setid": "57fd619e-687d-403c-a77a-3dc3a1bab65a"
+  },
+  {
+   "spl_version": 6,
+   "published_date": "Nov 13, 2023",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [EYWA PHARMA INC]",
+   "setid": "298fb86d-7d94-49e1-b743-3e7801122422"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "Oct 11, 2023",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, CHEWABLE [XLCARE PHARMACEUTICALS, INC.]",
+   "setid": "91833146-fa95-471a-8b8d-6d36a2db5c9a"
+  },
+  {
+   "spl_version": 2,
+   "published_date": "Feb 03, 2023",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [QUAGEN PHARMACEUTICALS LLC]",
+   "setid": "59de488c-c3f8-415d-9e9f-9102c090aac8"
+  },
+  {
+   "spl_version": 7,
+   "published_date": "Sep 21, 2022",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [ASCEND LABORATORIES, LLC]",
+   "setid": "1be70989-9537-4e44-921a-683e87c514f6"
+  },
+  {
+   "spl_version": 5,
+   "published_date": "Dec 30, 2021",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [ASCEND LABORATORIES, LLC]",
+   "setid": "5fa3da25-13aa-4ee3-acf5-cd505f4688d0"
+  },
+  {
+   "spl_version": 2,
+   "published_date": "Sep 08, 2021",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [XLCARE PHARMACEUTICALS INC]",
+   "setid": "94dc74d4-b4ef-45bc-b502-54ec692e9bd5"
+  },
+  {
+   "spl_version": 2,
+   "published_date": "Sep 08, 2021",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [XLCARE PHARMACEUTICALS, INC.]",
+   "setid": "b07150db-fd99-4400-bb83-b3a7544a917a"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "Feb 19, 2021",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [ASCENT PHARMACEUTICALS, INC.]",
+   "setid": "45ebb59c-9603-4df6-b1be-3295ba2db1e7"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Apr 23, 2020",
+   "title": "METHYLPHENIDATE HCL SOLUTION [PATRIN PHARMA, INC.]",
+   "setid": "7d66dbf9-3966-4949-b7c9-d2ca8c7f3278"
+  },
+  {
+   "spl_version": 5,
+   "published_date": "Dec 23, 2019",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, CHEWABLE [NOVEL LABORATORIES, INC.]",
+   "setid": "16508cc6-13c7-4088-927a-b7206eb7c633"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "May 24, 2017",
+   "title": "METADATE ER (METHYLPHENIDATE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [UPSTATE PHARMA, LLC]",
+   "setid": "084f8412-dab8-4418-91dd-06655cd00206"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "May 24, 2017",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [UPSTATE PHARMA, LLC]",
+   "setid": "0945cdf5-0c86-45ed-88cd-d4e7eb12ac6e"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "Jan 06, 2016",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [NOVEL LABORATORIES, INC.]",
+   "setid": "e5e705f5-e4f2-46c0-a157-1b4f7413807e"
+  },
+  {
+   "spl_version": 4,
+   "published_date": "Aug 27, 2015",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE SOLUTION [NOVEL LABORATORIES, INC.]",
+   "setid": "99981332-4ec7-4260-aa15-cfe38945ff23"
+  },
+  {
+   "spl_version": 9,
+   "published_date": "May 12, 2014",
+   "title": "METADATE ER (METHYLPHENIDATE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [UNITHER MANUFACTURING, LLC]",
+   "setid": "739bbd64-d9e1-4771-967b-a2cd08f4eaf5"
+  },
+  {
+   "spl_version": 9,
+   "published_date": "May 12, 2014",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [UNITHER MANUFACTURING, LLC]",
+   "setid": "f04e8194-7077-42cf-99ee-b61e42a76cf0"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Jan 30, 2012",
+   "title": "RITALIN (METHYLPHENIDATE HYDROCHLORIDE) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+   "setid": "cd83fc91-47a3-4be4-9727-caf9ec0371e8"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Jun 30, 2011",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [PHYSICIANS TOTAL CARE, INC.]",
+   "setid": "2bfb390f-ba99-4d21-8a9e-50fa8ec217c0"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Mar 10, 2011",
+   "title": "METADATE CD (METHYLPHENIDATE HYDROCHLORIDE) CAPSULE, EXTENDED RELEASE [PHYSICIANS TOTAL CARE, INC.]",
+   "setid": "be6f8d00-9281-4f67-b8fc-3de58a4d14f4"
+  },
+  {
+   "spl_version": 7,
+   "published_date": "Mar 09, 2011",
+   "title": "METHYLPHENIDATE (METHYLPHENIDATE HYDROCHLORIDE) TABLET METHYLPHENIDATE (METHYLPHENIDATE HYDROCHLORIDE) TABLET [PHYSICIANS TOTAL CARE, INC.]",
+   "setid": "330e620f-4b7f-4101-91dd-feddb7a823ed"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Jan 11, 2011",
+   "title": "CONCERTA (METHYLPHENIDATE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [PHYSICIANS TOTAL CARE, INC.]",
+   "setid": "f63155b9-ea71-4a30-be32-37173f87bcbf"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Oct 15, 2010",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET [BRYANT RANCH PREPACK]",
+   "setid": "0fcdbdb5-4b27-4ef8-aa1c-b72d355def41"
+  },
+  {
+   "spl_version": 2,
+   "published_date": "Sep 20, 2010",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE TABLET, EXTENDED RELEASE [PHYSICIANS TOTAL CARE, INC.]",
+   "setid": "f931d3af-c32a-4406-8799-9b097f41594b"
+  },
+  {
+   "spl_version": 1,
+   "published_date": "Mar 09, 2010",
+   "title": "METHYLPHENIDATE (METHYLPHENIDATE HYDROCHLORIDE) TABLET [STAT RX USA LLC]",
+   "setid": "d356f9f6-d094-478d-bf79-7781490588cc"
+  },
+  {
+   "spl_version": 3,
+   "published_date": "Oct 05, 2006",
+   "title": "METHYLPHENIDATE HYDROCHLORIDE (METHYLPHENIDATE HYDROCHLORIDE) TABLET METHYLPHENIDATE HYDROCHLORIDE (METHYLPHENIDATE HYDROCHLORIDE) TABLET, EXTENDED RELEASE [UCB PHARMA, INC.]",
+   "setid": "6281ca7c-2aec-4f14-b7e4-82401a701c96"
+  }
+ ],
+ "metadata": {
+  "db_published_date": "Dec 17, 2026 08:28:05PM EST",
+  "elements_per_page": 100,
+  "current_url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=methylphenidate&pagesize=100",
+  "next_page_url": "null",
+  "total_elements": 99,
+  "total_pages": 1,
+  "current_page": 1,
+  "previous_page": "null",
+  "previous_page_url": "null",
+  "next_page": "null"
+ }
+}

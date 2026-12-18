@@ -1,0 +1,68 @@
+You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
+
+SECTION 5: Pharmacogenomic Evidence Analysis
+LENGTH: about 1050 words (this section is budgeted at 2.5 pages). Write close to that length; a section far shorter than its budget loses required content.
+LANGUAGE: English. Plain declarative prose. No clinical recommendations.
+
+WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
+  report/sections/05_section.md
+Start the file with the heading:  ## 5. Pharmacogenomic Evidence Analysis
+Organise the body with numbered sub-headings in the form '### 5.1 <short title>'. Use one per distinct topic.
+Do not write any other file. Do not modify any existing file.
+
+=== VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
+- [C08] Within ClinPGx, database records outnumber unique publications.
+    VALUE: 247 records / 60 publications = 4.117 records per publication
+    (qualify this in your own words, never copy this line's wording or any label: This is an average number of records per publication inside ONE database, not a verified cross-database duplication rate. A direct test found 0 publications shared between ClinPGx and PubChem BioAssay.)
+- [C09] Most gene x phenotype pairs rest on a single publication.
+    VALUE: 41 of 45 pairs (91.1%)
+    (qualify this in your own words, never copy this line's wording or any label: the 45 is a count of DISTINCT pairs, not of studies or records Counting by cohort signature instead gives 39 of 45.)
+- [C10] No ClinPGx clinical annotation for methylphenidate reaches evidence level 1A-2B.
+    VALUE: {"3": 47, "4": 3}
+    (qualify this in your own words, never copy this line's wording or any label: Denominator is the 50 clinical annotations, which is also the denominator for the phenotype-category breakdown.)
+- [C11] Adverse-reaction evidence is far scarcer than efficacy evidence.
+    VALUE: Toxicity 5 vs Efficacy 34 unique publications (ratio 0.147); annotation categories Efficacy 43 / Toxicity 4 / PK 2 / Dosage 1 of 50
+    (qualify this in your own words, never copy this line's wording or any label: The best evidence level is 3 for BOTH purposes, so H1 is PARTIALLY_SUPPORTED, not SUPPORTED.)
+- [C12] Non-significant findings outnumber significant ones and are retained.
+    VALUE: 29 significant / 64 non-significant / 18 not stated, of 111 study records
+    (qualify this in your own words, never copy this line's wording or any label: Direction analysis uses the 93 records with a stated significance; the 18 'not stated' records are retained in the dataset.)
+- [C23] The 45 gene-by-phenotype pairs are classified on TWO independent axes, and each axis has its own 'conflicting' count.
+    VALUE: replication_status axis: CONFLICTING 4, SINGLE_STUDY 41. concordance axis: ALL_NULL 31, ALL_POSITIVE 6, CONFLICTING 5, NOT_EVALUABLE 3. Both sum to 45.
+    (qualify this in your own words, never copy this line's wording or any label: These are different classifications of the same 45 pairs, not inconsistent counts. State which axis each number comes from whenever a 'conflicting' count is given, or the two will read as a contradiction.)
+
+=== TABLES TO PLACE IN THIS SECTION ===
+- Put {{table_analysis_populations}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Denominators for every headline number
+- Put {{table_cohort_independence}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Publication-level vs cohort-level independence
+- Put {{table_cross_database_sharing}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Direct test of cross-database publication sharing
+- Put {{table_evidence_deduplication}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Records vs unique publications
+The assembler replaces each {{table_name}} marker with the real table and a numbered caption. Introduce each table in one sentence; do not retype its contents as prose, and do not write the marker inside a sentence.
+
+=== FIGURES TO REFERENCE IN THE TEXT ===
+- Refer to it as [[fig_evidence_concordance]] on its own line where it belongs. Caption: Direction of reported findings; negative results retained
+- Refer to it as [[fig_evidence_deduplication]] on its own line where it belongs. Caption: Database records are not publications; replication status of 45 pairs
+Write the [[figure_name]] marker on its own line. The assembler replaces it with the actual image and caption.
+
+=== ABSOLUTE RULES ===
+1. Use ONLY the values given above. If a number is not listed, do not write it. Never estimate, round differently, or infer a figure.
+2. State every caveat marked MUST STATE THIS CAVEAT.
+3. Forbidden phrasings:
+   - do not call 4.117 a duplication rate; it is records per unique publication within ClinPGx
+   - do not describe FAERS counts as incidence or frequency of occurrence
+   - do not describe Open Targets association scores as effect sizes
+   - do not describe pathway membership as a causal relationship
+   - do not state that H6 was supported
+   - do not state that R04 was satisfied
+   - do not claim the report's reproducibility was verified unless it was actually regenerated
+4. Never claim anything was done that was not done.
+5. No prompt text, instructions, placeholders or TODOs in the output.
+6. Do not use the words 'proves', 'demonstrates conclusively', 'clinically significant', 'safe' or 'unsafe'.
+7. Verdict words are exactly: SUPPORTED, PARTIALLY_SUPPORTED, NOT_SUPPORTED, NOT_EVALUABLE.
+8. Do not write any sentence about this report's own generation, its sections, or whether the report itself was regenerated. Write about the STUDY, not about the document.
+9. Q01-Q06 are PubMed literature queries. Q02 is a PubMed query about adverse effects; it has nothing to do with ClinPGx. Never attribute a query number to the wrong database.
+10. The conflict rate measures DISAGREEMENT between study results. Never call it an agreement rate or concordance rate.
+11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
+12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
+13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
+14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
+
+Write report/sections/05_section.md now.

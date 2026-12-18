@@ -1,0 +1,13 @@
+topic,label_products,label_sections,primary_pmids,review_pmids,example_primary_pmid,evidence_directness,search_terms,caveat
+tics,12,ADVERSE REACTIONS;CONTRAINDICATIONS;DRUG INTERACTIONS;WARNINGS,171,118,10103294;10197827;10779009,DIRECT,tic ;tics;tourette,title-level term match; absence of a match is NOT absence of evidence
+psychiatric,12,ADVERSE REACTIONS;WARNINGS,39,17,13586160;18504693;18670250,DIRECT,psychosis;psychotic;mania;hallucinat,title-level term match; absence of a match is NOT absence of evidence
+abuse_dependence,12,ADVERSE REACTIONS;BOXED WARNING;WARNINGS,18,12,11229977;21276244;21545805,DIRECT,abuse;dependence;misuse;diversion,title-level term match; absence of a match is NOT absence of evidence
+growth_suppression,12,ADVERSE REACTIONS;WARNINGS,8,1,17988653;28649058;29768018,DIRECT,growth;height;weight gain,title-level term match; absence of a match is NOT absence of evidence
+cardiovascular,12,ADVERSE REACTIONS;CONTRAINDICATIONS;DRUG INTERACTIONS;WARNINGS,7,4,30198448;30305167;38586757,DIRECT,blood pressure;heart rate;cardiovascular;sudden death;tachycardia;hypertension,title-level term match; absence of a match is NOT absence of evidence
+peripheral_vasculopathy,12,ADVERSE REACTIONS;WARNINGS,1,0,34646694,DIRECT,raynaud;vasculopathy;peripheral vascular,title-level term match; absence of a match is NOT absence of evidence
+priapism,12,ADVERSE REACTIONS;WARNINGS,1,0,31361667,DIRECT,priapism,title-level term match; absence of a match is NOT absence of evidence
+maoi_interaction,12,ADVERSE REACTIONS;CONTRAINDICATIONS;DRUG INTERACTIONS,0,2,NA,INDIRECT,monoamine oxidase;maoi;tranylcypromine;phenelzine,title-level term match; absence of a match is NOT absence of evidence
+seizure,1,ADVERSE REACTIONS;WARNINGS,41,18,1121668;12609358;12693777,DIRECT,seizure;convulsion;epilep,title-level term match; absence of a match is NOT absence of evidence
+cyp_interaction,1,DRUG INTERACTIONS,2,2,12141399;30261781,DIRECT,cyp;cytochrome,title-level term match; absence of a match is NOT absence of evidence
+anticoagulant_interaction,1,DRUG INTERACTIONS,0,0,NA,LABEL_ONLY_NO_PRIMARY_IN_CORPUS,warfarin;coumarin;anticoagulant,title-level term match; absence of a match is NOT absence of evidence
+anticonvulsant_interaction,1,DRUG INTERACTIONS,0,0,NA,LABEL_ONLY_NO_PRIMARY_IN_CORPUS,phenytoin;phenobarbital;primidone;anticonvulsant;antiepileptic,title-level term match; absence of a match is NOT absence of evidence

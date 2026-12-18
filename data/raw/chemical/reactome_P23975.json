@@ -1,0 +1,40 @@
+[
+ {
+  "dbId": 442660,
+  "displayName": "SLC-mediated transport of neurotransmitters",
+  "stId": "R-HSA-442660",
+  "stIdVersion": "R-HSA-442660.4",
+  "isInDisease": false,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "SLC-mediated transport of neurotransmitters"
+  ],
+  "releaseDate": "2009-12-15",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2015-09-30",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ },
+ {
+  "dbId": 5619109,
+  "displayName": "Defective SLC6A2 causes orthostatic intolerance (OI)",
+  "stId": "R-HSA-5619109",
+  "stIdVersion": "R-HSA-5619109.4",
+  "isInDisease": true,
+  "isInferred": false,
+  "maxDepth": 2,
+  "name": [
+   "Defective SLC6A2 causes orthostatic intolerance (OI)"
+  ],
+  "releaseDate": "2015-09-22",
+  "speciesName": "Homo sapiens",
+  "hasDiagram": true,
+  "hasEHLD": false,
+  "lastUpdatedDate": "2019-03-25",
+  "schemaClass": "Pathway",
+  "className": "Pathway"
+ }
+]

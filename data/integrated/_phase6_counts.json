@@ -1,0 +1,30 @@
+{
+ "inputs": {
+  "gene": 12,
+  "protein": 3,
+  "pathway": 21,
+  "disease": 1460,
+  "variant": 40,
+  "pgx": 50,
+  "pgx_variant": 197,
+  "label": 66,
+  "ppi": 260,
+  "pharmacology": 22,
+  "assay": 274,
+  "study": 1537
+ },
+ "total_input_rows": 3942,
+ "entity_mapping": 421,
+ "evidence_master": 3886,
+ "unmatched": 351,
+ "track_a_genes": 12,
+ "track_b_genes": 345,
+ "shared_genes": [
+  "SLC6A2",
+  "SLC6A3",
+  "SLC6A4"
+ ],
+ "jaccard": 0.0085,
+ "clinpgx_records": 247,
+ "clinpgx_unique_pmids": 60
+}

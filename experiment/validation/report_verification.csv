@@ -1,0 +1,22 @@
+check_id,check,expected,actual,status,note
+R01,page count <= 20 (measured),<=20,16,PASS,measured with Microsoft Word; PDF also exported
+R02,report body is English,0,0 Hangul characters,PASS,
+R03,figures embedded,>=8,9,PASS,all figures come from experiment/figures/ (matplotlib)
+R04,all 11 sections present,0,missing [],PASS,
+R05,hypothesis verdicts match the evidence package,0,0,PASS,
+R06,verdict tally is correct,0,0,PASS,
+R07,4.117 is never affirmatively called a duplication rate,0,0,PASS,negated mentions are correct and allowed
+R08,FAERS counts never affirmatively called incidence,0,0,PASS,negated mentions are correct and allowed
+R09,H6 is not stated as supported,False,False,PASS,
+R10,no overclaiming vocabulary,0,[],PASS,
+R11,no prompt or instruction text leaked,0,[],PASS,
+R12,every cited PMID exists in references.csv,0,0,PASS,34 PMIDs cited
+R13,every cited DOI exists in references.csv,0,0,PASS,34 DOIs cited
+R14,citation count in the 25-40 range,25-40,34,PASS,a 20-page limit cannot carry an unbounded bibliography
+R15,key quantitative values present,0,0,PASS,
+R16,R04 is disclosed as not satisfied,True,True,PASS,
+R17,blocked databases are disclosed,True,True,PASS,
+R18,limitations section present,True,True,PASS,
+R20,no sentence left dangling where a marker was replaced,0,0,PASS,a figure or table marker cannot serve as the object of a sentence
+R21,the two 'conflicting' counts name their axis,True,True,PASS,4 (replication_status) and 5 (concordance) classify the same 45 pairs
+R19,individual risk prediction disclaimed,True,True,PASS,

@@ -1,0 +1,23 @@
+check_id,check,expected,actual,status,note
+D01,evidence_master has rows,>0,3886,PASS,
+D02,every evidence row carries db_name+source_url+retrieved,0,0,PASS,
+D03,retrieval dates are ISO formatted,0,0,PASS,
+D04,all source URLs are https,0,0,PASS,
+D05,DailyMed rows preserved into evidence_master,66,66,PASS,
+D06,assay rows preserved into evidence_master,274,274,PASS,
+D07,UniProt accessions well formed,0,0,PASS,
+D08,dbSNP rsIDs well formed,0,0,PASS,
+D09,PMIDs numeric,0,0,PASS,
+D10,DOIs use the 10. prefix,0,0,PASS,format only; DOI resolution is not performed offline
+D11,reported sample sizes are integers,all,True,PASS,
+D12,no credential-shaped strings in project-authored files,0,0,PASS,
+D13,credential-shaped strings inside downloaded third-party payloads,informational,2,INFO,"data/cache/1fb987d2e82347e4a36b4769.json etc. - external article/API text, not our credentials; no secret is stored by this project"
+F01,table_db_coverage total equals evidence_master rows,3886,3886,PASS,
+F02,dedup table matches Phase 6 integration counts,247/60,247/60,PASS,
+F03,every network edge has a source record,0,0,PASS,
+F04,missingness rows are internally consistent,0,0,PASS,
+F05,all figures are non-trivial files,0,0,PASS,14 figures
+A01,cross-database PMID sharing tested directly,measured,0 shared of 88,PASS,zero overlap: the cross-database element of H3 is NOT demonstrated
+A02,headline denominators documented separately,5,5,PASS,50 / 197 / 111 / 93 / 45 are different populations
+A03,0% traceability explained as schema vs evidence,explained,3/6 classes have no PMID field in the source schema,PASS,the exploratory H6 metric is confounded by record schema
+A04,cohort independence assessed separately from publication count,measured,2 reuse candidates of 62 signatures,PASS,"cohort keys are INFERRED signatures, not confirmed identities"

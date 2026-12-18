@@ -1,0 +1,14 @@
+database,records,track_A,track_B,track_C,unique_pmids
+Open Targets Platform,1460,0,1460,0,0
+PubMed,1361,0,0,1361,1361
+PubChem (PUG REST / PUG View),303,303,0,0,28
+ClinPGx (PharmGKB 계열 약물유전체 지식베이스),293,0,0,293,60
+STRING,260,0,260,0,0
+DailyMed,66,0,0,66,0
+openFDA FAERS,58,0,0,58,0
+dbSNP,40,0,0,40,0
+KEGG,19,19,0,0,0
+NCBI Gene,12,12,0,0,0
+Reactome,8,8,0,0,0
+UniProt,3,3,0,0,0
+INCB Green List 36th ed.,3,3,0,0,0

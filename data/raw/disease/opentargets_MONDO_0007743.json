@@ -1,0 +1,889 @@
+{
+ "data": {
+  "disease": {
+   "id": "MONDO_0007743",
+   "name": "attention deficit-hyperactivity disorder",
+   "associatedTargets": {
+    "count": 3638,
+    "rows": [
+     {
+      "score": 0.6360161031874904,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9669583914885831
+       },
+       {
+        "id": "clinical",
+        "score": 0.9978502754935097
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142319",
+       "approvedSymbol": "SLC6A3",
+       "approvedName": "solute carrier family 6 member 3"
+      }
+     },
+     {
+      "score": 0.6314700144094797,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8080874004935317
+       },
+       {
+        "id": "clinical",
+        "score": 0.9983158542020565
+       }
+      ],
+      "target": {
+       "id": "ENSG00000103546",
+       "approvedSymbol": "SLC6A2",
+       "approvedName": "solute carrier family 6 member 2"
+      }
+     },
+     {
+      "score": 0.6106393175483604,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.447303736721851
+       },
+       {
+        "id": "clinical",
+        "score": 0.9820901227935237
+       }
+      ],
+      "target": {
+       "id": "ENSG00000150594",
+       "approvedSymbol": "ADRA2A",
+       "approvedName": "adrenoceptor alpha 2A"
+      }
+     },
+     {
+      "score": 0.6083770298423162,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2530891949212713
+       },
+       {
+        "id": "clinical",
+        "score": 0.9880795583896326
+       }
+      ],
+      "target": {
+       "id": "ENSG00000165646",
+       "approvedSymbol": "SLC18A2",
+       "approvedName": "solute carrier family 18 member A2"
+      }
+     },
+     {
+      "score": 0.6009991736033399,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1301576410512987
+       },
+       {
+        "id": "clinical",
+        "score": 0.9820901227935237
+       }
+      ],
+      "target": {
+       "id": "ENSG00000184160",
+       "approvedSymbol": "ADRA2C",
+       "approvedName": "adrenoceptor alpha 2C"
+      }
+     },
+     {
+      "score": 0.5991217183589632,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06839221473130737
+       },
+       {
+        "id": "clinical",
+        "score": 0.9820901227935237
+       }
+      ],
+      "target": {
+       "id": "ENSG00000274286",
+       "approvedSymbol": "ADRA2B",
+       "approvedName": "adrenoceptor alpha 2B"
+      }
+     },
+     {
+      "score": 0.583617731455277,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3977656300941357
+       },
+       {
+        "id": "clinical",
+        "score": 0.9401185708346337
+       }
+      ],
+      "target": {
+       "id": "ENSG00000108576",
+       "approvedSymbol": "SLC6A4",
+       "approvedName": "solute carrier family 6 member 4"
+      }
+     },
+     {
+      "score": 0.5528758762361331,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5577441627393793
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8815516266913004
+       }
+      ],
+      "target": {
+       "id": "ENSG00000128573",
+       "approvedSymbol": "FOXP2",
+       "approvedName": "forkhead box P2"
+      }
+     },
+     {
+      "score": 0.5308799340030808,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1702860243364518
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8647428788581955
+       }
+      ],
+      "target": {
+       "id": "ENSG00000156395",
+       "approvedSymbol": "SORCS3",
+       "approvedName": "sortilin related VPS10 domain containing receptor 3"
+      }
+     },
+     {
+      "score": 0.52855001025659,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6644318268975007
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.695028994970865
+       },
+       {
+        "id": "clinical",
+        "score": 0.6385219430027174
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149295",
+       "approvedSymbol": "DRD2",
+       "approvedName": "dopamine receptor D2"
+      }
+     },
+     {
+      "score": 0.5072680896698446,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.15428439295052926
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8267032694198965
+       }
+      ],
+      "target": {
+       "id": "ENSG00000137872",
+       "approvedSymbol": "SEMA6D",
+       "approvedName": "semaphorin 6D"
+      }
+     },
+     {
+      "score": 0.506260205410588,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.26821906790624717
+       },
+       {
+        "id": "animal_model",
+        "score": 0.3602749889345869
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6054990744211746
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000170558",
+       "approvedSymbol": "CDH2",
+       "approvedName": "cadherin 2"
+      }
+     },
+     {
+      "score": 0.49598873782535036,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.04269859165932479
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8137288821764351
+       }
+      ],
+      "target": {
+       "id": "ENSG00000072071",
+       "approvedSymbol": "ADGRL1",
+       "approvedName": "adhesion G protein-coupled receptor L1"
+      }
+     },
+     {
+      "score": 0.4868427625233243,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.8008193768698418
+       }
+      ],
+      "target": {
+       "id": "ENSG00000121621",
+       "approvedSymbol": "KIF18A",
+       "approvedName": "kinesin family member 18A"
+      }
+     },
+     {
+      "score": 0.48324622068768425,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.01654922726831635
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7940758772833753
+       }
+      ],
+      "target": {
+       "id": "ENSG00000172260",
+       "approvedSymbol": "NEGR1",
+       "approvedName": "neuronal growth regulator 1"
+      }
+     },
+     {
+      "score": 0.48150289985729006,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06898325856231867
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7885865453284348
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196628",
+       "approvedSymbol": "TCF4",
+       "approvedName": "transcription factor 4"
+      }
+     },
+     {
+      "score": 0.47819814592279997,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.19630655351384674
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7767843112988388
+       }
+      ],
+      "target": {
+       "id": "ENSG00000114861",
+       "approvedSymbol": "FOXP1",
+       "approvedName": "forkhead box P1"
+      }
+     },
+     {
+      "score": 0.47748632953517645,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7854287550673168
+       }
+      ],
+      "target": {
+       "id": "ENSG00000151322",
+       "approvedSymbol": "NPAS3",
+       "approvedName": "neuronal PAS domain protein 3"
+      }
+     },
+     {
+      "score": 0.4728078735969745,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2342615306793352
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7660199737646786
+       }
+      ],
+      "target": {
+       "id": "ENSG00000081189",
+       "approvedSymbol": "MEF2C",
+       "approvedName": "myocyte enhancer factor 2C"
+      }
+     },
+     {
+      "score": 0.47131801043280974,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18816360542861024
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.765874158252095
+       }
+      ],
+      "target": {
+       "id": "ENSG00000139318",
+       "approvedSymbol": "DUSP6",
+       "approvedName": "dual specificity phosphatase 6"
+      }
+     },
+     {
+      "score": 0.4701783125741857,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3531472696555739
+       },
+       {
+        "id": "animal_model",
+        "score": 0.40859028907477046
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000139287",
+       "approvedSymbol": "TPH2",
+       "approvedName": "tryptophan hydroxylase 2"
+      }
+     },
+     {
+      "score": 0.4662867249679136,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.15797757254601985
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7591073773475817
+       }
+      ],
+      "target": {
+       "id": "ENSG00000150394",
+       "approvedSymbol": "CDH8",
+       "approvedName": "cadherin 8"
+      }
+     },
+     {
+      "score": 0.462227875150267,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.30398951028889976
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7225340782928273
+       },
+       {
+        "id": "clinical",
+        "score": 0.12416142192887344
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183454",
+       "approvedSymbol": "GRIN2A",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2A"
+      }
+     },
+     {
+      "score": 0.4616385376362029,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.04371697913491568
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7571744918087544
+       }
+      ],
+      "target": {
+       "id": "ENSG00000164180",
+       "approvedSymbol": "TMEM161B",
+       "approvedName": "transmembrane protein 161B"
+      }
+     },
+     {
+      "score": 0.46118771831335004,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7586187772115167
+       }
+      ],
+      "target": {
+       "id": "ENSG00000206432",
+       "approvedSymbol": "TMEM200C",
+       "approvedName": "transmembrane protein 200C"
+      }
+     },
+     {
+      "score": 0.45515603139570965,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.03554706469367951
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7469197570020109
+       }
+      ],
+      "target": {
+       "id": "ENSG00000169851",
+       "approvedSymbol": "PCDH7",
+       "approvedName": "protocadherin 7"
+      }
+     },
+     {
+      "score": 0.44872051638357086,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.03343619386863916
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7364393670169108
+       }
+      ],
+      "target": {
+       "id": "ENSG00000182511",
+       "approvedSymbol": "FES",
+       "approvedName": "FES proto-oncogene, tyrosine kinase"
+      }
+     },
+     {
+      "score": 0.44844143338032766,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.15458949353718132
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7299226316847868
+       }
+      ],
+      "target": {
+       "id": "ENSG00000078328",
+       "approvedSymbol": "RBFOX1",
+       "approvedName": "RNA binding fox-1 homolog 1"
+      }
+     },
+     {
+      "score": 0.446971419669277,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06746343156828963
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7318608738512538
+       }
+      ],
+      "target": {
+       "id": "ENSG00000187323",
+       "approvedSymbol": "DCC",
+       "approvedName": "DCC netrin 1 receptor"
+      }
+     },
+     {
+      "score": 0.44478454771186565,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7316368071156973
+       }
+      ],
+      "target": {
+       "id": "ENSG00000118557",
+       "approvedSymbol": "PMFBP1",
+       "approvedName": "polyamine modulated factor 1 binding protein 1"
+      }
+     },
+     {
+      "score": 0.4412206175676864,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7257744126487927
+       }
+      ],
+      "target": {
+       "id": "ENSG00000171045",
+       "approvedSymbol": "TSNARE1",
+       "approvedName": "t-SNARE domain containing 1"
+      }
+     },
+     {
+      "score": 0.43943597295193,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7228388077694747
+       }
+      ],
+      "target": {
+       "id": "ENSG00000169554",
+       "approvedSymbol": "ZEB2",
+       "approvedName": "zinc finger E-box binding homeobox 2"
+      }
+     },
+     {
+      "score": 0.436489148642886,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7179915055426075
+       }
+      ],
+      "target": {
+       "id": "ENSG00000079102",
+       "approvedSymbol": "RUNX1T1",
+       "approvedName": "RUNX1 partner transcriptional co-repressor 1"
+      }
+     },
+     {
+      "score": 0.43497026652644216,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7154930597944876
+       }
+      ],
+      "target": {
+       "id": "ENSG00000184486",
+       "approvedSymbol": "POU3F2",
+       "approvedName": "POU class 3 homeobox 2"
+      }
+     },
+     {
+      "score": 0.42944935510983595,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.039346632178752144
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7044442481251613
+       }
+      ],
+      "target": {
+       "id": "ENSG00000140564",
+       "approvedSymbol": "FURIN",
+       "approvedName": "furin, paired basic amino acid cleaving enzyme"
+      }
+     },
+     {
+      "score": 0.42943541839338933,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.44933015161457135
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6839221473130737
+       }
+      ],
+      "target": {
+       "id": "ENSG00000008405",
+       "approvedSymbol": "CRY1",
+       "approvedName": "cryptochrome circadian regulator 1"
+      }
+     },
+     {
+      "score": 0.4275581182200897,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7033006386579495
+       }
+      ],
+      "target": {
+       "id": "ENSG00000080854",
+       "approvedSymbol": "IGSF9B",
+       "approvedName": "immunoglobulin superfamily member 9B"
+      }
+     },
+     {
+      "score": 0.4263591771408897,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.16078587509165354
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6932891778673977
+       }
+      ],
+      "target": {
+       "id": "ENSG00000155093",
+       "approvedSymbol": "PTPRN2",
+       "approvedName": "protein tyrosine phosphatase receptor type N2"
+      }
+     },
+     {
+      "score": 0.42384429436323057,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.09131242486287765
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6926260591724371
+       }
+      ],
+      "target": {
+       "id": "ENSG00000151067",
+       "approvedSymbol": "CACNA1C",
+       "approvedName": "calcium voltage-gated channel subunit alpha1 C"
+      }
+     },
+     {
+      "score": 0.4231681225181349,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6960794290742242
+       }
+      ],
+      "target": {
+       "id": "ENSG00000077063",
+       "approvedSymbol": "CTTNBP2",
+       "approvedName": "cortactin binding protein 2"
+      }
+     },
+     {
+      "score": 0.4192493853263014,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.030396539880581056
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6881135769614989
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145934",
+       "approvedSymbol": "TENM2",
+       "approvedName": "teneurin transmembrane protein 2"
+      }
+     },
+     {
+      "score": 0.41851532031175837,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18359817617282984
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6792460139377966
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142949",
+       "approvedSymbol": "PTPRF",
+       "approvedName": "protein tyrosine phosphatase receptor type F"
+      }
+     },
+     {
+      "score": 0.4172980603857832,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.02539462037356544
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6851538915798526
+       }
+      ],
+      "target": {
+       "id": "ENSG00000049618",
+       "approvedSymbol": "ARID1B",
+       "approvedName": "AT-rich interaction domain 1B"
+      }
+     },
+     {
+      "score": 0.41644844750551063,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.08333718017259306
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6808592149155941
+       }
+      ],
+      "target": {
+       "id": "ENSG00000138821",
+       "approvedSymbol": "SLC39A8",
+       "approvedName": "solute carrier family 39 member 8"
+      }
+     },
+     {
+      "score": 0.41410938738598635,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.01823792392834863
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.680266601443279
+       }
+      ],
+      "target": {
+       "id": "ENSG00000181449",
+       "approvedSymbol": "SOX2",
+       "approvedName": "SRY-box transcription factor 2"
+      }
+     },
+     {
+      "score": 0.41240726470652034,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.012158615952232422
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.6777707042818178
+       }
+      ],
+      "target": {
+       "id": "ENSG00000168769",
+       "approvedSymbol": "TET2",
+       "approvedName": "tet methylcytosine dioxygenase 2"
+      }
+     },
+     {
+      "score": 0.4098796046141275,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6742208261605142
+       }
+      ],
+      "target": {
+       "id": "ENSG00000154975",
+       "approvedSymbol": "CA10",
+       "approvedName": "carbonic anhydrase 10 (inactive)"
+      }
+     },
+     {
+      "score": 0.4095985682734674,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6737585427200894
+       }
+      ],
+      "target": {
+       "id": "ENSG00000122481",
+       "approvedSymbol": "RWDD3",
+       "approvedName": "RWD domain containing 3"
+      }
+     },
+     {
+      "score": 0.40711296789983126,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.669669918844804
+       }
+      ],
+      "target": {
+       "id": "ENSG00000129810",
+       "approvedSymbol": "SGO1",
+       "approvedName": "shugoshin 1"
+      }
+     },
+     {
+      "score": 0.4067651237475189,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.048740851698511715
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.17709207939721125
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000080298",
+       "approvedSymbol": "RFX3",
+       "approvedName": "regulatory factor X3"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

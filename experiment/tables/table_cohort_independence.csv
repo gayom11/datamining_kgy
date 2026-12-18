@@ -1,0 +1,9 @@
+test,value,denominator,note
+distinct cohort signatures,62,NA,signature = cohort description + ancestry + reported n
+signatures appearing in >1 publication,2,62,"candidate same-cohort reuse; INFERRED, not confirmed"
+gene x phenotype pairs resting on <=1 publication,41,45,the H2 numerator
+gene x phenotype pairs resting on <=1 cohort signature,39,45,cohort-level view; differs from the publication-level view
+pairs where cohorts outnumber publications,5,45,one publication reporting several cohorts
+pairs where publications outnumber cohorts,0,45,several publications sharing one cohort
+REUSE CANDIDATE,17224704;23526481,n=1,ancestry=UNKNOWN; cohort='NA'
+REUSE CANDIDATE,20929549;21550019,n=112,ancestry=UNKNOWN; cohort='NA'

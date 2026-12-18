@@ -1,0 +1,717 @@
+{
+ "data": {
+  "disease": {
+   "id": "EFO_0004352",
+   "name": "mortality",
+   "associatedTargets": {
+    "count": 167,
+    "rows": [
+     {
+      "score": 0.4527353219887597,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7447152270742359
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183873",
+       "approvedSymbol": "SCN5A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 5"
+      }
+     },
+     {
+      "score": 0.4384167575157535,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.7211622757691538
+       }
+      ],
+      "target": {
+       "id": "ENSG00000130203",
+       "approvedSymbol": "APOE",
+       "approvedName": "apolipoprotein E"
+      }
+     },
+     {
+      "score": 0.4076096046286936,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6704868485526153
+       }
+      ],
+      "target": {
+       "id": "ENSG00000148737",
+       "approvedSymbol": "TCF7L2",
+       "approvedName": "transcription factor 7 like 2"
+      }
+     },
+     {
+      "score": 0.4010581203633343,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6597101544106206
+       }
+      ],
+      "target": {
+       "id": "ENSG00000115866",
+       "approvedSymbol": "DARS1",
+       "approvedName": "aspartyl-tRNA synthetase 1"
+      }
+     },
+     {
+      "score": 0.3969769079551273,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6529968698982372
+       }
+      ],
+      "target": {
+       "id": "ENSG00000140836",
+       "approvedSymbol": "ZFHX3",
+       "approvedName": "zinc finger homeobox 3"
+      }
+     },
+     {
+      "score": 0.3873395913865488,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.6371442159342652
+       }
+      ],
+      "target": {
+       "id": "ENSG00000117601",
+       "approvedSymbol": "SERPINC1",
+       "approvedName": "serpin family C member 1"
+      }
+     },
+     {
+      "score": 0.36731739952078235,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6042092306622118
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166035",
+       "approvedSymbol": "LIPC",
+       "approvedName": "lipase C, hepatic type"
+      }
+     },
+     {
+      "score": 0.3662095113209965,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.6023868386989515
+       }
+      ],
+      "target": {
+       "id": "ENSG00000134243",
+       "approvedSymbol": "SORT1",
+       "approvedName": "sortilin 1"
+      }
+     },
+     {
+      "score": 0.3637293467526175,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5983071563105565
+       }
+      ],
+      "target": {
+       "id": "ENSG00000140718",
+       "approvedSymbol": "FTO",
+       "approvedName": "FTO alpha-ketoglutarate dependent dioxygenase"
+      }
+     },
+     {
+      "score": 0.3603375694872084,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5927279402571268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000087237",
+       "approvedSymbol": "CETP",
+       "approvedName": "cholesteryl ester transfer protein"
+      }
+     },
+     {
+      "score": 0.3542939581817059,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5827866585697274
+       }
+      ],
+      "target": {
+       "id": "ENSG00000143126",
+       "approvedSymbol": "CELSR2",
+       "approvedName": "cadherin EGF LAG seven-pass G-type receptor 2"
+      }
+     },
+     {
+      "score": 0.34969423847032505,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5752204689154908
+       }
+      ],
+      "target": {
+       "id": "ENSG00000175445",
+       "approvedSymbol": "LPL",
+       "approvedName": "lipoprotein lipase"
+      }
+     },
+     {
+      "score": 0.34728524855395543,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5712578634251393
+       }
+      ],
+      "target": {
+       "id": "ENSG00000110243",
+       "approvedSymbol": "APOA5",
+       "approvedName": "apolipoprotein A5"
+      }
+     },
+     {
+      "score": 0.3326218692162316,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.547137717850459
+       }
+      ],
+      "target": {
+       "id": "ENSG00000152642",
+       "approvedSymbol": "GPD1L",
+       "approvedName": "glycerol-3-phosphate dehydrogenase 1 like"
+      }
+     },
+     {
+      "score": 0.3326218692162316,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.547137717850459
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166257",
+       "approvedSymbol": "SCN3B",
+       "approvedName": "sodium voltage-gated channel beta subunit 3"
+      }
+     },
+     {
+      "score": 0.3326218692162316,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.547137717850459
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198626",
+       "approvedSymbol": "RYR2",
+       "approvedName": "ryanodine receptor 2"
+      }
+     },
+     {
+      "score": 0.3326218692162316,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.547137717850459
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145362",
+       "approvedSymbol": "ANK2",
+       "approvedName": "ankyrin 2"
+      }
+     },
+     {
+      "score": 0.3326218692162316,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.547137717850459
+       }
+      ],
+      "target": {
+       "id": "ENSG00000111245",
+       "approvedSymbol": "MYL2",
+       "approvedName": "myosin light chain 2"
+      }
+     },
+     {
+      "score": 0.32445934380219754,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5337109833502458
+       }
+      ],
+      "target": {
+       "id": "ENSG00000082684",
+       "approvedSymbol": "SEMA5B",
+       "approvedName": "semaphorin 5B"
+      }
+     },
+     {
+      "score": 0.3200096680113465,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.4959950646713993
+       },
+       {
+        "id": "clinical",
+        "score": 0.12158615952232422
+       }
+      ],
+      "target": {
+       "id": "ENSG00000113161",
+       "approvedSymbol": "HMGCR",
+       "approvedName": "3-hydroxy-3-methylglutaryl-CoA reductase"
+      }
+     },
+     {
+      "score": 0.31418017984185803,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5168025391642903
+       }
+      ],
+      "target": {
+       "id": "ENSG00000115839",
+       "approvedSymbol": "RAB3GAP1",
+       "approvedName": "RAB3 GTPase activating protein catalytic subunit 1"
+      }
+     },
+     {
+      "score": 0.3086425630926565,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.5076935801002699
+       }
+      ],
+      "target": {
+       "id": "ENSG00000115850",
+       "approvedSymbol": "LCT",
+       "approvedName": "lactase"
+      }
+     },
+     {
+      "score": 0.29860335420889556,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4911798437947528
+       }
+      ],
+      "target": {
+       "id": "ENSG00000113580",
+       "approvedSymbol": "NR3C1",
+       "approvedName": "nuclear receptor subfamily 3 group C member 1"
+      }
+     },
+     {
+      "score": 0.29645429702935816,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.48764480791899134
+       }
+      ],
+      "target": {
+       "id": "ENSG00000174125",
+       "approvedSymbol": "TLR1",
+       "approvedName": "toll like receptor 1"
+      }
+     },
+     {
+      "score": 0.2848330710755635,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.46852877366073203
+       }
+      ],
+      "target": {
+       "id": "ENSG00000173334",
+       "approvedSymbol": "TRIB1",
+       "approvedName": "tribbles pseudokinase 1"
+      }
+     },
+     {
+      "score": 0.2798239043642141,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.4602890747821279
+       }
+      ],
+      "target": {
+       "id": "ENSG00000174130",
+       "approvedSymbol": "TLR6",
+       "approvedName": "toll like receptor 6"
+      }
+     },
+     {
+      "score": 0.27460737639103394,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.4517082823733959
+       }
+      ],
+      "target": {
+       "id": "ENSG00000197712",
+       "approvedSymbol": "FAM114A1",
+       "approvedName": "family with sequence similarity 114 member A1"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145864",
+       "approvedSymbol": "GABRB2",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit beta2"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000113327",
+       "approvedSymbol": "GABRG2",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit gamma2"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000151834",
+       "approvedSymbol": "GABRA2",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha2"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000102287",
+       "approvedSymbol": "GABRE",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit epsilon"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166206",
+       "approvedSymbol": "GABRB3",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit beta3"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145888",
+       "approvedSymbol": "GLRA1",
+       "approvedName": "glycine receptor alpha 1"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186795",
+       "approvedSymbol": "KCNK18",
+       "approvedName": "potassium two pore domain channel subfamily K member 18"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000109158",
+       "approvedSymbol": "GABRA4",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha4"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000022355",
+       "approvedSymbol": "GABRA1",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha1"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000187730",
+       "approvedSymbol": "GABRD",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit delta"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000100433",
+       "approvedSymbol": "KCNK10",
+       "approvedName": "potassium two pore domain channel subfamily K member 10"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000171303",
+       "approvedSymbol": "KCNK3",
+       "approvedName": "potassium two pore domain channel subfamily K member 3"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000094755",
+       "approvedSymbol": "GABRP",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit pi"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186297",
+       "approvedSymbol": "GABRA5",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha5"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000169427",
+       "approvedSymbol": "KCNK9",
+       "approvedName": "potassium two pore domain channel subfamily K member 9"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000109738",
+       "approvedSymbol": "GLRB",
+       "approvedName": "glycine receptor beta"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000182256",
+       "approvedSymbol": "GABRG3",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit gamma3"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000082482",
+       "approvedSymbol": "KCNK2",
+       "approvedName": "potassium two pore domain channel subfamily K member 2"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000163285",
+       "approvedSymbol": "GABRG1",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit gamma1"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000268089",
+       "approvedSymbol": "GABRQ",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit theta"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000163288",
+       "approvedSymbol": "GABRB1",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit beta1"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000011677",
+       "approvedSymbol": "GABRA3",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha3"
+      }
+     },
+     {
+      "score": 0.26004049219898595,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.4277468639861766
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145863",
+       "approvedSymbol": "GABRA6",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha6"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

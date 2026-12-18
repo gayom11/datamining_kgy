@@ -1,0 +1,199 @@
+source_node,target_node,source_type,target_type,relation,relation_class,db_name,record_id,source_url
+Methylphenidate,SLC6A3,compound,protein,target,OBSERVED,UniProt,Q01959,https://rest.uniprot.org/uniprotkb/Q01959
+Methylphenidate,SLC6A2,compound,protein,target,OBSERVED,UniProt,P23975,https://rest.uniprot.org/uniprotkb/P23975
+Methylphenidate,SLC6A4,compound,protein,target,OBSERVED,UniProt,P31645,https://rest.uniprot.org/uniprotkb/P31645
+SLC6A3,Dopamine clearance from the synaptic cleft,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-379401,https://reactome.org/content/detail/R-HSA-379401
+SLC6A3,SLC-mediated transport of neurotransmitters,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-442660,https://reactome.org/content/detail/R-HSA-442660
+SLC6A3,Defective neurotransmitter clearance by SLC6A3,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-5619081,https://reactome.org/content/detail/R-HSA-5619081
+SLC6A3,Defective transport of neurotransmitters by SL,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-5660724,https://reactome.org/content/detail/R-HSA-5660724
+SLC6A3,attention deficit-hyperactivity di,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0007743|ENSG00000142319|literature,https://platform.opentargets.org/disease/MONDO_0007743/associations
+SLC6A3,attention deficit hyperactivity di,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0005302|ENSG00000142319|literature,https://platform.opentargets.org/disease/MONDO_0005302/associations
+SLC6A3,Alzheimer disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0004975|ENSG00000142319|literature,https://platform.opentargets.org/disease/MONDO_0004975/associations
+SLC6A3,major depressive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0002009|ENSG00000142319|literature,https://platform.opentargets.org/disease/MONDO_0002009/associations
+SLC6A3,nervous system disorder,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,MONDO_0005071|ENSG00000142319|genetic_literature,https://platform.opentargets.org/disease/MONDO_0005071/associations
+SLC6A3,"parkinsonism-dystonia, infantile",protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0013150|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,classic dopamine transporter defic,protein,disease,assoc:genetic_association,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0054835|genetic_association,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,obesity disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0011122|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,narcolepsy-cataplexy syndrome,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0016158|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,sleep disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0100081|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,depressive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0002050|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,narcolepsy,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0021107|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Overweight,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0025502|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,obstructive sleep apnea syndrome,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0007147|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,binge eating disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005582|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,mood disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005371|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Intellectual disability,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0001249|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Huntington disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0007739|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,drug dependence,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005303|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,atopic eczema,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0004980|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,arteriosclerosis,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|EFO_0009086|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,neurodegenerative disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005559|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,nicotine dependence,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0008575|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,post-traumatic stress disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005146|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,schizophrenia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005090|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,eating disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005451|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,bipolar disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0004985|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,breast cancer,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0007254|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Fatigue,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0012378|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0012531|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,smoking cessation,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|EFO_0004319|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,SLC6A3-related dopamine transporte,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0700117|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Apathy,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0000741|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,migraine disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005277|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,protection against nicotine depend,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|EFO_0022375|genetic_literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,glaucoma,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005041|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,childhood malignant neoplasm,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0006517|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,cocaine dependence,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005186|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,smoking behavior,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|EFO_0004318|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Low back pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0003419|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,anxiety,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0011918|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Agitation,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0000713|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Cognitive impairment,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0100543|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,stroke disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005098|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Cataplexy,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|HP_0002524|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,bipolar I disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|EFO_0009963|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,Parkinson disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005180|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,autism spectrum disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005258|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,brain neoplasm,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0021211|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,methamphetamine dependence,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0005419|literature,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,lysosomal storage disease,protein,disease,assoc:pathway,OBSERVED,Open Targets Platform,ENSG00000142319|MONDO_0002561|affected_pathway,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,neuropathic pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000142319|EFO_0005762|clinical,https://platform.opentargets.org/target/ENSG00000142319/associations
+SLC6A3,DRD3,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000270349|9606.ENSP00000373169,https://string-db.org/api/json/network
+SLC6A3,DRD2,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000270349|9606.ENSP00000354859,https://string-db.org/api/json/network
+SLC6A3,SLC17A6,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000263160|9606.ENSP00000270349,https://string-db.org/api/json/network
+SLC6A3,SLC18A2,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000270349|9606.ENSP00000496339,https://string-db.org/api/json/network
+SLC6A3,TH,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000270349|9606.ENSP00000370571,https://string-db.org/api/json/network
+SLC6A3,SNCA,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000270349|9606.ENSP00000500990,https://string-db.org/api/json/network
+SLC6A3,DRD4,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000176183|9606.ENSP00000270349,https://string-db.org/api/json/network
+SLC6A3,STX1A,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000222812|9606.ENSP00000270349,https://string-db.org/api/json/network
+SLC6A3,COMT,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000270349|9606.ENSP00000354511,https://string-db.org/api/json/network
+SLC6A3,PRKCB,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000270349|9606.ENSP00000496129,https://string-db.org/api/json/network
+SLC6A3,FLOT1,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000270349|9606.ENSP00000365569,https://string-db.org/api/json/network
+SLC6A3,CAMK2A,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000270349|9606.ENSP00000500386,https://string-db.org/api/json/network
+SLC6A2,SLC-mediated transport of neurotransmitters,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-442660,https://reactome.org/content/detail/R-HSA-442660
+SLC6A2,Defective SLC6A2 causes orthostatic intoleranc,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-5619109,https://reactome.org/content/detail/R-HSA-5619109
+SLC6A2,attention deficit-hyperactivity di,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0007743|ENSG00000103546|literature,https://platform.opentargets.org/disease/MONDO_0007743/associations
+SLC6A2,attention deficit hyperactivity di,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,MONDO_0005302|ENSG00000103546|clinical,https://platform.opentargets.org/disease/MONDO_0005302/associations
+SLC6A2,Alzheimer disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0004975|ENSG00000103546|literature,https://platform.opentargets.org/disease/MONDO_0004975/associations
+SLC6A2,major depressive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0002009|ENSG00000103546|literature,https://platform.opentargets.org/disease/MONDO_0002009/associations
+SLC6A2,depressive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0002050|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,obesity disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0011122|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,fibromyalgia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005546|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Nasal congestion,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0001742|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,seasonal allergic rhinitis,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005324|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,common cold,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005709|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0012531|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,neuropathic pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|EFO_0005762|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Cough,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0012735|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,anxiety disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005618|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,narcolepsy-cataplexy syndrome,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0016158|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,diabetic neuropathy,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0006626|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,hypertensive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005044|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,allergic rhinitis,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0011786|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Stress urinary incontinence,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0010992|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,muscular disease,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|EFO_0002970|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,atopic eczema,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0004980|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Overweight,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0025502|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Chronic pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0012532|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Parkinson disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005180|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,social phobia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0001247|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,panic disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005383|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Headache,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0002315|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,paraganglioma,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0000448|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,generalized anxiety disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0001942|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,bipolar disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0004985|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Huntington disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0007739|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,neuralgia,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0021667|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,adrenal gland pheochromocytoma,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0004974|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,ventricular fibrillation,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0000190|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,postural orthostatic tachycardia s,protein,disease,assoc:genetic_association,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0011479|genetic_association,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,pheochromocytoma,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0008233|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,sinusitis,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005961|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,Fever,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|HP_0001945|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,binge eating disorder,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005582|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,alcohol dependence,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0007079|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,drug dependence,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005303|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,narcolepsy,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0021107|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,mood disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005371|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,migraine disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005277|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,neuroblastoma,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005072|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,insomnia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0013600|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,glaucoma,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005041|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,arteriosclerosis,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000103546|EFO_0009086|clinical,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,breast cancer,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0007254|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,sensorineural hearing loss disorde,protein,disease,assoc:pathway,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0020678|affected_pathway,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,post-traumatic stress disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000103546|MONDO_0005146|literature,https://platform.opentargets.org/target/ENSG00000103546/associations
+SLC6A2,rs5569,protein,variant,pgx_level:4,OBSERVED,ClinPGx (PharmGKB 계열 약물유전체 지식베이스),PA166159240,https://www.clinpgx.org/clinicalAnnotation/PA166159240
+SLC6A2,rs28386840,protein,variant,pgx_level:3,OBSERVED,ClinPGx (PharmGKB 계열 약물유전체 지식베이스),PA166182441,https://www.clinpgx.org/clinicalAnnotation/PA166182441
+SLC6A2,SLC22A2,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000355920,https://string-db.org/api/json/network
+SLC6A2,DBH,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000376776,https://string-db.org/api/json/network
+SLC6A2,RSC1A1,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000341963,https://string-db.org/api/json/network
+SLC6A2,YRDC,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000362135,https://string-db.org/api/json/network
+SLC6A2,SLC18A2,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000496339,https://string-db.org/api/json/network
+SLC6A2,SCRT1,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000455711,https://string-db.org/api/json/network
+SLC6A2,SLC22A3,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000275300,https://string-db.org/api/json/network
+SLC6A2,SLC5A2,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000327943,https://string-db.org/api/json/network
+SLC6A2,ADCY7,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000219833|9606.ENSP00000501053,https://string-db.org/api/json/network
+SLC6A2,SNCA,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000219833|9606.ENSP00000500990,https://string-db.org/api/json/network
+SLC6A4,Serotonin clearance from the synaptic cleft,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-380615,https://reactome.org/content/detail/R-HSA-380615
+SLC6A4,SLC-mediated transport of neurotransmitters,protein,pathway,participates_in,OBSERVED,Reactome,R-HSA-442660,https://reactome.org/content/detail/R-HSA-442660
+SLC6A4,attention deficit-hyperactivity di,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0007743|ENSG00000108576|literature,https://platform.opentargets.org/disease/MONDO_0007743/associations
+SLC6A4,major depressive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0002009|ENSG00000108576|literature,https://platform.opentargets.org/disease/MONDO_0002009/associations
+SLC6A4,autism,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,MONDO_0005260|ENSG00000108576|literature,https://platform.opentargets.org/disease/MONDO_0005260/associations
+SLC6A4,obsessive-compulsive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0008114|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,depressive disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0002050|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,fibromyalgia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005546|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,panic disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005383|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,anxiety disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005618|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,obesity disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0011122|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,post-traumatic stress disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005146|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,social phobia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0001247|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,bipolar disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0004985|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,generalized anxiety disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0001942|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,neuropathic pain,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|EFO_0005762|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,diabetic neuropathy,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0006626|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Stress urinary incontinence,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0010992|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,muscular disease,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|EFO_0002970|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Pain,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0012531|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,bipolar I disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|EFO_0009963|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,neuralgia,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0021667|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,breast cancer,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0007254|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,insomnia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0013600|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,psychotic disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005485|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Chronic pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0012532|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,enuresis,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0024290|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,schizophrenia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005090|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,premature ejaculation,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0001780|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,COVID-19,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0100096|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,anxiety,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0011918|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Alzheimer disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0004975|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Low back pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0003419|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,osteoarthritis,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005178|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,neuropathy,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|EFO_0004149|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,autism spectrum disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005258|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,burning mouth syndrome,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0006687|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Agitation,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0000713|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,major depressive episode,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|EFO_0007634|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,diabetes mellitus,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005015|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,separation anxiety disorder,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0001098|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Parkinson disease,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005180|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,treatment resistant depression,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|EFO_0009854|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,eating disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005451|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,melancholia,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0002444|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Headache,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0002315|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,menopause,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|GO_0042697|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,"osteoarthritis, knee",protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005416|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Knee pain,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0030839|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,premenstrual tension,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0004169|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,stroke disorder,protein,disease,assoc:literature,OBSERVED,Open Targets Platform,ENSG00000108576|MONDO_0005098|literature,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,Urinary incontinence,protein,disease,assoc:UNKNOWN,OBSERVED,Open Targets Platform,ENSG00000108576|HP_0000020|clinical,https://platform.opentargets.org/target/ENSG00000108576/associations
+SLC6A4,DRD4,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000176183|9606.ENSP00000261707,https://string-db.org/api/json/network
+SLC6A4,STX1A,protein,protein,ppi:EXPERIMENTAL,OBSERVED,STRING,9606.ENSP00000222812|9606.ENSP00000261707,https://string-db.org/api/json/network
+SLC6A4,TPH1,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000250018|9606.ENSP00000261707,https://string-db.org/api/json/network
+SLC6A4,SLC18A2,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000261707|9606.ENSP00000496339,https://string-db.org/api/json/network
+SLC6A4,HTR1A,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000261707|9606.ENSP00000316244,https://string-db.org/api/json/network
+SLC6A4,DRD2,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000261707|9606.ENSP00000354859,https://string-db.org/api/json/network
+SLC6A4,HTR1B,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000261707|9606.ENSP00000358963,https://string-db.org/api/json/network
+SLC6A4,HTR2A,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000261707|9606.ENSP00000437737,https://string-db.org/api/json/network
+SLC6A4,MAOA,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000261707|9606.ENSP00000340684,https://string-db.org/api/json/network
+SLC6A4,COMT,protein,protein,ppi:TEXTMINING_ONLY,INFERRED,STRING,9606.ENSP00000261707|9606.ENSP00000354511,https://string-db.org/api/json/network

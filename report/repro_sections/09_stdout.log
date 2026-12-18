@@ -1,0 +1,62 @@
+**Issues flagged:**
+
+1. **Line 23**: `{{table_safety_limitations}}` is inside sentence 9.4 after "20 of 20 tests" — violates rule 14 (marker must be on own line with blank line before, preceded by a complete sentence ending in a full stop).
+2. **R04 wording** (line 29): "not treated as satisfied" is close to the forbidden label `REQUIRES_CLARIFICATION_NOT_SATISFIED`. Need to rephrase per the qualifier's own words without copying any label.
+3. **Missing MUST STATE caveats**: limitations §2 ("Cohort identity is inferred, not confirmed"), §3 ("DOIs were format-checked, not resolved", "No annotation reaches ClinPGx evidence level 1A–2B"), and §4 structural limits all need explicit inclusion — line 27 covers FAERS/Open Targets/pathways but should be checked for completeness.
+4. **No blank line before `{{table_hypothesis_verdicts}}`** on line 3. Same issue for `{{table_generalizability_limits}}` on line 7.
+Wrote `report/sections/09_section.md`. Verification: 21/21 passed, 15 pages, 6,503 words.
+
+--- STDERR ---
+[0m
+> build · solar-pro4
+[0m
+[0m→ [0mRead skill/evidence-report/SKILL.md
+[0m→ [0mRead report/evidence/limitations.md
+[0m→ [0mRead report/sections/09_section.md
+[0m
+[0m# [0mTodos
+[✓] Read SKILL.md and limitations.md
+[•] Review existing 09_section.md against constraints
+[ ] Write corrected 09_section.md
+[0m
+[0m# [0mTodos
+[✓] Read SKILL.md and limitations.md
+[✓] Review existing 09_section.md against constraints
+[•] Write corrected 09_section.md
+[0m
+[0m← [0mWrite report/sections/09_section.md
+Wrote file successfully.
+[0m
+[0m$ [0mpython report/verify_report.py 2>&1 | head -40
+Verifying report/report.docx
+
+  PASS  R01  page count <= 20 (measured)                          15
+  PASS  R02  report body is English                               0 Hangul characters
+  PASS  R03  figures embedded                                     9
+  PASS  R04  all 11 sections present                              missing []
+  PASS  R05  hypothesis verdicts match the evidence package       0
+  PASS  R06  verdict tally is correct                             0
+  PASS  R07  4.117 is never affirmatively called a duplication ra 0
+  PASS  R08  FAERS counts never affirmatively called incidence    0
+  PASS  R09  H6 is not stated as supported                        False
+  PASS  R10  no overclaiming vocabulary                           []
+  PASS  R11  no prompt or instruction text leaked                 []
+  PASS  R12  every cited PMID exists in references.csv            0
+  PASS  R13  every cited DOI exists in references.csv             0
+  PASS  R14  citation count in the 25-40 range                    34
+  PASS  R15  key quantitative values present                      0
+  PASS  R16  R04 is disclosed as not satisfied                    True
+  PASS  R17  blocked databases are disclosed                      True
+  PASS  R18  limitations section present                          True
+  PASS  R20  no sentence left dangling where a marker was replace 0
+  PASS  R21  the two 'conflicting' counts name their axis         True
+  PASS  R19  individual risk prediction disclaimed                True
+
+  21/21 passed   verified_at=2026-12-18T17:00:05
+  words=6,503  figures=9  pages=15
+[0m
+[0m# [0mTodos
+[✓] Read SKILL.md and limitations.md
+[✓] Review existing 09_section.md against constraints
+[✓] Write corrected 09_section.md
+[0m

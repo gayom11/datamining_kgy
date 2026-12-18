@@ -1,0 +1,485 @@
+{
+ "generated": "2026-12-18",
+ "project": {
+  "title_en": "Multi-Database Integration of Neurological Adverse Reactions, Drug Interaction Evidence, and Pharmacogenomic Safety of Methylphenidate",
+  "compound": {
+   "name": "Methylphenidate",
+   "incb_list": "Green List",
+   "ids_code": "PM 007",
+   "schedule": "Schedule II",
+   "cas_free_base": "113-45-1",
+   "cas_hydrochloride": "298-59-9",
+   "pubchem_cid": 4158,
+   "inchikey": "DUGOZIWVEXMGBE-UHFFFAOYSA-N",
+   "stereochemistry": "CID 4158 is a stereochemically unspecified free-base parent: the stereo-bearing SMILES field and the connectivity-only field are identical and the InChIKey stereo layer is empty",
+   "verified_against": "INCB Green List 36th ed. p.7 and a direct PubChem PUG REST query"
+  }
+ },
+ "counts": {
+  "databases_reachable": 16,
+  "databases_collected": 14,
+  "databases_in_evidence_master": 13,
+  "databases_mapping_only": [
+   "Ensembl"
+  ],
+  "processed_rows": 5667,
+  "evidence_master_rows": 3886,
+  "figures": 14,
+  "tables": 27,
+  "references": 1046
+ },
+ "integration": {
+  "inputs": {
+   "gene": 12,
+   "protein": 3,
+   "pathway": 21,
+   "disease": 1460,
+   "variant": 40,
+   "pgx": 50,
+   "pgx_variant": 197,
+   "label": 66,
+   "ppi": 260,
+   "pharmacology": 22,
+   "assay": 274,
+   "study": 1537
+  },
+  "total_input_rows": 3942,
+  "entity_mapping": 421,
+  "evidence_master": 3886,
+  "unmatched": 351,
+  "track_a_genes": 12,
+  "track_b_genes": 345,
+  "shared_genes": [
+   "SLC6A2",
+   "SLC6A3",
+   "SLC6A4"
+  ],
+  "jaccard": 0.0085,
+  "clinpgx_records": 247,
+  "clinpgx_unique_pmids": 60
+ },
+ "phase10": {
+  "clinpgx_records": 247,
+  "unique_pmids": 60,
+  "r_dup": 4.117,
+  "cohort_keys": 65,
+  "pairs": 45,
+  "single_study_pairs": 41,
+  "frac_single_study": 0.911,
+  "concordance": {
+   "CONFLICTING": 5,
+   "ALL_POSITIVE": 6,
+   "NOT_EVALUABLE": 3,
+   "ALL_NULL": 31
+  },
+  "replication": {
+   "CONFLICTING": 4,
+   "SINGLE_STUDY": 41
+  },
+  "h1_ae_pmids": 5,
+  "h1_eff_pmids": 34,
+  "h1_ratio": 0.147,
+  "h1_best_level_ae": "3",
+  "h1_best_level_eff": "3",
+  "h4_abstract_coverage": 0.533,
+  "p_adj": 0.125,
+  "p_rep": 0.0,
+  "evidence_level_distribution": {
+   "3": 47,
+   "4": 3
+  }
+ },
+ "phase11": {
+  "diseases": 9,
+  "mph_targets": [
+   "SLC6A2",
+   "SLC6A3",
+   "SLC6A4"
+  ],
+  "adhd_gene_set_size": 50,
+  "mph_target_psychiatric_links": 56,
+  "pgx_genes_total": 42,
+  "pgx_genes_in_adhd_set": 3,
+  "pgx_genes_that_are_targets": [
+   "SLC6A2"
+  ],
+  "note": "an indication alone is not treated as evidence"
+ },
+ "phase12": {
+  "study_records": 111,
+  "ancestry_distribution": {
+   "European": 13,
+   "UNKNOWN": 43,
+   "NA": 52,
+   "East Asian": 3
+  },
+  "ancestry_unknown_or_na": 95,
+  "design_distribution": {
+   "case/control;clinical trial": 1,
+   "cohort": 61,
+   "cohort;meta-analysis;retrospective": 1,
+   "meta-analysis": 7,
+   "NOT_REPORTED_IN_SOURCE": 3,
+   "meta-analysis;GWAS": 32,
+   "clinical trial": 5,
+   "case/control;prospective": 1
+  },
+  "cohort_size_reported": 110,
+  "cohort_size_median": 164,
+  "cohort_size_min": 1,
+  "cohort_size_max": 879,
+  "base_conflict_rate": 0.833,
+  "base_evaluable_groups": 6,
+  "axis_mean_conflict_rates": {
+   "ancestry": 0.583,
+   "cohort_size": 0.933,
+   "study_design": 0.667,
+   "age_group": 1.0
+  },
+  "axes_reducing_conflict": {
+   "ancestry": 0.583,
+   "study_design": 0.667
+  },
+  "individual_prediction": "NOT_PERFORMED_STRUCTURALLY_IMPOSSIBLE"
+ },
+ "phase9": {
+  "topics": 12,
+  "directness": {
+   "DIRECT": 9,
+   "INDIRECT": 1,
+   "LABEL_ONLY_NO_PRIMARY_IN_CORPUS": 2
+  },
+  "unique_pmids": 1361,
+  "primary": 1016,
+  "review": 326,
+  "limitations_recorded": 4,
+  "r04_status": "REQUIRES_CLARIFICATION_NOT_SATISFIED"
+ },
+ "validation": {
+  "checks": 22,
+  "passed": 22,
+  "failed": 0,
+  "figures": 14,
+  "verdicts": {
+   "H1": "PARTIALLY_SUPPORTED",
+   "H2": "SUPPORTED",
+   "H3": "PARTIALLY_SUPPORTED",
+   "H4": "SUPPORTED",
+   "H5": "SUPPORTED",
+   "H6": "NOT_EVALUABLE"
+  }
+ },
+ "hypotheses": [
+  {
+   "hypothesis": "H1",
+   "statement": "Adverse-reaction pharmacogenomic evidence is scarcer and less validated than efficacy evidence.",
+   "verdict": "PARTIALLY_SUPPORTED",
+   "metric_value": "N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3",
+   "pre_declared_rule": "SUPPORTED iff ratio<0.5 AND L_ae strictly lower than L_eff",
+   "interpretation_note": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up.",
+   "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
+   "status": "CONFIRMATORY"
+  },
+  {
+   "hypothesis": "H2",
+   "statement": "Independent replication of methylphenidate adverse-reaction pharmacogenomic findings is limited.",
+   "verdict": "SUPPORTED",
+   "metric_value": "41/45 pairs single-study = 91.1%",
+   "pre_declared_rule": "SUPPORTED iff >=70% of pairs rest on <=1 unique publication",
+   "interpretation_note": "Denominator: 45 DISTINCT (gene symbol x phenotype category) pairs derived from the 111 ClinPGx study-parameter records - not 45 studies and not 45 records. Counting by cohort signature instead of publication gives 39/45 single-source pairs, so the verdict does not depend on which of the two units is used.",
+   "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
+   "status": "CONFIRMATORY"
+  },
+  {
+   "hypothesis": "H3",
+   "statement": "Some evidence recorded in different databases rests on the same primary publication or study cohort.",
+   "verdict": "PARTIALLY_SUPPORTED",
+   "metric_value": "records per publication = 247/60 = 4.117 (within ClinPGx); 52/60 publications back >=2 records; cross-database shared PMIDs = 0 (ClinPGx 60 vs PubChem 28)",
+   "pre_declared_rule": "metric: records per unique publication > 1.2; statement: the same publication underlies records in DIFFERENT databases",
+   "interpretation_note": "The metric threshold is met and within-database multiplicity is strong, but a direct test found NO publication shared between ClinPGx and PubChem BioAssay. The ratio is therefore an average number of records per publication inside one database, not a verified cross-database duplication rate, so the verdict is not raised to SUPPORTED.",
+   "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
+   "status": "CONFIRMATORY"
+  },
+  {
+   "hypothesis": "H4",
+   "statement": "Some reported associations lack independent replication or clinical validation.",
+   "verdict": "SUPPORTED",
+   "metric_value": "p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)",
+   "pre_declared_rule": "SUPPORTED iff p_rep<0.5 OR p_adj<0.5; NOT_EVALUABLE if <5 assessable",
+   "interpretation_note": "Abstract-level detection only: a full text may report correction without saying so in the abstract, so this is a lower bound on reporting.",
+   "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
+   "status": "CONFIRMATORY"
+  },
+  {
+   "hypothesis": "H5",
+   "statement": "Differences in study population, design and outcome assessment are related to disagreement between results.",
+   "verdict": "SUPPORTED",
+   "metric_value": "base=0.833 over 6 groups; axes after missingness gate=['cohort_size', 'study_design', 'age_group']; reducing=['study_design']",
+   "pre_declared_rule": "SUPPORTED iff >=1 axis lowers the conflict rate; an axis with >50% missing values is NOT_EVALUABLE and is excluded first",
+   "interpretation_note": "Ancestry was excluded by its own pre-declared gate (86% missing) even though it showed the largest reduction. Only 6 groups are evaluable, so this verdict is fragile and should not be read as a robust effect.",
+   "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
+   "status": "CONFIRMATORY"
+  },
+  {
+   "hypothesis": "H6",
+   "statement": "Evidence level and interpretability differ between pathway-level biological evidence and existing clinical safety evidence.",
+   "verdict": "NOT_EVALUABLE",
+   "metric_value": "confirmatory metric not computable (directness is assigned from source type); exploratory post-hoc: mechanistic 28.5% (n=555) vs clinical-safety 0.0% (n=124), signed difference -28.5% - OPPOSITE to the direction the rule requires",
+   "pre_declared_rule": "SUPPORTED iff the mechanistic DIRECT share is >=20 percentage points LOWER than the clinical-safety share (directional)",
+   "interpretation_note": "NOT_EVALUABLE on two independent grounds. First, the pre-declared metric is circular: evidence_directness is derived from the source type being compared. Second, the post-hoc replacement is confounded by record schema - DailyMed, FAERS, Reactome and STRING records have no PMID field at all, so their 0% is a property of the format, not of the evidence. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn.",
+   "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
+   "status": "CONFIRMATORY_NOT_EVALUABLE_PLUS_POST_HOC_EXPLORATORY"
+  }
+ ],
+ "claims": [
+  {
+   "claim_id": "C01",
+   "section": "2 Database Collection",
+   "claim": "Sixteen of nineteen registered databases were reachable; fourteen yielded collected records; thirteen contribute rows to the integrated evidence table.",
+   "value": "16 / 14 / 13",
+   "evidence_files": "config/database_registry.csv;docs/feasibility_report.md;experiment/tables/table_db_coverage.csv",
+   "caveat": "The three counts measure different things. Ensembl was collected but used only for identifier mapping, so it appears in entity_mapping.csv and not in evidence_master.csv."
+  },
+  {
+   "claim_id": "C02",
+   "section": "2 Database Collection",
+   "claim": "ChEMBL, CTD and IUPHAR/BPS were not collected and are recorded as BLOCKED.",
+   "value": "3 blocked",
+   "evidence_files": "config/database_registry.csv;docs/feasibility_report.md",
+   "caveat": "ChEMBL returned HTTP 500/504 from the API while its website returned 200, indicating a server-side gateway fault. Its role was covered by PubChem BioAssay; ChEMBL's unit-normalised activity values were not obtained."
+  },
+  {
+   "claim_id": "C03",
+   "section": "2 Database Collection",
+   "claim": "The integrated evidence table holds this many rows.",
+   "value": "3886",
+   "evidence_files": "data/integrated/evidence_master.csv;experiment/tables/table_db_coverage.csv",
+   "caveat": ""
+  },
+  {
+   "claim_id": "C04",
+   "section": "2 Database Collection",
+   "claim": "PubMed query Q02 was truncated: total hits versus records retrieved.",
+   "value": "1420 total / 500 retrieved",
+   "evidence_files": "data/raw/clinical_safety/_pubmed_totals.json",
+   "caveat": "Any statement about total literature volume must account for this truncation."
+  },
+  {
+   "claim_id": "C05",
+   "section": "3 Cross-Database Integration",
+   "claim": "Compound-anchored (Track A) and disease-anchored (Track B) gene sets overlap in only three genes.",
+   "value": "12 vs 345, shared 3 (SLC6A2, SLC6A3, SLC6A4), Jaccard 0.0085",
+   "evidence_files": "data/integrated/_phase6_counts.json;experiment/figures/fig_integration_overlap.png",
+   "caveat": "Track A is small because the compound has few curated targets; the overlap ratio is affected by that asymmetry. Track B was anchored on disease IDs independently of Track A, so the overlap is measured, not constructed."
+  },
+  {
+   "claim_id": "C06",
+   "section": "3 Cross-Database Integration",
+   "claim": "Unmatched identifier links were preserved rather than merged.",
+   "value": "351 unmatched records",
+   "evidence_files": "data/integrated/unmatched_records.csv;experiment/tables/table_identifier_mapping.csv",
+   "caveat": ""
+  },
+  {
+   "claim_id": "C07",
+   "section": "4 Biological and Neurological Evidence",
+   "claim": "The evidence network carries only edges that have a source record.",
+   "value": "136 nodes / 198 edges / 0 edges without a source",
+   "evidence_files": "experiment/tables/table_network_edges.csv;experiment/figures/fig_evidence_network.png",
+   "caveat": "Shared-node counts are descriptive provenance statistics and are not used to rank combinations by risk."
+  },
+  {
+   "claim_id": "C08",
+   "section": "5 Pharmacogenomic Evidence Analysis",
+   "claim": "Within ClinPGx, database records outnumber unique publications.",
+   "value": "247 records / 60 publications = 4.117 records per publication",
+   "evidence_files": "experiment/tables/table_evidence_deduplication.csv;experiment/tables/table_cross_database_sharing.csv",
+   "caveat": "This is an average number of records per publication inside ONE database, not a verified cross-database duplication rate. A direct test found 0 publications shared between ClinPGx and PubChem BioAssay."
+  },
+  {
+   "claim_id": "C09",
+   "section": "5 Pharmacogenomic Evidence Analysis",
+   "claim": "Most gene x phenotype pairs rest on a single publication.",
+   "value": "41 of 45 pairs (91.1%)",
+   "evidence_files": "experiment/tables/table_variant_replication.csv;experiment/tables/table_cohort_independence.csv",
+   "caveat": "the 45 is a count of DISTINCT pairs, not of studies or records Counting by cohort signature instead gives 39 of 45."
+  },
+  {
+   "claim_id": "C10",
+   "section": "5 Pharmacogenomic Evidence Analysis",
+   "claim": "No ClinPGx clinical annotation for methylphenidate reaches evidence level 1A-2B.",
+   "value": "{\"3\": 47, \"4\": 3}",
+   "evidence_files": "data/processed/pgx_evidence.csv;experiment/tables/table_analysis_populations.csv",
+   "caveat": "Denominator is the 50 clinical annotations, which is also the denominator for the phenotype-category breakdown."
+  },
+  {
+   "claim_id": "C11",
+   "section": "5 Pharmacogenomic Evidence Analysis",
+   "claim": "Adverse-reaction evidence is far scarcer than efficacy evidence.",
+   "value": "Toxicity 5 vs Efficacy 34 unique publications (ratio 0.147); annotation categories Efficacy 43 / Toxicity 4 / PK 2 / Dosage 1 of 50",
+   "evidence_files": "experiment/tables/table_purpose_comparison.csv",
+   "caveat": "The best evidence level is 3 for BOTH purposes, so H1 is PARTIALLY_SUPPORTED, not SUPPORTED."
+  },
+  {
+   "claim_id": "C12",
+   "section": "5 Pharmacogenomic Evidence Analysis",
+   "claim": "Non-significant findings outnumber significant ones and are retained.",
+   "value": "29 significant / 64 non-significant / 18 not stated, of 111 study records",
+   "evidence_files": "data/processed/pgx_study_parameters.csv;experiment/figures/fig_evidence_concordance.png",
+   "caveat": "Direction analysis uses the 93 records with a stated significance; the 18 'not stated' records are retained in the dataset."
+  },
+  {
+   "claim_id": "C13",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "Label sections and FAERS aggregates carry no PMID field in their source schema, so a zero publication-traceability rate reflects record format, not absence of evidence.",
+   "value": "4 of 6 evidence classes have no PMID field",
+   "evidence_files": "experiment/tables/table_pmid_schema_availability.csv;experiment/tables/table_evidence_traceability.csv",
+   "caveat": "This is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE."
+  },
+  {
+   "claim_id": "C14",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "Label topic coverage versus matching primary literature in the corpus.",
+   "value": "{\"DIRECT\": 9, \"INDIRECT\": 1, \"LABEL_ONLY_NO_PRIMARY_IN_CORPUS\": 2}",
+   "evidence_files": "experiment/tables/table_safety_evidence.csv;experiment/figures/fig_clinical_safety_evidence.png",
+   "caveat": "Title-level term matching only; absence of a match is not absence of evidence."
+  },
+  {
+   "claim_id": "C15",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "FAERS was collected as aggregate counts only and never linked to genotype.",
+   "value": "58 aggregate rows",
+   "evidence_files": "data/processed/faers_aggregate.csv;tests/test_evidence_integrity.py",
+   "caveat": "Report counts are not incidence rates: no denominator, reporting bias, possible duplicate reports."
+  },
+  {
+   "claim_id": "C16",
+   "section": "7 Psychiatric Relevance and Interindividual Variability",
+   "claim": "Of the genes studied pharmacogenomically for methylphenidate, few belong to the ADHD-associated gene set and only one is a drug target.",
+   "value": "42 PGx genes, 3 in the ADHD gene set, targets among them: ['SLC6A2']",
+   "evidence_files": "experiment/tables/table_adhd_pgx_genes.csv;experiment/figures/fig_disease_association.png",
+   "caveat": "Being an ADHD medication is not itself treated as evidence."
+  },
+  {
+   "claim_id": "C17",
+   "section": "7 Psychiatric Relevance and Interindividual Variability",
+   "claim": "Study ancestry is unrecorded for most pharmacogenomic study records.",
+   "value": "95 of 111 (86%)",
+   "evidence_files": "experiment/tables/table_study_heterogeneity.csv;experiment/tables/table_generalizability_limits.csv",
+   "caveat": "This triggered the pre-declared >50% missingness gate, excluding the ancestry axis from the H5 verdict even though it showed the largest reduction in disagreement."
+  },
+  {
+   "claim_id": "C18",
+   "section": "7 Psychiatric Relevance and Interindividual Variability",
+   "claim": "Reported cohort sizes are small.",
+   "value": "n = 1-879, median 164, reported for 110 of 111 records",
+   "evidence_files": "experiment/tables/table_cohort_sizes.csv",
+   "caveat": ""
+  },
+  {
+   "claim_id": "C19",
+   "section": "7 Psychiatric Relevance and Interindividual Variability",
+   "claim": "No individual-level risk prediction was performed or claimed.",
+   "value": "NOT_PERFORMED_STRUCTURALLY_IMPOSSIBLE",
+   "evidence_files": "experiment/tables/table_generalizability_limits.csv;docs/project_scope.md",
+   "caveat": "Patient-level genotype-plus-outcome data was not available, which is a structural limit, not an analytical choice."
+  },
+  {
+   "claim_id": "C20",
+   "section": "8 Attempts, Errors and Improvements",
+   "claim": "Errors found and corrected during the study, including two that changed a hypothesis verdict.",
+   "value": "38 logged attempts; H3 and H6 verdicts lowered in the final audit",
+   "evidence_files": "experiment/attempt_log.md;docs/final_scientific_audit.md;docs/decision_log.md",
+   "caveat": ""
+  },
+  {
+   "claim_id": "C23",
+   "section": "5 Pharmacogenomic Evidence Analysis",
+   "claim": "The 45 gene-by-phenotype pairs are classified on TWO independent axes, and each axis has its own 'conflicting' count.",
+   "value": "replication_status axis: CONFLICTING 4, SINGLE_STUDY 41. concordance axis: ALL_NULL 31, ALL_POSITIVE 6, CONFLICTING 5, NOT_EVALUABLE 3. Both sum to 45.",
+   "evidence_files": "experiment/tables/table_variant_replication.csv",
+   "caveat": "These are different classifications of the same 45 pairs, not inconsistent counts. State which axis each number comes from whenever a 'conflicting' count is given, or the two will read as a contradiction."
+  },
+  {
+   "claim_id": "C21",
+   "section": "9 Discussion and Limitations",
+   "claim": "Validation status of the whole pipeline.",
+   "value": "22/22 automated checks, 20/20 tests",
+   "evidence_files": "experiment/validation/validation_checks.csv;tests/test_evidence_integrity.py",
+   "caveat": ""
+  },
+  {
+   "claim_id": "C22",
+   "section": "9 Discussion and Limitations",
+   "claim": "Requirement R04 is not satisfied and is not treated as satisfied.",
+   "value": "REQUIRES_CLARIFICATION_NOT_SATISFIED",
+   "evidence_files": "experiment/tables/table_safety_limitations.csv;docs/requirements_traceability.csv",
+   "caveat": "The safety scope excludes proposing or ranking combinations. The instructor's clarification is required."
+  },
+  {
+   "claim_id": "C-H1",
+   "section": "9 Discussion and Limitations",
+   "claim": "H1 verdict: Adverse-reaction pharmacogenomic evidence is scarcer and less validated than efficacy evidence.",
+   "value": "PARTIALLY_SUPPORTED — N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3",
+   "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
+   "caveat": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up."
+  },
+  {
+   "claim_id": "C-H2",
+   "section": "9 Discussion and Limitations",
+   "claim": "H2 verdict: Independent replication of methylphenidate adverse-reaction pharmacogenomic findings is limited.",
+   "value": "SUPPORTED — 41/45 pairs single-study = 91.1%",
+   "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
+   "caveat": "Denominator: 45 DISTINCT (gene symbol x phenotype category) pairs derived from the 111 ClinPGx study-parameter records - not 45 studies and not 45 records. Counting by cohort signature instead of publication gives 39/45 single-source pairs, so the verdict does not depend on which of the two units is used."
+  },
+  {
+   "claim_id": "C-H3",
+   "section": "9 Discussion and Limitations",
+   "claim": "H3 verdict: Some evidence recorded in different databases rests on the same primary publication or study cohort.",
+   "value": "PARTIALLY_SUPPORTED — records per publication = 247/60 = 4.117 (within ClinPGx); 52/60 publications back >=2 records; cross-database shared PMIDs = 0 (ClinPGx 60 vs PubChem 28)",
+   "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
+   "caveat": "The metric threshold is met and within-database multiplicity is strong, but a direct test found NO publication shared between ClinPGx and PubChem BioAssay. The ratio is therefore an average number of records per publication inside one database, not a verified cross-database duplication rate, so the verdict is not raised to SUPPORTED."
+  },
+  {
+   "claim_id": "C-H4",
+   "section": "9 Discussion and Limitations",
+   "claim": "H4 verdict: Some reported associations lack independent replication or clinical validation.",
+   "value": "SUPPORTED — p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)",
+   "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
+   "caveat": "Abstract-level detection only: a full text may report correction without saying so in the abstract, so this is a lower bound on reporting."
+  },
+  {
+   "claim_id": "C-H5",
+   "section": "9 Discussion and Limitations",
+   "claim": "H5 verdict: Differences in study population, design and outcome assessment are related to disagreement between results.",
+   "value": "SUPPORTED — base=0.833 over 6 groups; axes after missingness gate=['cohort_size', 'study_design', 'age_group']; reducing=['study_design']",
+   "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
+   "caveat": "Ancestry was excluded by its own pre-declared gate (86% missing) even though it showed the largest reduction. Only 6 groups are evaluable, so this verdict is fragile and should not be read as a robust effect."
+  },
+  {
+   "claim_id": "C-H6",
+   "section": "9 Discussion and Limitations",
+   "claim": "H6 verdict: Evidence level and interpretability differ between pathway-level biological evidence and existing clinical safety evidence.",
+   "value": "NOT_EVALUABLE — confirmatory metric not computable (directness is assigned from source type); exploratory post-hoc: mechanistic 28.5% (n=555) vs clinical-safety 0.0% (n=124), signed difference -28.5% - OPPOSITE to the direction the rule requires",
+   "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
+   "caveat": "NOT_EVALUABLE on two independent grounds. First, the pre-declared metric is circular: evidence_directness is derived from the source type being compared. Second, the post-hoc replacement is confounded by record schema - DailyMed, FAERS, Reactome and STRING records have no PMID field at all, so their 0% is a property of the format, not of the evidence. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn."
+  }
+ ],
+ "safety_boundary": [
+  "No search for new toxicity-enhancing combinations.",
+  "No ranking or optimisation of hazardous combinations.",
+  "No dose or concentration exploration.",
+  "FAERS reports are never linked to genotype at patient level.",
+  "Shared-node counts are not used as a combination risk ranking.",
+  "No individual-level risk prediction is performed or claimed."
+ ],
+ "forbidden_phrasings": [
+  "do not call 4.117 a duplication rate; it is records per unique publication within ClinPGx",
+  "do not describe FAERS counts as incidence or frequency of occurrence",
+  "do not describe Open Targets association scores as effect sizes",
+  "do not describe pathway membership as a causal relationship",
+  "do not state that H6 was supported",
+  "do not state that R04 was satisfied",
+  "do not claim the report's reproducibility was verified unless it was actually regenerated"
+ ]
+}

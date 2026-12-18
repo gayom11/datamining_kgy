@@ -1,0 +1,22 @@
+pathway_id,pathway_name,pathway_db,species,gene_symbol,uniprot_acc,relation_class,db_name,record_id,source_url,retrieved
+R-HSA-379401,Dopamine clearance from the synaptic cleft,Reactome,Homo sapiens,SLC6A3,Q01959,OBSERVED,Reactome,R-HSA-379401,https://reactome.org/content/detail/R-HSA-379401,2026-12-18
+R-HSA-442660,SLC-mediated transport of neurotransmitters,Reactome,Homo sapiens,SLC6A3,Q01959,OBSERVED,Reactome,R-HSA-442660,https://reactome.org/content/detail/R-HSA-442660,2026-12-18
+R-HSA-5619081,Defective neurotransmitter clearance by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS),Reactome,Homo sapiens,SLC6A3,Q01959,OBSERVED,Reactome,R-HSA-5619081,https://reactome.org/content/detail/R-HSA-5619081,2026-12-18
+R-HSA-5660724,Defective transport of neurotransmitters by SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS),Reactome,Homo sapiens,SLC6A3,Q01959,OBSERVED,Reactome,R-HSA-5660724,https://reactome.org/content/detail/R-HSA-5660724,2026-12-18
+R-HSA-442660,SLC-mediated transport of neurotransmitters,Reactome,Homo sapiens,SLC6A2,P23975,OBSERVED,Reactome,R-HSA-442660,https://reactome.org/content/detail/R-HSA-442660,2026-12-18
+R-HSA-5619109,Defective SLC6A2 causes orthostatic intolerance (OI),Reactome,Homo sapiens,SLC6A2,P23975,OBSERVED,Reactome,R-HSA-5619109,https://reactome.org/content/detail/R-HSA-5619109,2026-12-18
+R-HSA-380615,Serotonin clearance from the synaptic cleft,Reactome,Homo sapiens,SLC6A4,P31645,OBSERVED,Reactome,R-HSA-380615,https://reactome.org/content/detail/R-HSA-380615,2026-12-18
+R-HSA-442660,SLC-mediated transport of neurotransmitters,Reactome,Homo sapiens,SLC6A4,P31645,OBSERVED,Reactome,R-HSA-442660,https://reactome.org/content/detail/R-HSA-442660,2026-12-18
+hsa04082,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa04082,https://www.kegg.jp/entry/hsa04082,2026-12-18
+hsa04721,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa04721,https://www.kegg.jp/entry/hsa04721,2026-12-18
+hsa04728,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa04728,https://www.kegg.jp/entry/hsa04728,2026-12-18
+hsa05012,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa05012,https://www.kegg.jp/entry/hsa05012,2026-12-18
+hsa05022,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa05022,https://www.kegg.jp/entry/hsa05022,2026-12-18
+hsa05030,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa05030,https://www.kegg.jp/entry/hsa05030,2026-12-18
+hsa05031,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa05031,https://www.kegg.jp/entry/hsa05031,2026-12-18
+hsa05034,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A3,NA,OBSERVED,KEGG,hsa05034,https://www.kegg.jp/entry/hsa05034,2026-12-18
+hsa04082,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A2,NA,OBSERVED,KEGG,hsa04082,https://www.kegg.jp/entry/hsa04082,2026-12-18
+hsa04721,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A2,NA,OBSERVED,KEGG,hsa04721,https://www.kegg.jp/entry/hsa04721,2026-12-18
+hsa04082,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A4,NA,OBSERVED,KEGG,hsa04082,https://www.kegg.jp/entry/hsa04082,2026-12-18
+hsa04721,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A4,NA,OBSERVED,KEGG,hsa04721,https://www.kegg.jp/entry/hsa04721,2026-12-18
+hsa04726,NAME_NOT_STORED_REDISTRIBUTION_LIMIT,KEGG,Homo sapiens,SLC6A4,NA,OBSERVED,KEGG,hsa04726,https://www.kegg.jp/entry/hsa04726,2026-12-18

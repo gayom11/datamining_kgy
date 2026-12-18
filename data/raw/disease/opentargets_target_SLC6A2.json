@@ -1,0 +1,787 @@
+{
+ "data": {
+  "target": {
+   "id": "ENSG00000103546",
+   "approvedSymbol": "SLC6A2",
+   "associatedDiseases": {
+    "count": 439,
+    "rows": [
+     {
+      "score": 0.6314681487496623,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8080874004935317
+       },
+       {
+        "id": "clinical",
+        "score": 0.9983127853333222
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0007743",
+       "name": "attention deficit-hyperactivity disorder"
+      }
+     },
+     {
+      "score": 0.6237425766875376,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5399173772592988
+       },
+       {
+        "id": "clinical",
+        "score": 0.9990133070794882
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0002009",
+       "name": "major depressive disorder"
+      }
+     },
+     {
+      "score": 0.609235835309047,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.27431527869548317
+       },
+       {
+        "id": "clinical",
+        "score": 0.9884309239819312
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0002050",
+       "name": "depressive disorder"
+      }
+     },
+     {
+      "score": 0.6042651537232977,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.09452635073828868
+       },
+       {
+        "id": "clinical",
+        "score": 0.989243976610504
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0011122",
+       "name": "obesity disorder"
+      }
+     },
+     {
+      "score": 0.6024837193418309,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.01823792392834863
+       },
+       {
+        "id": "clinical",
+        "score": 0.9901280736633263
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005546",
+       "name": "fibromyalgia"
+      }
+     },
+     {
+      "score": 0.6001638479244152,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9872239575331274
+       }
+      ],
+      "disease": {
+       "id": "HP_0001742",
+       "name": "Nasal congestion"
+      }
+     },
+     {
+      "score": 0.5997261729499851,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9865040154342082
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005324",
+       "name": "seasonal allergic rhinitis"
+      }
+     },
+     {
+      "score": 0.5979130745786982,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9835216062876243
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005709",
+       "name": "common cold"
+      }
+     },
+     {
+      "score": 0.5962855211279119,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9808444044462626
+       }
+      ],
+      "disease": {
+       "id": "HP_0012531",
+       "name": "Pain"
+      }
+     },
+     {
+      "score": 0.5829267178093301,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9588701873625675
+       }
+      ],
+      "disease": {
+       "id": "EFO_0005762",
+       "name": "neuropathic pain"
+      }
+     },
+     {
+      "score": 0.579828371440468,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9537736428528392
+       }
+      ],
+      "disease": {
+       "id": "HP_0012735",
+       "name": "Cough"
+      }
+     },
+     {
+      "score": 0.5798137858000053,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.044687979714434244
+       },
+       {
+        "id": "clinical",
+        "score": 0.9515152515960893
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005618",
+       "name": "anxiety disorder"
+      }
+     },
+     {
+      "score": 0.5749009981546056,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9456684879483327
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0016158",
+       "name": "narcolepsy-cataplexy syndrome"
+      }
+     },
+     {
+      "score": 0.5593517183378328,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.01823792392834863
+       },
+       {
+        "id": "clinical",
+        "score": 0.9191792071583708
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0006626",
+       "name": "diabetic neuropathy"
+      }
+     },
+     {
+      "score": 0.5579007634556833,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2545485418361884
+       },
+       {
+        "id": "clinical",
+        "score": 0.9049769656573474
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0004975",
+       "name": "Alzheimer disease"
+      }
+     },
+     {
+      "score": 0.5559399381510046,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.20804974057879747
+       },
+       {
+        "id": "clinical",
+        "score": 0.9040764969855679
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005044",
+       "name": "hypertensive disorder"
+      }
+     },
+     {
+      "score": 0.5497193199092048,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.904246539357585
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0011786",
+       "name": "allergic rhinitis"
+      }
+     },
+     {
+      "score": 0.547298946869385,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9002652094935137
+       }
+      ],
+      "disease": {
+       "id": "HP_0010992",
+       "name": "Stress urinary incontinence"
+      }
+     },
+     {
+      "score": 0.5409211817593593,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8897742701710087
+       }
+      ],
+      "disease": {
+       "id": "EFO_0002970",
+       "name": "muscular disease"
+      }
+     },
+     {
+      "score": 0.5409211817593593,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8897742701710087
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0004980",
+       "name": "atopic eczema"
+      }
+     },
+     {
+      "score": 0.5403558032652335,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8888442654791144
+       }
+      ],
+      "disease": {
+       "id": "HP_0025502",
+       "name": "Overweight"
+      }
+     },
+     {
+      "score": 0.5395194313463572,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.887468497180877
+       }
+      ],
+      "disease": {
+       "id": "HP_0012532",
+       "name": "Chronic pain"
+      }
+     },
+     {
+      "score": 0.5359383633146454,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.19216066958645414
+       },
+       {
+        "id": "clinical",
+        "score": 0.8719698787109916
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005180",
+       "name": "Parkinson disease"
+      }
+     },
+     {
+      "score": 0.5350233876319506,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.05927325276713306
+       },
+       {
+        "id": "clinical",
+        "score": 0.8771091840308662
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0001247",
+       "name": "social phobia"
+      }
+     },
+     {
+      "score": 0.5291540622516894,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3842857501572759
+       },
+       {
+        "id": "clinical",
+        "score": 0.8512039645869107
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005383",
+       "name": "panic disorder"
+      }
+     },
+     {
+      "score": 0.5261379875719714,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.865457038266544
+       }
+      ],
+      "disease": {
+       "id": "HP_0002315",
+       "name": "Headache"
+      }
+     },
+     {
+      "score": 0.5260519943175523,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.07473382401550495
+       },
+       {
+        "id": "clinical",
+        "score": 0.861578894691984
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0000448",
+       "name": "paraganglioma"
+      }
+     },
+     {
+      "score": 0.5206774716993333,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1761310616413669
+       },
+       {
+        "id": "clinical",
+        "score": 0.8476683512078935
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0001942",
+       "name": "generalized anxiety disorder"
+      }
+     },
+     {
+      "score": 0.5167209264418875,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1822856457868859
+       },
+       {
+        "id": "clinical",
+        "score": 0.8408524054848728
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0004985",
+       "name": "bipolar disorder"
+      }
+     },
+     {
+      "score": 0.5149543471776061,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2400060128070879
+       },
+       {
+        "id": "clinical",
+        "score": 0.8350604983859629
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0007739",
+       "name": "Huntington disease"
+      }
+     },
+     {
+      "score": 0.5147364490549482,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8467023731602253
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0021667",
+       "name": "neuralgia"
+      }
+     },
+     {
+      "score": 0.5121555497364001,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8424569897569042
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0004974",
+       "name": "adrenal gland pheochromocytoma"
+      }
+     },
+     {
+      "score": 0.5074434065891701,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.01823792392834863
+       },
+       {
+        "id": "clinical",
+        "score": 0.8337939758909385
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0000190",
+       "name": "ventricular fibrillation"
+      }
+     },
+     {
+      "score": 0.5053491207459567,
+      "datatypeScores": [
+       {
+        "id": "genetic_association",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "clinical",
+        "score": 0.06079307976116211
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0011479",
+       "name": "postural orthostatic tachycardia syndrome due to NET deficiency"
+      }
+     },
+     {
+      "score": 0.5052678570791262,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.17890469103920803
+       },
+       {
+        "id": "clinical",
+        "score": 0.8221820237875959
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0008233",
+       "name": "pheochromocytoma"
+      }
+     },
+     {
+      "score": 0.5032702340633554,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8278413201643249
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005961",
+       "name": "sinusitis"
+      }
+     },
+     {
+      "score": 0.5032702340633554,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8278413201643249
+       }
+      ],
+      "disease": {
+       "id": "HP_0001945",
+       "name": "Fever"
+      }
+     },
+     {
+      "score": 0.48663619548335096,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.8004795897743617
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005582",
+       "name": "binge eating disorder"
+      }
+     },
+     {
+      "score": 0.47567581721136437,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2184683756050362
+       },
+       {
+        "id": "clinical",
+        "score": 0.7715271809922106
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0007079",
+       "name": "alcohol dependence"
+      }
+     },
+     {
+      "score": 0.47388350256238426,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12158615952232422
+       },
+       {
+        "id": "clinical",
+        "score": 0.7734230702947845
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005303",
+       "name": "drug dependence"
+      }
+     },
+     {
+      "score": 0.47327780224498434,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.021277577916406734
+       },
+       {
+        "id": "clinical",
+        "score": 0.7774421683456614
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0021107",
+       "name": "narcolepsy"
+      }
+     },
+     {
+      "score": 0.47228123536067573,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.05266251395217269
+       },
+       {
+        "id": "clinical",
+        "score": 0.7742336446916
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005371",
+       "name": "mood disorder"
+      }
+     },
+     {
+      "score": 0.47223390734739035,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.015198269940290528
+       },
+       {
+        "id": "clinical",
+        "score": 0.7760290059041025
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005277",
+       "name": "migraine disorder"
+      }
+     },
+     {
+      "score": 0.46912619746719714,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3105756732138216
+       },
+       {
+        "id": "clinical",
+        "score": 0.7561481889655587
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005072",
+       "name": "neuroblastoma"
+      }
+     },
+     {
+      "score": 0.46882231177461875,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.015198269940290528
+       },
+       {
+        "id": "clinical",
+        "score": 0.770417190239927
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0013600",
+       "name": "insomnia"
+      }
+     },
+     {
+      "score": 0.4631265729085738,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.03789097565780432
+       },
+       {
+        "id": "clinical",
+        "score": 0.7599134970145264
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005041",
+       "name": "glaucoma"
+      }
+     },
+     {
+      "score": 0.4619748183558772,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.7599134970145264
+       }
+      ],
+      "disease": {
+       "id": "EFO_0009086",
+       "name": "arteriosclerosis"
+      }
+     },
+     {
+      "score": 0.448571388959312,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.08190178801156561
+       },
+       {
+        "id": "clinical",
+        "score": 0.7337707840205665
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0007254",
+       "name": "breast cancer"
+      }
+     },
+     {
+      "score": 0.4461425501103478,
+      "datatypeScores": [
+       {
+        "id": "affected_pathway",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.5037592813289806
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0020678",
+       "name": "sensorineural hearing loss disorder"
+      }
+     },
+     {
+      "score": 0.41890801658453497,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.4651604918149682
+       },
+       {
+        "id": "clinical",
+        "score": 0.6658138537057612
+       }
+      ],
+      "disease": {
+       "id": "MONDO_0005146",
+       "name": "post-traumatic stress disorder"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

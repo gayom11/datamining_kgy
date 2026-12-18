@@ -1,0 +1,1613 @@
+{
+ "data": {
+  "disease": {
+   "id": "MONDO_0005071",
+   "name": "nervous system disorder",
+   "associatedTargets": {
+    "count": 21011,
+    "rows": [
+     {
+      "score": 0.9388670170725968,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9352468068695267
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8858452562467064
+       },
+       {
+        "id": "literature",
+        "score": 0.9943407763993718
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9584291205063559
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.9586831814854733
+       },
+       {
+        "id": "animal_model",
+        "score": 0.7351548799899854
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196712",
+       "approvedSymbol": "NF1",
+       "approvedName": "neurofibromin 1"
+      }
+     },
+     {
+      "score": 0.9305798928264699,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9991558588689817
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.9505078220059747
+       },
+       {
+        "id": "literature",
+        "score": 0.9893438765340117
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9549867630038638
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.7143186871936548
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9019057875651341
+       }
+      ],
+      "target": {
+       "id": "ENSG00000144285",
+       "approvedSymbol": "SCN1A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 1"
+      }
+     },
+     {
+      "score": 0.9293903139945539,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9006398943160875
+       },
+       {
+        "id": "clinical",
+        "score": 0.1373454041541183
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9655377862211062
+       },
+       {
+        "id": "literature",
+        "score": 0.9982987811404662
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9720940283406525
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.9157430885255249
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9086208741367292
+       }
+      ],
+      "target": {
+       "id": "ENSG00000141510",
+       "approvedSymbol": "TP53",
+       "approvedName": "tumor protein p53"
+      }
+     },
+     {
+      "score": 0.9211486485510025,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9114845193044426
+       },
+       {
+        "id": "clinical",
+        "score": 0.999155927112122
+       },
+       {
+        "id": "literature",
+        "score": 0.7264258977712282
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.951023023310971
+       },
+       {
+        "id": "animal_model",
+        "score": 0.7997465862010585
+       }
+      ],
+      "target": {
+       "id": "ENSG00000136531",
+       "approvedSymbol": "SCN2A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 2"
+      }
+     },
+     {
+      "score": 0.920447907085277,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9312139418899918
+       },
+       {
+        "id": "clinical",
+        "score": 0.9979499356394994
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7831010496794718
+       },
+       {
+        "id": "literature",
+        "score": 0.8909872373253185
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9440926495619183
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9308327363206549
+       }
+      ],
+      "target": {
+       "id": "ENSG00000141837",
+       "approvedSymbol": "CACNA1A",
+       "approvedName": "calcium voltage-gated channel subunit alpha1 A"
+      }
+     },
+     {
+      "score": 0.9185541723393935,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9027643007115698
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8849108237901158
+       },
+       {
+        "id": "literature",
+        "score": 0.9900168356422618
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9486574255715445
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.9356120896701537
+       },
+       {
+        "id": "animal_model",
+        "score": 0.714927916820102
+       }
+      ],
+      "target": {
+       "id": "ENSG00000139687",
+       "approvedSymbol": "RB1",
+       "approvedName": "RB transcriptional corepressor 1"
+      }
+     },
+     {
+      "score": 0.9183982155582425,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8429673813009417
+       },
+       {
+        "id": "clinical",
+        "score": 0.9973287729940115
+       },
+       {
+        "id": "literature",
+        "score": 0.9570975771926048
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9477394715316103
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.7133434710189585
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8576068487844495
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183454",
+       "approvedSymbol": "GRIN2A",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2A"
+      }
+     },
+     {
+      "score": 0.9161439239765882,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9195991455753645
+       },
+       {
+        "id": "clinical",
+        "score": 0.9972672961429294
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8279690199855354
+       },
+       {
+        "id": "literature",
+        "score": 0.9527600564807713
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.96056182279993
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8590384163144839
+       }
+      ],
+      "target": {
+       "id": "ENSG00000176884",
+       "approvedSymbol": "GRIN1",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 1"
+      }
+     },
+     {
+      "score": 0.9133778827817886,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8901279227396365
+       },
+       {
+        "id": "clinical",
+        "score": 0.9798137356754963
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7599134970145264
+       },
+       {
+        "id": "literature",
+        "score": 0.9751267205724213
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9535647797491632
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.57753425773104
+       },
+       {
+        "id": "animal_model",
+        "score": 0.914678685507547
+       }
+      ],
+      "target": {
+       "id": "ENSG00000118271",
+       "approvedSymbol": "TTR",
+       "approvedName": "transthyretin"
+      }
+     },
+     {
+      "score": 0.9132246626551044,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9274247427942043
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8738064333397225
+       },
+       {
+        "id": "literature",
+        "score": 0.9209701361116398
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9648950537987446
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.43353065004678726
+       },
+       {
+        "id": "animal_model",
+        "score": 0.4844849818484548
+       }
+      ],
+      "target": {
+       "id": "ENSG00000140521",
+       "approvedSymbol": "POLG",
+       "approvedName": "DNA polymerase gamma, catalytic subunit"
+      }
+     },
+     {
+      "score": 0.9128147779367795,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9159542728300426
+       },
+       {
+        "id": "clinical",
+        "score": 0.999155927112122
+       },
+       {
+        "id": "literature",
+        "score": 0.9564863151628484
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9723612417618204
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9842936195442215
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196876",
+       "approvedSymbol": "SCN8A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 8"
+      }
+     },
+     {
+      "score": 0.9121738380721024,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8634812927047446
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.6979535657934237
+       },
+       {
+        "id": "literature",
+        "score": 0.9755425488986973
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9406579687390986
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.8540731006350419
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5228707137198235
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149311",
+       "approvedSymbol": "ATM",
+       "approvedName": "ATM serine/threonine kinase"
+      }
+     },
+     {
+      "score": 0.9121732610989248,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.954133102687362
+       },
+       {
+        "id": "clinical",
+        "score": 0.9991600534318528
+       },
+       {
+        "id": "literature",
+        "score": 0.7404417296304701
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9414222795718749
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9731958621804406
+       }
+      ],
+      "target": {
+       "id": "ENSG00000007314",
+       "approvedSymbol": "SCN4A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 4"
+      }
+     },
+     {
+      "score": 0.9118435984903288,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8589444474374048
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8848333065228519
+       },
+       {
+        "id": "literature",
+        "score": 0.9366245921503182
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9094483421190375
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.8170161921691034
+       },
+       {
+        "id": "animal_model",
+        "score": 0.3603644898575687
+       }
+      ],
+      "target": {
+       "id": "ENSG00000134086",
+       "approvedSymbol": "VHL",
+       "approvedName": "von Hippel-Lindau tumor suppressor"
+      }
+     },
+     {
+      "score": 0.9105158394879046,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9224482198192526
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.6099491103485223
+       },
+       {
+        "id": "literature",
+        "score": 0.90699985912761
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.916703993626457
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.9509711318579711
+       },
+       {
+        "id": "animal_model",
+        "score": 0.25867455438374476
+       }
+      ],
+      "target": {
+       "id": "ENSG00000103197",
+       "approvedSymbol": "TSC2",
+       "approvedName": "TSC complex subunit 2"
+      }
+     },
+     {
+      "score": 0.9098630535748405,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9020330018215792
+       },
+       {
+        "id": "clinical",
+        "score": 0.988858981683741
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7471869837356019
+       },
+       {
+        "id": "literature",
+        "score": 0.8083347216394359
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9316335935901889
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9914010299387861
+       }
+      ],
+      "target": {
+       "id": "ENSG00000075043",
+       "approvedSymbol": "KCNQ2",
+       "approvedName": "potassium voltage-gated channel subfamily Q member 2"
+      }
+     },
+     {
+      "score": 0.9088749210191059,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9399776651662638
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8085048185322806
+       },
+       {
+        "id": "literature",
+        "score": 0.9882911618249774
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9780160572234904
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9464853870279641
+       }
+      ],
+      "target": {
+       "id": "ENSG00000169057",
+       "approvedSymbol": "MECP2",
+       "approvedName": "methyl-CpG binding protein 2"
+      }
+     },
+     {
+      "score": 0.9085466650699516,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.931460876562177
+       },
+       {
+        "id": "clinical",
+        "score": 0.9082926619824221
+       },
+       {
+        "id": "literature",
+        "score": 0.9368796055081733
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.947681538400679
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8785043613988966
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196218",
+       "approvedSymbol": "RYR1",
+       "approvedName": "ryanodine receptor 1"
+      }
+     },
+     {
+      "score": 0.9084971662603779,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9234822702354232
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7835552502549783
+       },
+       {
+        "id": "literature",
+        "score": 0.9373941354218271
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9365935009762192
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.904886227914743
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5795524874980765
+       }
+      ],
+      "target": {
+       "id": "ENSG00000165699",
+       "approvedSymbol": "TSC1",
+       "approvedName": "TSC complex subunit 1"
+      }
+     },
+     {
+      "score": 0.9077638910879215,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9829028026848374
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.9247798230879387
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8274613634158176
+       },
+       {
+        "id": "literature",
+        "score": 0.9975246213616598
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9517891327538898
+       },
+       {
+        "id": "animal_model",
+        "score": 0.883189513479358
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142192",
+       "approvedSymbol": "APP",
+       "approvedName": "amyloid beta precursor protein"
+      }
+     },
+     {
+      "score": 0.9073433761358735,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8924524960686446
+       },
+       {
+        "id": "clinical",
+        "score": 0.9993770068184966
+       },
+       {
+        "id": "literature",
+        "score": 0.6308295518432133
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9057393980731588
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.5319394479101685
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8601536791162394
+       }
+      ],
+      "target": {
+       "id": "ENSG00000113327",
+       "approvedSymbol": "GABRG2",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit gamma2"
+      }
+     },
+     {
+      "score": 0.9062796790439005,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9359918284041919
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9659935039432233
+       },
+       {
+        "id": "literature",
+        "score": 0.9148329959358955
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9406172612947327
+       },
+       {
+        "id": "animal_model",
+        "score": 0.732519338100006
+       }
+      ],
+      "target": {
+       "id": "ENSG00000130294",
+       "approvedSymbol": "KIF1A",
+       "approvedName": "kinesin family member 1A"
+      }
+     },
+     {
+      "score": 0.9062548680883807,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9302156045426085
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.5531979966234456
+       },
+       {
+        "id": "literature",
+        "score": 0.4470135576572055
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9677364865396444
+       },
+       {
+        "id": "animal_model",
+        "score": 0.908890583595575
+       }
+      ],
+      "target": {
+       "id": "ENSG00000158887",
+       "approvedSymbol": "MPZ",
+       "approvedName": "myelin protein zero"
+      }
+     },
+     {
+      "score": 0.9045634773211796,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9269873902741494
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "literature",
+        "score": 0.915646655050455
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.942179231394792
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8900604215910304
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198691",
+       "approvedSymbol": "ABCA4",
+       "approvedName": "ATP binding cassette subfamily A member 4"
+      }
+     },
+     {
+      "score": 0.9043853923983594,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9169834769657511
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8304176754701409
+       },
+       {
+        "id": "literature",
+        "score": 0.9823724341761642
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9474084439637659
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8352067021076093
+       }
+      ],
+      "target": {
+       "id": "ENSG00000164690",
+       "approvedSymbol": "SHH",
+       "approvedName": "sonic hedgehog signaling molecule"
+      }
+     },
+     {
+      "score": 0.9035817762580514,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9265540966667554
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8651534346899029
+       },
+       {
+        "id": "literature",
+        "score": 0.9729132154680606
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9750588025914483
+       },
+       {
+        "id": "animal_model",
+        "score": 0.7855984919510453
+       }
+      ],
+      "target": {
+       "id": "ENSG00000117394",
+       "approvedSymbol": "SLC2A1",
+       "approvedName": "solute carrier family 2 member 1"
+      }
+     },
+     {
+      "score": 0.9033685184723832,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9991558588689817
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.9062124907072687
+       },
+       {
+        "id": "literature",
+        "score": 0.7392019483652514
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9231157416004163
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9974455579300482
+       }
+      ],
+      "target": {
+       "id": "ENSG00000168356",
+       "approvedSymbol": "SCN11A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 11"
+      }
+     },
+     {
+      "score": 0.9031567605197768,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9162258448689883
+       },
+       {
+        "id": "literature",
+        "score": 0.9573959509857043
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9687937064693286
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.829369590641654
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8089924112351898
+       }
+      ],
+      "target": {
+       "id": "ENSG00000021574",
+       "approvedSymbol": "SPAST",
+       "approvedName": "spastin"
+      }
+     },
+     {
+      "score": 0.9026031229918798,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8180376122983689
+       },
+       {
+        "id": "clinical",
+        "score": 0.9991580807693903
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7638641728418383
+       },
+       {
+        "id": "literature",
+        "score": 0.9428601819981938
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9062515558737273
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9883760535156482
+       }
+      ],
+      "target": {
+       "id": "ENSG00000169432",
+       "approvedSymbol": "SCN9A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 9"
+      }
+     },
+     {
+      "score": 0.9025788102391396,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9182130002617356
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9147251955082224
+       },
+       {
+        "id": "literature",
+        "score": 0.9346463402130013
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9489519629072021
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8232859166437829
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198836",
+       "approvedSymbol": "OPA1",
+       "approvedName": "OPA1 mitochondrial dynamin like GTPase"
+      }
+     },
+     {
+      "score": 0.9023875969951437,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9525101025727885
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7214067213474998
+       },
+       {
+        "id": "literature",
+        "score": 0.3537067656877335
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9597142574673162
+       },
+       {
+        "id": "animal_model",
+        "score": 0.7097739084034743
+       }
+      ],
+      "target": {
+       "id": "ENSG00000124587",
+       "approvedSymbol": "PEX6",
+       "approvedName": "peroxisomal biogenesis factor 6"
+      }
+     },
+     {
+      "score": 0.9019509534752406,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9327293583825412
+       },
+       {
+        "id": "clinical",
+        "score": 0.1654922726831635
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8634944361958459
+       },
+       {
+        "id": "literature",
+        "score": 0.9369474483058878
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9685908961158837
+       },
+       {
+        "id": "animal_model",
+        "score": 0.7979725994965148
+       }
+      ],
+      "target": {
+       "id": "ENSG00000105409",
+       "approvedSymbol": "ATP1A3",
+       "approvedName": "ATPase Na+/K+ transporting subunit alpha 3"
+      }
+     },
+     {
+      "score": 0.9015388641156078,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9286391220503873
+       },
+       {
+        "id": "literature",
+        "score": 0.6216737444785263
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9396100969903798
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.5653756417788076
+       },
+       {
+        "id": "animal_model",
+        "score": 0.828143105056102
+       }
+      ],
+      "target": {
+       "id": "ENSG00000167995",
+       "approvedSymbol": "BEST1",
+       "approvedName": "bestrophin 1"
+      }
+     },
+     {
+      "score": 0.9011237425484508,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8877469192821622
+       },
+       {
+        "id": "clinical",
+        "score": 0.9989007225514526
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.6621284112957045
+       },
+       {
+        "id": "literature",
+        "score": 0.9925241127862634
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8716529423061178
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8222640576149995
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142319",
+       "approvedSymbol": "SLC6A3",
+       "approvedName": "solute carrier family 6 member 3"
+      }
+     },
+     {
+      "score": 0.9008832730788056,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8404434739471415
+       },
+       {
+        "id": "clinical",
+        "score": 0.9235570623279422
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9021027866737474
+       },
+       {
+        "id": "literature",
+        "score": 0.9978023470708247
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9314468898040458
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8107635466704978
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142168",
+       "approvedSymbol": "SOD1",
+       "approvedName": "superoxide dismutase 1"
+      }
+     },
+     {
+      "score": 0.9005651211248613,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8650374110158613
+       },
+       {
+        "id": "clinical",
+        "score": 0.9980795541521928
+       },
+       {
+        "id": "literature",
+        "score": 0.27097978300589576
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9478181192661866
+       },
+       {
+        "id": "animal_model",
+        "score": 0.843736558181734
+       }
+      ],
+      "target": {
+       "id": "ENSG00000102001",
+       "approvedSymbol": "CACNA1F",
+       "approvedName": "calcium voltage-gated channel subunit alpha1 F"
+      }
+     },
+     {
+      "score": 0.9001624087026485,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.29468146704780174
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9166583377628558
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.865119786462692
+       },
+       {
+        "id": "clinical",
+        "score": 0.999155927112122
+       }
+      ],
+      "target": {
+       "id": "ENSG00000153253",
+       "approvedSymbol": "SCN3A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 3"
+      }
+     },
+     {
+      "score": 0.8997089693097539,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8678129656979118
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9056467250128906
+       },
+       {
+        "id": "literature",
+        "score": 0.9950797076187538
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9313253681962746
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.948365746230122
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8307667718031829
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186575",
+       "approvedSymbol": "NF2",
+       "approvedName": "NF2, moesin-ezrin-radixin like (MERLIN) tumor suppressor"
+      }
+     },
+     {
+      "score": 0.8992920654127827,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9911633594779821
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.944955270856987
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.9630901051016776
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.8711547342395067
+       }
+      ],
+      "target": {
+       "id": "ENSG00000085224",
+       "approvedSymbol": "ATRX",
+       "approvedName": "ATRX chromatin remodeler"
+      }
+     },
+     {
+      "score": 0.8992765092199966,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8578579032963988
+       },
+       {
+        "id": "clinical",
+        "score": 0.8823289454491499
+       },
+       {
+        "id": "literature",
+        "score": 0.9051014614761208
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9473169126903889
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9713590442937887
+       }
+      ],
+      "target": {
+       "id": "ENSG00000116745",
+       "approvedSymbol": "RPE65",
+       "approvedName": "retinoid isomerohydrolase RPE65"
+      }
+     },
+     {
+      "score": 0.8992548009225168,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.946425299802015
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "literature",
+        "score": 0.907091835566615
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9760071296437024
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.4461312565023853
+       },
+       {
+        "id": "animal_model",
+        "score": 0.7266021194498483
+       }
+      ],
+      "target": {
+       "id": "ENSG00000160789",
+       "approvedSymbol": "LMNA",
+       "approvedName": "lamin A/C"
+      }
+     },
+     {
+      "score": 0.8986568903892411,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8793756652979133
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8274613634158176
+       },
+       {
+        "id": "literature",
+        "score": 0.9659297195708514
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9344477007896651
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.9032686104297776
+       },
+       {
+        "id": "animal_model",
+        "score": 0.6066837296625911
+       }
+      ],
+      "target": {
+       "id": "ENSG00000185920",
+       "approvedSymbol": "PTCH1",
+       "approvedName": "patched 1"
+      }
+     },
+     {
+      "score": 0.8985325306647194,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9429200849832253
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9027842819406134
+       },
+       {
+        "id": "literature",
+        "score": 0.9673295243021702
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9291304983535139
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.42555155832813474
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8678461884065979
+       }
+      ],
+      "target": {
+       "id": "ENSG00000155657",
+       "approvedSymbol": "TTN",
+       "approvedName": "titin"
+      }
+     },
+     {
+      "score": 0.8982751749485016,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.902915304128131
+       },
+       {
+        "id": "clinical",
+        "score": 0.9734050647284209
+       },
+       {
+        "id": "literature",
+        "score": 0.968987938355278
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.927671056989729
+       },
+       {
+        "id": "somatic_mutation",
+        "score": 0.6228419891197061
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8989121810380524
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198947",
+       "approvedSymbol": "DMD",
+       "approvedName": "dystrophin"
+      }
+     },
+     {
+      "score": 0.8982611665453514,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8993390893678442
+       },
+       {
+        "id": "clinical",
+        "score": 0.7605889756785392
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.3532657303300912
+       },
+       {
+        "id": "literature",
+        "score": 0.5934784879231275
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9722468680127456
+       },
+       {
+        "id": "animal_model",
+        "score": 0.6166948877225532
+       }
+      ],
+      "target": {
+       "id": "ENSG00000100299",
+       "approvedSymbol": "ARSA",
+       "approvedName": "arylsulfatase A"
+      }
+     },
+     {
+      "score": 0.898203600764901,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.49812025265768695
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.865457038266544
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9241917138458995
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.9252977006153573
+       }
+      ],
+      "target": {
+       "id": "ENSG00000173540",
+       "approvedSymbol": "GMPPB",
+       "approvedName": "GDP-mannose pyrophosphorylase B"
+      }
+     },
+     {
+      "score": 0.8981019805334569,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.9334416753957335
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.5394526017044479
+       },
+       {
+        "id": "literature",
+        "score": 0.386990771411786
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9516745747986975
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5897710122954838
+       }
+      ],
+      "target": {
+       "id": "ENSG00000127980",
+       "approvedSymbol": "PEX1",
+       "approvedName": "peroxisomal biogenesis factor 1"
+      }
+     },
+     {
+      "score": 0.8980843382419986,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8930621151376067
+       },
+       {
+        "id": "clinical",
+        "score": 0.9875241795567575
+       },
+       {
+        "id": "literature",
+        "score": 0.8674435258249591
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9485418070974055
+       },
+       {
+        "id": "animal_model",
+        "score": 0.9074314789761
+       }
+      ],
+      "target": {
+       "id": "ENSG00000111262",
+       "approvedSymbol": "KCNA1",
+       "approvedName": "potassium voltage-gated channel subfamily A member 1"
+      }
+     },
+     {
+      "score": 0.89723092222097,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7728342425643107
+       },
+       {
+        "id": "animal_model",
+        "score": 0.989732899968606
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9628775918874606
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.9059735579549123
+       }
+      ],
+      "target": {
+       "id": "ENSG00000134376",
+       "approvedSymbol": "CRB1",
+       "approvedName": "crumbs cell polarity complex component 1"
+      }
+     },
+     {
+      "score": 0.896698838033908,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.8659122222678802
+       },
+       {
+        "id": "clinical",
+        "score": 0.6094506246056501
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7024172823771766
+       },
+       {
+        "id": "literature",
+        "score": 0.9008880466503504
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9666708544846313
+       },
+       {
+        "id": "animal_model",
+        "score": 0.8729377361296216
+       }
+      ],
+      "target": {
+       "id": "ENSG00000101986",
+       "approvedSymbol": "ABCD1",
+       "approvedName": "ATP binding cassette subfamily D member 1"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

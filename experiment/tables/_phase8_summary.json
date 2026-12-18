@@ -1,0 +1,40 @@
+{
+ "nodes": 136,
+ "edges": 198,
+ "node_types": {
+  "compound": 1,
+  "protein": 28,
+  "pathway": 6,
+  "disease": 99,
+  "variant": 2
+ },
+ "relation_classes": {
+  "OBSERVED": 175,
+  "INFERRED": 23
+ },
+ "diseases_sharing_track_a_genes": 99,
+ "shared_node_rank_status": "VARIED",
+ "top_degree": [
+  [
+   "SLC6A3",
+   69
+  ],
+  [
+   "SLC6A2",
+   66
+  ],
+  [
+   "SLC6A4",
+   63
+  ],
+  [
+   "Methylphenidate",
+   3
+  ],
+  [
+   "SLC-mediated transport of neurotransmitters",
+   3
+  ]
+ ],
+ "safety_note": "shared-node counts are not used for risk ranking"
+}

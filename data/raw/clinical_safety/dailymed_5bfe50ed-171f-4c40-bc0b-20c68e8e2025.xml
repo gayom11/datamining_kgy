@@ -1,0 +1,1759 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="cd35401f-c6dc-4a68-9500-00816373e9c1"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use Methylphenidate Hydrochloride Chewable Tablets safely and effectively. See full prescribing information for Methylphenidate Hydrochloride Chewable Tablets<br/>Methylphenidate Hydrochloride Chewable Tablets, for oral use, CII<br/>Initial U.S. Approval: 1955<br/>
+   </title>
+   <effectiveTime value="20260812"/>
+   <setId root="5bfe50ed-171f-4c40-bc0b-20c68e8e2025"/>
+   <versionNumber value="9"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="089153071" root="1.3.6.1.4.1.519.1"/>
+            <name>Lupin Pharmaceuticals,Inc.</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <id extension="793518643" root="1.3.6.1.4.1.519.1"/>
+                  <name>Novel Laboratories, Inc.</name>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id extension="793518643" root="1.3.6.1.4.1.519.1"/>
+                        <name>Novel Laboratories, Inc.</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C25391" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANALYSIS"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-570" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C25391" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANALYSIS"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-571" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C25391" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANALYSIS"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-572" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="MANUFACTURE"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-570" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="MANUFACTURE"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-571" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="MANUFACTURE"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-572" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C84731" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PACK"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-570" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C84731" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PACK"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-571" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C84731" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="PACK"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="43386-572" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="b7e30db4-fb09-4251-a764-c2cf4d6bbd80"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL Product Data Elements Section"/>
+               <effectiveTime value="20260812"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="43386-570" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Methylphenidate Hydrochloride</name>
+                        <formCode code="C42893" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, CHEWABLE"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Methylphenidate Hydrochloride</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="2.5" unit="mg"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="4B3SC438HI" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>METHYLPHENIDATE HYDROCHLORIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="207ZZ9QZ49" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>METHYLPHENIDATE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="Z0H242BBR1" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ASPARTAME</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="XJ6S9RV06F" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MALTOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CELLULOSE, MICROCRYSTALLINE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="E4GA8884NN" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>PHOSPHORIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STEARIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="100" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="43386-570-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C96974" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20150406"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA204115" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20150406"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <policy classCode="DEADrugSchedule">
+                           <code code="C48675" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CII"/>
+                        </policy>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="WHITE"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C73391" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="GRAPE" xsi:type="CE"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="PQ" value="7" unit="mm"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="INT" value="1"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">NL;570</value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="43386-571" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Methylphenidate Hydrochloride</name>
+                        <formCode code="C42893" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, CHEWABLE"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Methylphenidate Hydrochloride</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="5" unit="mg"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="4B3SC438HI" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>METHYLPHENIDATE HYDROCHLORIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="207ZZ9QZ49" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>METHYLPHENIDATE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="Z0H242BBR1" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ASPARTAME</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="XJ6S9RV06F" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MALTOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CELLULOSE, MICROCRYSTALLINE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="E4GA8884NN" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>PHOSPHORIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STEARIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="100" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="43386-571-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C96974" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20150406"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA204115" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20150406"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <policy classCode="DEADrugSchedule">
+                           <code code="C48675" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CII"/>
+                        </policy>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="WHITE"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C73391" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="GRAPE" xsi:type="CE"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="PQ" value="10" unit="mm"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="INT" value="1"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">NL;571</value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="43386-572" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Methylphenidate Hydrochloride</name>
+                        <formCode code="C42893" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET, CHEWABLE"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Methylphenidate Hydrochloride</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="10" unit="mg"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="4B3SC438HI" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>METHYLPHENIDATE HYDROCHLORIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="207ZZ9QZ49" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>METHYLPHENIDATE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="Z0H242BBR1" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ASPARTAME</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="XJ6S9RV06F" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MALTOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CELLULOSE, MICROCRYSTALLINE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="E4GA8884NN" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>PHOSPHORIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="O8232NY3SJ" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STARCH, CORN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="4ELV7Z65AP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>STEARIC ACID</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="100" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="43386-572-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C96974" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20150406"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic classCode="OBS">
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CE"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA204115" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20150406"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <policy classCode="DEADrugSchedule">
+                           <code code="C48675" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CII"/>
+                        </policy>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="WHITE"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLFLAVOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C73391" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="GRAPE" xsi:type="CE"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="PQ" value="13" unit="mm"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="INT" value="1"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">NL;572</value>
+                        </characteristic>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="ID1">
+               <id root="ff4e5b0a-1d5c-4cca-ba41-b7a5f7ce2c04"/>
+               <code code="34066-1" codeSystem="2.16.840.1.113883.6.1" displayName="BOXED WARNING SECTION"/>
+               <title>BOXED WARNING</title>
+               <text>
+                  <paragraph ID="ID2">
+                     <content styleCode="bold">WARNING: ABUSE, MISUSE, AND ADDICTION</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Methylphenidate hydrochloride chewable tablets has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction. Misuse and abuse of CNS stimulants, including methylphenidate hydrochloride chewable tablets, can result in overdose and death <content styleCode="italics">[see Overdosage (10)]</content>, and this risk is increased with higher doses or unapproved methods of administration, such as snorting or injection.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Before prescribing methylphenidate hydrochloride chewable tablets, assess each patient's risk for abuse, misuse, and addiction. Educate patients and their families about these risks, proper storage of the drug, and proper disposal of any unused drug. Throughout methylphenidate hydrochloride chewable tablets treatment, reassess each patient's risk of abuse, misuse, and addiction and frequently monitor for signs and symptoms of abuse, misuse, and addiction <content styleCode="italics">[see Warnings and Precautions (5.1) and Drug Abuse and Dependence (9.2)]</content>.</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20250204"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph ID="ID4">
+                           <content styleCode="bold">WARNING: ABUSE, MISUSE, AND ADDICTION</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">
+                              <content styleCode="italics">See full prescribing information for complete boxed warning.</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Methylphenidate hydrochloride chewable tablets</content>
+                           <content styleCode="bold"> has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction. Misuse and abuse of CNS stimulants, including methylphenidate hydrochloride chewable tablets, can result in overdose and death (5.1, 9.2, 10):</content>
+                        </paragraph>
+                        <list listType="unordered" ID="ID5" styleCode="Disc">
+                           <item>
+                              <content styleCode="bold">Before prescribing methylphenidate hydrochloride chewable tablets, assess each patient's risk for abuse, misuse, and addiction.</content>
+                           </item>
+                           <item>
+                              <content styleCode="bold">Educate patients and their families about these risks, proper storage of the drug, and proper disposal of any unused drug.</content>
+                           </item>
+                           <item>
+                              <content styleCode="bold">Throughout treatment, reassess each patient's risk and frequently monitor for signs and symptoms of abuse, misuse, and addiction.</content>
+                           </item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="ID122">
+               <id root="89f22676-630f-49cc-8695-cace5f430520"/>
+               <code code="43683-2" codeSystem="2.16.840.1.113883.6.1" displayName="RECENT MAJOR CHANGES SECTION"/>
+               <title>RECENT MAJOR CHANGES</title>
+               <effectiveTime value="20260812"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph ID="ID124">Contraindications (4) ……………………….… 08/2026</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="ID6">
+               <id root="65906be7-d6d0-4ddc-8003-bc123ff84026"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <paragraph ID="ID7">Methylphenidate hydrochloride chewable tablets is indicated for the treatment of:</paragraph>
+                  <list listType="unordered" ID="ID8" styleCode="Disc">
+                     <item>Attention Deficit Hyperactivity Disorder (ADHD) in patients 6 years of age and older</item>
+                     <item>Narcolepsy</item>
+                  </list>
+               </text>
+               <effectiveTime value="20260812"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph ID="ID10">Methylphenidate hydrochloride chewable tablets are a central nervous system (CNS) stimulant indicated for the treatment of:</paragraph>
+                        <list listType="unordered" ID="ID11" styleCode="Disc">
+                           <item>Attention Deficit Hyperactivity Disorder (ADHD) in patients 6 years of age and older (1)</item>
+                           <item>Narcolepsy (1)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="ID12">
+               <id root="518bbaeb-732c-4bb3-b2bb-1a3d243beded"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <effectiveTime value="20250204"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" ID="ID21" styleCode="Disc">
+                           <item>Pediatric Patients 6 Years and Older: Start with 5 mg twice daily (before breakfast and lunch); titrate the dose in weekly increments of 5 mg to 10 mg. Daily dosages above 60 mg are not recommended. (2.2)</item>
+                           <item>Adults: Administer in divided doses 2 or 3 times daily, preferably 30 to 45 minutes before meals. Maximum recommended daily dosage is 60 mg. (2.2)</item>
+                           <item>Administer with at least 8 ounces (a full glass) of water or other fluid. (2.2)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="ID13">
+                     <id root="dd4085af-4ee4-4460-9284-09d41595ecb4"/>
+                     <title>2.1 Pretreatment Screening</title>
+                     <text>
+                        <paragraph ID="ID14">Prior to treating patients with methylphenidate hydrochloride chewable tablets, assess:</paragraph>
+                        <list listType="unordered" ID="ID15" styleCode="Disc">
+                           <item>for the presence of cardiac disease (i.e.,      perform a careful history, family history of sudden death or ventricular      arrhythmia, and physical exam) <content styleCode="italics">[see Warnings and Precautions (5.2)]</content>.</item>
+                           <item>the family history and clinically evaluate      patients for motor or verbal tics or Tourette's syndrome before      initiating methylphenidate hydrochloride chewable tablets <content styleCode="italics">[see Warnings      and Precautions (5.10)]</content>.</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID16">
+                     <id root="4f8f26fc-d908-4b7c-a941-966a94a47936"/>
+                     <title>2.2 Recommended Dosage and Administration Information</title>
+                     <text>
+                        <paragraph ID="ID17">
+                           <content styleCode="underline">Pediatric Patients 6 years and Older</content>
+                        </paragraph>
+                        <paragraph>The recommended starting dosage is 5 mg orally twice daily before breakfast and lunch (preferably 30 to 45 minutes before meals). Increase the dosage gradually, in increments of 5 mg to 10 mg weekly. Daily dosage above 60 mg is not recommended.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Adults</content>
+                        </paragraph>
+                        <paragraph>Administer orally in divided doses 2 or 3 times daily, preferably 30 to 45 minutes before meals. The maximum recommended dosage is 60 mg daily. The average dosage is 20 to 30 mg daily. For adult patients who are unable to sleep if medication is taken late in the day, administer the last dose before 6 p.m.</paragraph>
+                        <paragraph>Administer methylphenidate hydrochloride chewable tablets with at least 8 ounces (a full glass) of water or other fluid. Do not swallow whole. Taking this product without enough liquid may cause choking <content styleCode="italics">[see Warnings and Precautions (5.11)]</content>.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID18">
+                     <id root="2bc03502-371b-4eab-9ecd-9ec27ea5da7f"/>
+                     <title>2.3 Dosage Reduction and Discontinuation</title>
+                     <text>
+                        <paragraph ID="ID19">If paradoxical aggravation of symptoms or other adverse reactions occur, reduce dosage, or, if necessary, discontinue methylphenidate hydrochloride chewable tablets. If improvement is not observed after appropriate dosage adjustment over a one-month period, discontinue methylphenidate hydrochloride chewable tablets.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID22">
+               <id root="7efb88c6-445d-4f72-aef2-fb85114832bf"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <paragraph ID="ID23">Chewable tablets:</paragraph>
+                  <list listType="unordered" ID="ID24" styleCode="Disc">
+                     <item>Each methylphenidate hydrochloride chewable tablet 2.5 mg is available as a white colored, grape flavored round, flat faced, beveled edge tablet debossed with "NL" above and "570" below on the one side and plain on the other side.</item>
+                     <item>Each methylphenidate hydrochloride chewable tablet 5 mg is available as a white colored, grape flavored round, flat faced, beveled edge tablet debossed with "NL" above and "571" below on the one side and plain on the other side.</item>
+                     <item>Each methylphenidate hydrochloride chewable tablet 10mg is available as a white colored, grape flavored round, flat faced, beveled edge tablet debossed with "NL" above and "572" below on the one side and plain on the other side.</item>
+                  </list>
+               </text>
+               <effectiveTime value="20250204"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph ID="ID26">Chewable tablets: 2.5 mg, 5 mg, and 10 mg. (3)</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="ID27">
+               <id root="e98e910f-1d10-4591-ac9d-484f8efcf7bd"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <text>
+                  <paragraph ID="ID28">Methylphenidate hydrochloride chewable tablets are contraindicated in patients:</paragraph>
+                  <list listType="unordered" ID="ID29" styleCode="Disc">
+                     <item>with a known hypersensitivity to methylphenidate or other components of methylphenidate hydrochloride chewable tablets. Hypersensitivity reactions such as angioedema and anaphylactic reactions have been reported in patients treated with methylphenidate <content styleCode="italics">[see Adverse Reactions (6)]</content>.</item>
+                     <item>receiving concomitant treatment with monoamine oxidase inhibitors (MAOIs), and also within 14 days following discontinuation of treatment with a MAOI, because of the risk of hypertensive crisis <content styleCode="italics">[see Drug Interactions (7.1)]</content>.</item>
+                     <item>patients with pheochromocytoma or a history of pheochromocytoma. Serious reactions, including elevated blood pressure and tachyarrhythmia, have been reported in patients with pheochromocytoma or a history of pheochromocytoma who received an amphetamine product.</item>
+                  </list>
+               </text>
+               <effectiveTime value="20260812"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph ID="ID125">Methylphenidate hydrochloride chewable tablets are contraindicated in patients:</paragraph>
+                        <list listType="unordered" ID="ID31" styleCode="Disc">
+                           <item>Known hypersensitivity to methylphenidate or other components of methylphenidate hydrochloride chewable tablets (4)</item>
+                           <item>Concurrent treatment with a monoamine oxidase inhibitor (MAOI), or use of an MAOI within the preceding 14 days (4)</item>
+                           <item>Patients with pheochromocytoma or a history of pheochromocytoma (4)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="ID32">
+               <id root="64c3eff8-47dc-454a-bef0-89950875b896"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <effectiveTime value="20250204"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" ID="ID58" styleCode="Disc">
+                           <item>Risks to Patients with Serious Cardiac Disease: Avoid use in patients with known structural cardiac abnormalities, cardiomyopathy, serious cardiac arrhythmias, coronary artery disease, or other serious cardiac disease. (5.2)</item>
+                           <item>Increased Blood Pressure and Heart Rate: Monitor blood pressure and pulse. (5.3)</item>
+                           <item>Psychiatric Adverse Reactions: Prior to initiating methylphenidate hydrochloride chewable tablets, screen patients for risk factors for developing a manic episode. If new psychotic or manic symptoms occur, consider discontinuing methylphenidate hydrochloride chewable tablets. (5.4)</item>
+                           <item>Priapism: If abnormally sustained or frequent and painful erections occur, patients should seek immediate medical attention. (5.5)</item>
+                           <item>Peripheral Vasculopathy, including Raynaud's Phenomenon: Careful observation for digital changes is necessary during methylphenidate hydrochloride chewable tablets treatment. Further clinical evaluation (e.g., rheumatology referral) may be appropriate for patients who develop signs or symptoms of peripheral vasculopathy. (5.6)</item>
+                           <item>Long-Term Suppression of Growth in Pediatric Patients: Closely monitor growth (height and weight) in pediatric patients. Pediatric patients not growing or gaining height or weight as expected may need to have their treatment interrupted. (5.7)</item>
+                           <item>Acute Angle Closure Glaucoma: Methylphenidate hydrochloride chewable tablets-treated patients considered at risk for acute angle closure glaucoma (e.g., patients with significant hyperopia) should be evaluated by an ophthalmologist. (5.8)</item>
+                           <item>Increased Intraocular Pressure (IOP) and Glaucoma: Prescribe methylphenidate hydrochloride chewable tablets to patients with open-angle glaucoma or abnormally increased IOP only if the benefit of treatment is considered to outweigh the risk. Closely monitor patients with a history of increased IOP or open-angle glaucoma. (5.9)</item>
+                           <item>Motor and Verbal Tics, and Worsening of Tourette's Syndrome: Before initiating methylphenidate hydrochloride chewable tablets, assess the family history and clinically evaluate patients for tics or Tourette's syndrome. Regularly monitor patients for the emergence or worsening of tics or Tourette's syndrome. Discontinue treatment if clinically appropriate. (5.10)</item>
+                           <item>Risk of Choking: Taking this product without enough liquid may cause choking. Discontinue methylphenidate hydrochloride chewable tablets and seek immediate medical attention if chest pain, vomiting, difficulty in swallowing, or difficulty in breathing occur after administration. (5.11)</item>
+                           <item>Risks in Patients with Phenylketonuria: Methylphenidate hydrochloride chewable tablets contains phenylalanine which can be harmful to patients with phenylketonuria. (5.12)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="ID33">
+                     <id root="f9d4df8d-d39b-4681-bb52-ff46bc3c13e6"/>
+                     <title>5.1 Abuse, Misuse, and Addiction</title>
+                     <text>
+                        <paragraph ID="ID34">Methylphenidate hydrochloride chewable tablets has a high potential for abuse and misuse. The use of methylphenidate hydrochloride chewable tablets exposes individuals to the risks of abuse and misuse, which can lead to the development of a substance use disorder, including addiction. Methylphenidate hydrochloride chewable tablets can be diverted for non-medical use into illicit channels or distribution <content styleCode="italics">[see Drug Abuse and Dependence (9.2, 9.3)]</content>. Misuse and abuse of CNS stimulants, including methylphenidate hydrochloride chewable tablets, can result in overdose and death <content styleCode="italics">[see Overdosage (10)]</content>, and this risk is increased with higher doses or unapproved methods of administration, such as snorting or injection.</paragraph>
+                        <paragraph>Before prescribing methylphenidate hydrochloride chewable tablets, assess each patient's risk for abuse, misuse, and addiction. Educate patients and their families about these risks and proper disposal of any unused drug. Advise patients to store methylphenidate hydrochloride chewable tablets in a safe place, preferably locked, and instruct patients to not give methylphenidate hydrochloride chewable tablets to anyone else. Throughout methylphenidate hydrochloride chewable tablet treatment, reassess each patient's risk of abuse, misuse, and addiction and frequently monitor for signs and symptoms of abuse, misuse, and addiction.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID35">
+                     <id root="35a440c5-7625-4c08-96c0-e1246fb699c7"/>
+                     <title>5.2 Risks to Patients with Serious Cardiac Disease</title>
+                     <text>
+                        <paragraph ID="ID36">Sudden death has been reported in patients with structural cardiac abnormalities or other serious cardiac disease who were taking CNS stimulants at the recommended ADHD dosage.</paragraph>
+                        <paragraph>Avoid methylphenidate hydrochloride chewable tablets use in patients with known structural cardiac abnormalities, cardiomyopathy, serious cardiac arrhythmia, coronary artery disease, or other serious cardiac disease.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID37">
+                     <id root="6ae6ebad-9aa4-43be-80dc-c105675b9daa"/>
+                     <title>5.3 Increased Blood Pressure and Heart Rate</title>
+                     <text>
+                        <paragraph ID="ID38">CNS stimulants cause an increase in blood pressure (mean increase approximately 2 to 4 mmHg) and heart rate (mean increase approximately 3 to 6 bpm). Some patients may have larger increases.</paragraph>
+                        <paragraph>Monitor all methylphenidate hydrochloride chewable tablets-treated patients for hypertension and tachycardia.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID39">
+                     <id root="5650ffa2-09d4-40dd-a4a3-2d5cb94b000c"/>
+                     <title>5.4 Psychiatric Adverse Reactions</title>
+                     <text>
+                        <paragraph ID="ID40">
+                           <content styleCode="underline">Exacerbation of Pre-Existing Psychosis</content>
+                        </paragraph>
+                        <paragraph>CNS stimulants may exacerbate symptoms of behavior disturbance and thought disorder in patients with a pre-existing psychotic disorder.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Induction of a Manic Episode in Patients with Bipolar Disorder</content>
+                        </paragraph>
+                        <paragraph>CNS stimulants may induce a manic or mixed episode in patients. Prior to initiating methylphenidate hydrochloride chewable tablets treatment, screen patients for risk factors for developing a manic episode (e.g., comorbid or history of depressive symptoms or a family history of suicide, bipolar disorder, and depression).</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">New Psychotic or Manic Symptoms</content>
+                        </paragraph>
+                        <paragraph>CNS stimulants, at the recommended dosage, may cause psychotic or manic symptoms (e.g., hallucinations, delusional thinking, or mania) in patients without a prior history of psychotic illness or mania. In a pooled analysis of multiple short-term, placebo-controlled studies of CNS stimulants, psychotic or manic symptoms occurred in approximately 0.1% of CNS stimulant-treated patients compared to 0% of placebo- treated patients. If such symptoms occur, consider discontinuing methylphenidate hydrochloride chewable tablets.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID41">
+                     <id root="b1561265-dddb-4aa9-ae65-7b688b7e5ece"/>
+                     <title>5.5 Priapism</title>
+                     <text>
+                        <paragraph ID="ID42">Prolonged and painful erections, sometimes requiring surgical intervention, have been reported with methylphenidate use in both adult and pediatric male patients. Although priapism was not reported with methylphenidate initiation, it developed after some time on methylphenidate, often subsequent to an increase in dosage. Priapism also occurred during a methylphenidate withdrawal (drug holidays or during discontinuation).</paragraph>
+                        <paragraph>Methylphenidate hydrochloride chewable tablets-treated patients who develop abnormally sustained or frequent and painful erections should seek immediate medical attention.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID43">
+                     <id root="e17bebf7-da46-44ff-bbd2-9e81415bccf6"/>
+                     <title>5.6 Peripheral Vasculopathy, including Raynaud’s Phenomenon</title>
+                     <text>
+                        <paragraph ID="ID44">CNS stimulants, such as methylphenidate hydrochloride chewable tablets, used to treat ADHD are associated with peripheral vasculopathy, including Raynaud's phenomenon. Signs and symptoms are usually intermittent and mild; however, sequelae have included digital ulceration and/or soft tissue breakdown. Effects of peripheral vasculopathy, including Raynaud's phenomenon, were observed in postmarketing reports and at the therapeutic dosages of CNS stimulants in all age groups throughout the course of treatment. Signs and symptoms generally improved after reduction or discontinuation of the CNS stimulant.</paragraph>
+                        <paragraph>Careful observation for digital changes is necessary during methylphenidate hydrochloride chewable tablets treatment. Further clinical evaluation (e.g., rheumatology referral) may be appropriate for methylphenidate hydrochloride chewable tablets-treated patients who develop signs or symptoms of peripheral vasculopathy.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID45">
+                     <id root="93423f13-3e78-4c0e-ab1f-24d454628c78"/>
+                     <title>5.7 Long-Term Suppression of Growth in Pediatric Patients</title>
+                     <text>
+                        <paragraph ID="ID46">CNS stimulants have been associated with weight loss and slowing of growth rate in pediatric patients.</paragraph>
+                        <paragraph>Careful follow-up of weight and height in pediatric patients ages 7 to 10 years who were randomized to either methylphenidate or non-medication treatment groups over 14 months, as well as in naturalistic subgroups of newly methylphenidate-treated and non- medication treated pediatric patients over 36 months (to the ages of 10 to 13 years), suggests that pediatric patients who received methylphenidate for 7 days per week throughout the year) had a temporary slowing in growth rate (on average, a total of about 2 cm less growth in height and 2.7 kg less growth in weight over 3 years), without evidence of growth rebound during this development period.</paragraph>
+                        <paragraph>Closely monitor growth (weight and height) in methylphenidate hydrochloride chewable tablets-treated pediatric patients. Pediatric patients who are not growing or gaining height or weight as expected may need to have their treatment interrupted.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID47">
+                     <id root="01b8b1ae-f55e-42c8-96cc-0c983d7b4c39"/>
+                     <title>5.8 Acute Angle Closure Glaucoma</title>
+                     <text>
+                        <paragraph ID="ID48">There have been reports of angle closure glaucoma associated with methylphenidate treatment. Although the mechanism is not clear, methylphenidate hydrochloride chewable tablets-treated patients considered at risk for acute angle closure glaucoma (e.g., patients with significant hyperopia) should be evaluated by an ophthalmologist.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID49">
+                     <id root="c8c1891b-51c3-483e-9f08-9e3f3736c334"/>
+                     <title>5.9 Increased Intraocular Pressure and Glaucoma</title>
+                     <text>
+                        <paragraph ID="ID50">There have been reports of an elevation of intraocular pressure (IOP) associated with methylphenidate treatment <content styleCode="italics">[see Adverse Reactions (6)]</content>.</paragraph>
+                        <paragraph>Prescribe methylphenidate hydrochloride chewable tablets to patients with open-angle glaucoma or abnormally increased IOP only if the benefit of treatment is considered to outweigh the risk. Closely monitor methylphenidate hydrochloride chewable tablets-treated patients with a history of abnormally increased IOP or open angle glaucoma.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID51">
+                     <id root="029203b3-04f4-4360-b254-8d988bf63de0"/>
+                     <title>5.10 Motor and Verbal Tics, and Worsening of Tourette’s Syndrome</title>
+                     <text>
+                        <paragraph ID="ID52">CNS stimulants, including methylphenidate, have been associated with the onset or exacerbation of motor and verbal tics. Worsening of Tourette's syndrome has also been reported <content styleCode="italics">[see Adverse Reactions (6)]</content>.</paragraph>
+                        <paragraph>Before initiating methylphenidate hydrochloride chewable tablets, assess the family history and clinically evaluate patients for tics or Tourette's syndrome. Regularly monitor methylphenidate hydrochloride chewable tablets-treated patients for the emergence or worsening of tics or Tourette's syndrome, and discontinue treatment if clinically appropriate.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID53">
+                     <id root="896791ff-cae0-4f8b-975a-b6b54337b3f8"/>
+                     <title>5.11 Risk of Choking</title>
+                     <text>
+                        <paragraph ID="ID54">Methylphenidate hydrochloride chewable tablets may swell and block the throat or esophagus which can cause the patient to choke. Avoid use of methylphenidate hydrochloride chewable tablets in patients who have difficulty swallowing. Administer with at least 8 ounces of fluid <content styleCode="italics">[see Dosage and Administration (2.2)]</content>. Discontinue methylphenidate hydrochloride chewable tablets and seek immediate medical attention if chest pain, vomiting, difficulty in swallowing, or difficulty in breathing occur after administration.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID55">
+                     <id root="1bc49180-22bd-4469-b425-2572a155050f"/>
+                     <title>5.12 Risks in Patients with Phenylketonuria</title>
+                     <text>
+                        <paragraph ID="ID56">Phenylalanine can be harmful to patients with phenylketonuria (PKU). Methylphenidate hydrochloride chewable tablets contain phenylalanine, a component of aspartame. Each 2.5 mg methylphenidate hydrochloride chewable tablets contains 0.42 mg of phenylalanine; each 5.0 mg methylphenidate hydrochloride chewable tablet contains 0.84 mg of phenylalanine, and each 10.0 mg methylphenidate hydrochloride chewable tablet contains 1.68 mg of phenylalanine. Before prescribing methylphenidate hydrochloride chewable tablets to a patient with PKU, consider the combined daily amount of phenylalanine from all sources, including methylphenidate hydrochloride chewable tablets.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID59">
+               <id root="24e8dd9d-3635-4783-9465-d78f078a973c"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <text>
+                  <paragraph ID="ID60">The following are discussed in more detail in other sections of the labeling:</paragraph>
+                  <list listType="unordered" ID="ID61" styleCode="Disc">
+                     <item>Abuse, Misuse, and Addiction <content styleCode="italics">[see Boxed Warning, Warnings and Precautions (5.1), Drug Abuse and Dependence (9.2, 9.3)]</content>
+                     </item>
+                     <item>Known hypersensitivity to methylphenidate or other ingredients of methylphenidate hydrochloride chewable tablets <content styleCode="italics">[see Contraindications (4), Drug Interactions (7)]</content>
+                     </item>
+                     <item>Hypertensive crisis when used concomitantly with monoamine oxidase inhibitors</item>
+                     <item>Risks to Patients with Serious Cardiac Disease <content styleCode="italics">[see Warnings and Precautions (5.2)]</content>
+                     </item>
+                     <item>Increased Blood Pressure and Heart Rate <content styleCode="italics">[see Warnings and Precautions (5.3)]</content>
+                     </item>
+                     <item>Psychiatric Adverse Reactions <content styleCode="italics">[see Warnings and Precautions (5.4)]</content>
+                     </item>
+                     <item>Priapism <content styleCode="italics">[see Warnings and Precautions (5.5)]</content>
+                     </item>
+                     <item>Peripheral Vasculopathy, including Raynaud's Phenomenon <content styleCode="italics">[see Warnings and Precautions (5.6)]</content>
+                     </item>
+                     <item>Long-Term Suppression of Growth in Pediatric Patients <content styleCode="italics">[see Warnings and Precautions (5.7)]</content>
+                     </item>
+                     <item>Acute Angle Closure Glaucoma <content styleCode="italics">[see Warnings and Precautions (5.8)]</content>
+                     </item>
+                     <item>Increased Intraocular Pressure and Glaucoma <content styleCode="italics">[see Warnings and Precautions (5.9)]</content>
+                     </item>
+                     <item>Motor and Verbal Tics, and Worsening of Tourette's Syndrome <content styleCode="italics">[see Warnings and Precautions (5.10)]</content>
+                     </item>
+                     <item>Risk of Choking <content styleCode="italics">[see Warnings and Precautions (5.11)]</content>
+                     </item>
+                     <item>Risks in Patients with Phenylketonuria <content styleCode="italics">[see Warnings and Precautions (5.12)]</content>
+                     </item>
+                  </list>
+                  <paragraph ID="ID62">The following adverse reactions associated with the use of methylphenidate containing products were identified in other clinical studies, postmarketing reports, or literature. Because some of these reactions were reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Infections and infestations: </content>nasopharyngitis</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Blood and the lymphatic system disorders: </content>leukopenia, thrombocytopenia, anemia, pancytopenia</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Immune system disorders: </content>hypersensitivity reactions, including angioedema and anaphylaxis, auricular swelling, bullous conditions, eruptions, exanthemas</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Metabolism and nutrition disorders: </content>decreased appetite, reduced weight gain and suppression of growth during prolonged use in pediatric patients</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Psychiatric disorders: </content>insomnia, anxiety, restlessness, agitation, psychosis (sometimes with visual and tactile hallucinations), depressed mood, affect lability, mania, disorientation, libido changes</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Nervous system disorders: </content>headache, dizziness, tremor, dyskinesia including choreoathetoid movements, drowsiness, convulsions, cerebral arteritis and/or occlusion, serotonin syndrome in combination with serotonergic drugs, migraine, motor and verbal tics</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Eye disorders: </content>blurred vision, difficulties in visual accommodation, diplopia, mydriasis, increased intraocular pressure</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Cardiac disorders: </content>tachycardia, palpitations, increased blood pressure, arrhythmias, angina pectoris, sudden cardiac death, myocardial infarction, bradycardia, extrasystole</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Respiratory, thoracic and mediastinal disorders: </content>cough, pharyngolaryngeal pain, dyspnea</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Gastrointestinal disorders: </content>dry mouth, nausea, vomiting, abdominal pain, dyspepsia, diarrhea</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">General disorders: </content>fatigue, hyperpyrexia</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Hepatobiliary disorders: </content>abnormal liver function, ranging from transaminase elevation to severe hepatic injury</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Skin and subcutaneous tissue disorders: </content>hyperhidrosis, pruritus, urticaria, exfoliative dermatitis, scalp hair loss, erythema multiforme rash, thrombocytopenic purpura, angioneurotic edema, erythema, fixed drug eruption</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Musculoskeletal and connective tissue disorders: </content>arthralgia, muscle cramps, rhabdomyolysis, myalgia, muscle twitching</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Renal and urinary disorders: </content>hematuria</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Reproductive system and breast disorders: </content>gynecomastia</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Urogenital disorders: </content>priapism</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Vascular disorders: </content>peripheral coldness, Raynaud's phenomenon</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Investigations: </content>weight loss</paragraph>
+               </text>
+               <effectiveTime value="20250204"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph ID="ID64">Common adverse reactions: tachycardia, palpitations, headache, insomnia, anxiety, hyperhidrosis, weight loss, decreased appetite, dry mouth, nausea, and abdominal pain. (6)</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact Lupin Pharmaceuticals, Inc. at 1-866-403-7592 or FDA at 1-800-FDA-1088 or <content styleCode="italics">www.fda.gov/medwatch</content>.</content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="ID65">
+               <id root="3e66e00a-a3ba-4dec-a323-b1da0c6a2c3b"/>
+               <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+               <title>7 DRUG INTERACTIONS</title>
+               <effectiveTime value="20250204"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" ID="ID70" styleCode="Disc">
+                           <item>Antihypertensive Drugs: Monitor blood pressure. Adjust dosage of antihypertensive drug as needed. (7.1)</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="ID66">
+                     <id root="f166c6b6-1495-4e72-ae53-e9bf887a66e8"/>
+                     <title>7.1 Clinically Important Drug Interactions</title>
+                     <text>
+                        <paragraph ID="ID67">Table 1 presents clinically important drug interactions with methylphenidate hydrochloride chewable tablets.</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Caption: Table 1: Drugs Having Clinically Important Interactions with methylphenidate hydrochloride chewable tablets</content>
+                        </paragraph>
+                        <table ID="ID68" width="100%" styleCode="Noautorules">
+                           <col width="25%"/>
+                           <col width="74%"/>
+                           <tbody>
+                              <tr>
+                                 <td colspan="2" valign="top" styleCode="Lrule Toprule Botrule Rrule" align="left"> Monoamine Oxidase Inhibitors (MAOI)<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Clinical Impact:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Concomitant use of MAOIs and CNS stimulants, including methylphenidate hydrochloride chewable tablets, can cause hypertensive crisis. Potential outcomes include death, stroke, myocardial infarction, aortic dissection, ophthalmological complications, eclampsia, pulmonary edema, and renal failure <content styleCode="italics">[see Contraindications (4)]</content> .<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Intervention:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Concomitant use of methylphenidate hydrochloride chewable tablets with monoamine oxidase inhibitors (MAOIs) or within 14 days after discontinuing MAOI treatment is contraindicated.<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left"> Antihypertensive Drugs<br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule"/>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Clinical Impact:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Methylphenidate hydrochloride chewable tablets may decrease the effectiveness of drugs used to treat hypertension <content styleCode="italics">[see Warnings and Precautions (5.3)]</content> .<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Intervention:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Monitor               blood pressure and adjust the dosage of the antihypertensive drug as needed.<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left"> Halogenated Anesthetics<br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule"/>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Clinical Impact:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Concomitant use of halogenated anesthetics and methylphenidate hydrochloride chewable tablets may increase the risk of sudden blood pressure and heart rate increase during surgery.<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Intervention:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Avoid use of methylphenidate hydrochloride chewable tablets in patients being treated with anesthetics on the day of surgery.<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left"> Risperidone<br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule"/>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Clinical Impact:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Combined use of methylphenidate with risperidone when there is a change, whether an increase or decrease, in dosage of either or both medications, may increase the risk of extrapyramidal symptoms (EPS).<br/>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                                    <content styleCode="italics">Intervention:</content>
+                                    <br/>
+                                 </td>
+                                 <td valign="top" styleCode=" Botrule Rrule" align="left"> Monitor for signs of EPS.<br/>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID71">
+               <id root="3f9e2fa6-b06c-4ae5-9a7d-f146b4c31af5"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <effectiveTime value="20250204"/>
+               <component>
+                  <section ID="ID72">
+                     <id root="e8e54e00-7c1f-46ea-8afc-ea5918297517"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <text>
+                        <paragraph ID="ID73">
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>Published studies and postmarketing reports on methylphenidate use during pregnancy have not identified a drug-associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. There may be risks to the fetus associated with the use of CNS stimulants use during pregnancy <content styleCode="italics">(see Clinical Considerations)</content>.</paragraph>
+                        <paragraph>No effects on morphological development were observed in embryo-fetal development studies with oral administration of methylphenidate to pregnant rats and rabbits during organogenesis at doses up to 12 and 19 times, respectively, the maximum recommended human dose (MRHD) of 60 mg/day given to adults on a mg/m<sup>2</sup> basis. However, spina bifida was observed in rabbits at a dose 65 times the MRHD given to adults. A decrease in pup body weight was observed in a pre- and post-natal development study with oral administration of methylphenidate to rats throughout pregnancy and lactation at doses 7 times the MRHD given to adults <content styleCode="italics">(see Data)</content>.</paragraph>
+                        <paragraph>The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Clinical Considerations</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Fetal/Neonatal Adverse Reactions</content>
+                        </paragraph>
+                        <paragraph>CNS stimulants, such as methylphenidate hydrochloride chewable tablets, can cause vasoconstriction and thereby decrease placental perfusion. No fetal and/or neonatal adverse reactions have been reported with the use of therapeutic doses of methylphenidate during pregnancy; however, premature delivery and low birth weight infants have been reported in amphetamine-dependent mothers.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Data</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Animal Data</content>
+                        </paragraph>
+                        <paragraph>In embryo-fetal development studies conducted in rats and rabbits, methylphenidate was administered orally at doses of up to 75 and 200 mg/kg/day, respectively, during the period of organogenesis. Malformations (increased incidence of fetal spina bifida) were observed in rabbits at the highest dose, which is approximately 65 times the MRHD of 60 mg/day given to adults on a mg/m<sup>2</sup> basis. The no effect level for embryo- fetal development in rabbits was 60 mg/kg/day (19 times the MRHD given to adults on a mg/m<sup>2</sup> basis). There was no evidence of morphological development effects in rats, although increased incidences of fetal skeletal variations were seen at the highest dose level (12 times the MRHD of 60 mg/day given to adults on a mg/m<sup>2</sup> basis), which was also maternally toxic. The no effect level for embryo-fetal development in rats was 25 mg/kg/day (4 times the MRHD on a mg/m<sup>2</sup> basis). When methylphenidate was administered to rats throughout pregnancy and lactation at doses of up to 45 mg/kg/day, offspring body weight gain was decreased at the highest dose (7 times the MRHD of 60 mg/day given to adults on a mg/m<sup>2</sup> basis), but no other effects on postnatal development were observed. The no effect level for pre- and postnatal development in rats was 15 mg/kg/day (approximately 2 times the MRHD given to adults on a mg/m<sup>2</sup> basis).</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID74">
+                     <id root="d673ec11-88f1-4a12-918c-57d2989a9d05"/>
+                     <title>8.2 Lactation</title>
+                     <text>
+                        <paragraph ID="ID75">
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>Limited published literature, based on milk sampling from seven mothers reports that methylphenidate is present in human milk, which resulted in infant doses of 0.16% to 0.7% of the maternal weight-adjusted dosage and a milk/plasma ratio ranging between 1.1 and 2.7. There are no reports of adverse effects on the breastfed infant and no effects on milk production. Long-term neurodevelopmental effects on infants from stimulant exposure are unknown. The developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for methylphenidate hydrochloride chewable tablets and any potential adverse effects on the breastfed infant from methylphenidate hydrochloride chewable tablets or from the underlying maternal condition.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Clinical Considerations</content>
+                        </paragraph>
+                        <paragraph>Monitor breastfeeding infants for adverse reactions, such as agitation, insomnia, anorexia, and reduced weight gain.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID76">
+                     <id root="212157d5-167a-48c4-a85c-804df5bc0b79"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <paragraph ID="ID77">The safety and effectiveness of methylphenidate hydrochloride chewable tablets for the treatment of ADHD have been established in pediatric patients six years of age and older. The safety and effectiveness of methylphenidate hydrochloride chewable tablets in pediatric patients under six years of age have not been established. The long-term efficacy of methylphenidate in pediatric patients has not been established.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Long-Term Suppression of Growth</content>
+                        </paragraph>
+                        <paragraph>Growth should be monitored during treatment with stimulants, including methylphenidate hydrochloride chewable tablets. Pediatric patients who are not growing or gaining weight as expected may need to have their treatment interrupted <content styleCode="italics">[see Warnings and Precautions (5.7), Adverse Reactions (6.1)]</content>.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Juvenile Animal Toxicity Data</content>
+                        </paragraph>
+                        <paragraph>In a study conducted in young rats, methylphenidate was administered orally at doses of up to 100 mg/kg/day for 9 weeks, starting early in the postnatal period (postnatal Day 7) and continuing through sexual maturity (postnatal Week 10). When these animals were tested as adults (postnatal Weeks 13 to 14), decreased spontaneous locomotor activity was observed in males and females previously treated with 50 mg/kg/day (approximately 4 times the MRHD of 60 mg/day given to children on a mg/m<sup>2</sup> basis) or greater, and a deficit in the acquisition of a specific learning task was seen in females exposed to the highest dose (8 times the MRHD given to children on a mg/m<sup>2</sup> basis). The no effect level for juvenile neurobehavioral development in rats (5 mg/kg/day) is less than the MRHD given to children on a mg/m<sup>2</sup> basis. The clinical significance of the long-term behavioral effects observed in rats is unknown.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID78">
+                     <id root="0f9b874b-be75-4c6b-b2aa-9d1542d4691f"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph ID="ID79">Methylphenidate hydrochloride chewable tablets has not been studied in the geriatric population.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID80">
+                     <id root="34bf25e1-f968-4a09-a049-50f59baa5e1f"/>
+                     <title>8.6 Renal Impairment</title>
+                     <text>
+                        <paragraph ID="ID81">Methylphenidate hydrochloride chewable tablets has not been studied in patients with renal impairment.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID82">
+               <id root="ff6dd4cb-0c5a-4409-885b-a5c3164e31e6"/>
+               <code code="42227-9" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG ABUSE AND DEPENDENCE SECTION"/>
+               <title>9 DRUG ABUSE AND DEPENDENCE</title>
+               <effectiveTime value="20250204"/>
+               <component>
+                  <section ID="ID83">
+                     <id root="be79091d-befb-49f1-947e-3cc52668e305"/>
+                     <code code="34085-1" codeSystem="2.16.840.1.113883.6.1" displayName="CONTROLLED SUBSTANCE SECTION"/>
+                     <title>9.1 Controlled Substance</title>
+                     <text>
+                        <paragraph ID="ID84">Methylphenidate hydrochloride chewable tablets contains methylphenidate, a Schedule II controlled substance.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID85">
+                     <id root="614a704e-3602-40b4-95f2-c455cf42007e"/>
+                     <code code="34086-9" codeSystem="2.16.840.1.113883.6.1" displayName="ABUSE SECTION"/>
+                     <title>9.2 Abuse</title>
+                     <text>
+                        <paragraph ID="ID86">Methylphenidate hydrochloride chewable tablets has a high potential for abuse and misuse which can lead to the development of a substance use disorder, including addiction <content styleCode="italics">[see Warnings and Precautions (5.1)]</content>. Methylphenidate hydrochloride chewable tablets can be diverted for non-medical use into illicit channels or distribution.</paragraph>
+                        <paragraph>Abuse is the intentional, non-therapeutic use of a drug, even once, to achieve a desired psychological or physiological effect. Misuse is the intentional use, for therapeutic purposes, of a drug by an individual in a way other than prescribed by a healthcare provider or for whom it was not prescribed. Drug addiction is a cluster of behavioral, cognitive, and physiological phenomena that may include a strong desire to take the drug, difficulties in controlling drug use (e.g., continuing drug use despite harmful consequences, giving a higher priority to drug use than other activities and obligations), and possible tolerance or physical dependence.</paragraph>
+                        <paragraph>Misuse and abuse of methylphenidate may cause increased heart rate, respiratory rate, or blood pressure; sweating; dilated pupils; hyperactivity; restlessness; insomnia; decreased appetite; loss of coordination; tremors; flushed skin; vomiting; and/or abdominal pain. Anxiety, psychosis, hostility, aggression, and suicidal or homicidal ideation have also been observed with CNS stimulants abuse and/or misuse. Misuse and abuse of CNS stimulants, including methylphenidate hydrochloride chewable tablets, can result in overdose and death <content styleCode="italics">[see Overdosage (10)]</content>, and this risk is increased with higher doses or unapproved methods of administration, such as snorting or injection.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID87">
+                     <id root="e3d6201e-8b3b-49f6-bee7-ea47e3bbb2c1"/>
+                     <code code="34087-7" codeSystem="2.16.840.1.113883.6.1" displayName="DEPENDENCE SECTION"/>
+                     <title>9.3 Dependence</title>
+                     <text>
+                        <paragraph ID="ID88">
+                           <content styleCode="underline">Physical Dependence</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate hydrochloride chewable tablets may produce physical dependence. Physical dependence is a state that develops as a result of physiological adaptation in response to repeated drug use, manifested by withdrawal signs and symptoms after abrupt discontinuation or a significant dose reduction of a drug.</paragraph>
+                        <paragraph>Withdrawal signs and symptoms after abrupt discontinuation or dose reduction following prolonged use of CNS stimulants including methylphenidate hydrochloride chewable tablets include dysphoric mood; depression; fatigue; vivid, unpleasant dreams; insomnia or hypersomnia; increased appetite; and psychomotor retardation or agitation.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Tolerance</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate hydrochloride chewable tablets may produce tolerance. Tolerance is a physiological state characterized by a reduced response to a drug after repeated administration (i.e., a higher dose of a drug is required to produce the same effect that was once obtained at a lower dose).</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID89">
+               <id root="7f61f523-b397-45ce-8e72-ef8331b3da0a"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>10 OVERDOSAGE</title>
+               <text>
+                  <paragraph ID="ID90">
+                     <content styleCode="underline">Clinical Effects of Overdose</content>
+                  </paragraph>
+                  <paragraph>Overdose of CNS stimulants is characterized by the following sympathomimetic effects:</paragraph>
+                  <list listType="unordered" ID="ID91" styleCode="Disc">
+                     <item>Cardiovascular effects including tachyarrhythmias, and hypertension or hypotension. Vasospasm, myocardial infarction, or aortic dissection may precipitate sudden cardiac death. Takotsubo cardiomyopathy may develop.</item>
+                     <item>CNS effects including psychomotor agitation, confusion, and hallucinations. Serotonin syndrome, seizures, cerebral vascular accidents, and coma may occur.</item>
+                     <item>Life-threatening hyperthermia (temperatures greater than 104°F) and rhabdomyolysis may develop.</item>
+                     <item>Posterior reversible encephalopathy syndrome (PRES) symptoms including headache, altered mental status, hypertension, seizures, and visual disturbances including blindness have occurred in the setting of an amphetamine product overdose. Symptoms of PRES are usually reversible but may evolve into ischemic stroke or cerebral hemorrhage. Diagnosis of PRES should be confirmed by radiological procedure (e.g., MRI).</item>
+                  </list>
+                  <paragraph ID="ID92">
+                     <content styleCode="underline">Overdose Management</content>
+                  </paragraph>
+                  <paragraph>Consider the possibility of multiple drug ingestion. Because methylphenidate has a large volume of distribution and is rapidly metabolized, dialysis is not useful. Consider contacting the Poison Help line (1-800-222-1222) or a medical toxicologist for additional overdose management recommendations.</paragraph>
+               </text>
+               <effectiveTime value="20260812"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID93">
+               <id root="aad5e4e5-c6b4-4eeb-ac4a-027f232b1a23"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <paragraph ID="ID94">Methylphenidate hydrochloride is a mild central nervous system (CNS) stimulant, available as 2.5 mg, 5 mg and 10 mg chewable tablets for oral administration. Methylphenidate hydrochloride is methyl α-phenyl-2-piperidineacetate hydrochloride, and its structural formula is</paragraph>
+                  <renderMultiMedia referencedObject="MM1"/>
+                  <paragraph ID="ID96">Methylphenidate hydrochloride USP is a white to off-white powder. Its solutions are acid to litmus. It is soluble in water, alcohol, and chloroform.</paragraph>
+                  <paragraph>Each methylphenidate hydrochloride chewable tablet, for oral administration, contains 2.5 mg, 5 mg or 10 mg of methylphenidate hydrochloride USP. In addition, methylphenidate hydrochloride chewable tablets also contain the following inactive ingredients: aspartame, maltose, microcrystalline cellulose, grape flavor, pregelatinized starch, phosphoric acid, and stearic acid.</paragraph>
+               </text>
+               <effectiveTime value="20250204"/>
+               <component>
+                  <observationMedia ID="MM1">
+                     <text>Methylphenidate hydrochloride</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="466cd542-8283-4957-a9c7-866cc7ec7632-05.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID97">
+               <id root="236fd681-08ef-4f2c-8282-e8098a2a6c53"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <effectiveTime value="20250204"/>
+               <component>
+                  <section ID="ID98">
+                     <id root="4678696e-c85f-4199-8b04-23495f8e756c"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1 Mechanism of Action</title>
+                     <text>
+                        <paragraph ID="ID99">Methylphenidate hydrochloride is a central nervous system (CNS) stimulant. The mode of therapeutic action in ADHD and narcolepsy is not known.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID100">
+                     <id root="d00ddb36-00d2-43aa-8015-165c22ebe3ac"/>
+                     <code code="43681-6" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACODYNAMICS SECTION"/>
+                     <title>12.2 Pharmacodynamics</title>
+                     <text>
+                        <paragraph ID="ID101">Methylphenidate is a racemic mixture comprised of the <content styleCode="italics">d- </content>and <content styleCode="italics">l-threo </content>enantiomers. The <content styleCode="italics">d-threo </content>enantiomer is more pharmacologically active than the <content styleCode="italics">l-threo </content>enantiomer. Methylphenidate blocks the reuptake of norepinephrine and dopamine into the presynaptic neuron and increases the release of these monoamines into the extraneuronal space.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Cardiac Electrophysiology</content>
+                        </paragraph>
+                        <paragraph>A formal QT study has not been conducted in subjects taking methylphenidate hydrochloride chewable tablets.</paragraph>
+                        <paragraph>The effect of dexmethylphenidate, the pharmacologically active d-enantiomer of methylphenidate hydrochloride chewable tablets, on the QT interval was evaluated in a double-blind, placebo- and open-label active (moxifloxacin)-controlled study following single doses of 40 mg dexmethylphenidate hydrochloride extended-release capsule in 75 healthy volunteers. Electrocardiograms were collected up to 12 hours postdose. Frederica's method for heart rate correction was employed to derive the corrected QT interval (QTcF). The maximum mean prolongation of QTcF intervals was less than 5 ms, and the upper limit of the 90% confidence interval was below 10 ms for all time-matched comparisons versus placebo. This was below the threshold of clinical concern and there was no evident exposure response relationship.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="ID102">
+                     <id root="551f129d-cf36-415e-ba62-11d34f27b314"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <text>
+                        <paragraph ID="ID103">
+                           <content styleCode="underline">Absorption</content>
+                        </paragraph>
+                        <paragraph>Following oral administration of methylphenidate hydrochloride chewable tablets, peak plasma methylphenidate concentrations are achieved at about 1 to 2 hours. The mean Cmax following a 20 mg dose is approximately 10 ng/mL.</paragraph>
+                        <paragraph>No clinically significant difference in methylphenidate pharmacokinetics was observed between methylphenidate hydrochloride chewable tablets and immediate-release methylphenidate hydrochloride tablet.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Effect of Food</content>
+                        </paragraph>
+                        <paragraph>In a study in adult volunteers investigating the effects of a high-fat meal on the bioavailability of methylphenidate hydrochloride chewable tablets at a dose of 20 mg, the presence of food delayed the peak concentrations by approximately 1 hour (1.5 hours, fasted and 2.4 hours, fed). Overall, a high-fat meal increased the AUC of methylphenidate hydrochloride chewable tablets by about 20%, on average.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Distribution</content>
+                        </paragraph>
+                        <paragraph>Plasma protein binding is 10% to 33%. The volume of distribution was 2.65 ± 1.11 L/kg for d-methylphenidate and 1.80 ± 0.91 L/kg for l-methylphenidate.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Elimination</content>
+                        </paragraph>
+                        <paragraph>The mean terminal half-life (t½) of methylphenidate was 3 hours following administration of 20 mg methylphenidate hydrochloride chewable tablets. The systemic clearance is 0.40 ± 0.12 L/h/kg for d- methylphenidate and 0.73 ± 0.28 L/h/kg for l-methylphenidate.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Metabolism</content>
+                        </paragraph>
+                        <paragraph>In humans, methylphenidate is metabolized primarily via deesterification to alpha-phenylpiperidine acetic acid (PPA, ritalinic acid). The metabolite has little or no pharmacologic activity.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Excretion</content>
+                        </paragraph>
+                        <paragraph>After oral dosing of radiolabeled methylphenidate in humans, about 90% of the radioactivity was recovered in urine. The main urinary metabolite was PPA, accounting for approximately 80% of the dose.</paragraph>
+                        <paragraph>The pharmacokinetics of the methylphenidate hydrochloride chewable tablets have been studied in healthy adult volunteers. The mean terminal half-life (t½) of methylphenidate following administration of 20 mg methylphenidate hydrochloride chewable tablets is 3 hours.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">
+                              <content styleCode="underline">Specific Populations</content>
+                           </content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Male and Female Patients, Racial Groups, and Age</content>
+                        </paragraph>
+                        <paragraph>The effect of gender, race, and age on the pharmacokinetics of methylphenidate after methylphenidate hydrochloride chewable tablets administration have not been studied.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Patients with Renal Impairment</content>
+                        </paragraph>
+                        <paragraph>There is no experience with the use of methylphenidate hydrochloride chewable tablets in patients with renal insufficiency. After oral administration of radiolabeled methylphenidate in humans, methylphenidate was extensively metabolized and approximately 80% of the radioactivity was excreted in the urine in the form of ritalinic acid. Since renal clearance is not an important route of methylphenidate clearance, renal insufficiency is expected to have little effect on the pharmacokinetics of methylphenidate hydrochloride chewable tablets.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Patients with Hepatic Impairment</content>
+                        </paragraph>
+                        <paragraph>There is no experience with the use of methylphenidate hydrochloride chewable tablets in patients with hepatic insufficiency.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID104">
+               <id root="5bd761a2-edcc-4598-beb6-4ad19b0e4147"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <effectiveTime value="20250204"/>
+               <component>
+                  <section ID="ID105">
+                     <id root="fb7fc6b9-3125-4dd2-95ef-829a5a32df44"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility</title>
+                     <text>
+                        <paragraph ID="ID106">
+                           <content styleCode="underline">Carcinogenesis</content>
+                        </paragraph>
+                        <paragraph>In a lifetime carcinogenicity study carried out in B6C3F1 mice, methylphenidate caused an increase in hepatocellular adenomas and, in males only, an increase in hepatoblastomas, at a daily dose of approximately 60 mg/kg/day. This dose is approximately 5 times the maximum recommended human dose (MRDH) given to adults on a mg/m<sup>2</sup> basis. Hepatoblastoma is a relatively rare rodent malignant tumor type. There was no increase in total malignant hepatic tumors. The mouse strain used is sensitive to the development of hepatic tumors, and the significance of these results to humans is unknown.</paragraph>
+                        <paragraph>Methylphenidate did not cause any increase in tumors in a lifetime carcinogenicity study carried out in F344 rats; the highest dose used was approximately 45 mg/kg/day, which is approximately 7 times the MRHD (adults) on a mg/m<sup>2</sup> basis.</paragraph>
+                        <paragraph>In a 24-week carcinogenicity study in the transgenic mouse strain p53+/-, which is sensitive to genotoxic carcinogens, there was no evidence of carcinogenicity. Male and female mice were fed diets containing the same concentration of methylphenidate as in the lifetime carcinogenicity study; the high-dose groups were exposed to 60 to 74 mg/kg/day of methylphenidate.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Mutagenesis</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate was not mutagenic in the <content styleCode="italics">in vitro </content>Ames reverse mutation assay, in the <content styleCode="italics">in vitro </content>mouse lymphoma cell forward mutation assay, or in the <content styleCode="italics">in vitro </content>chromosomal aberration assay using human lymphocytes. Sister chromatid exchanges and chromosome aberrations were increased, indicative of a weak clastogenic response, in an <content styleCode="italics">in vitro </content>assay in cultured Chinese Hamster Ovary (CHO) cells. Methylphenidate was negative <content styleCode="italics">in vivo </content>in males and females in the mouse bone marrow micronucleus assay.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Impairment of Fertility</content>
+                        </paragraph>
+                        <paragraph>No human data on the effect of methylphenidate on fertility are available. Methylphenidate did not impair fertility in male or female mice that were fed diets containing the drug in an 18-week continuous breeding study. The study was conducted at doses up to 160 mg/kg/day, approximately 13 times the maximum recommended human dose of 60 mg/day given to adults on a mg/m<sup>2</sup> basis.</paragraph>
+                     </text>
+                     <effectiveTime value="20250204"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="ID107">
+               <id root="5a3b7f24-dbcc-4264-a6be-0f764e328319"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <text>
+                  <paragraph ID="ID108">
+                     <content styleCode="underline">How Supplied</content>
+                  </paragraph>
+                  <paragraph>Each methylphenidate hydrochloride chewable tablet 2.5 mg is available as a white colored, grape flavored round, flat faced, beveled edge tablet debossed with "NL" above and "570" below on the one side and plain on the other side.</paragraph>
+                  <paragraph>Bottles of 100 .........NDC 43386-570-01</paragraph>
+                  <paragraph>Each methylphenidate hydrochloride chewable tablet 5 mg is available as a white colored, grape flavored round, flat faced, beveled edge tablet debossed with "NL" above and "571" below on the one side and plain on the other side.</paragraph>
+                  <paragraph>Bottles of 100 .........NDC 43386-571-01</paragraph>
+                  <paragraph>Each methylphenidate hydrochloride chewable tablet 10 mg is available as a white colored, grape flavored round, flat faced, beveled edge tablet debossed with "NL" above the bisect and "572" below the bisect on one side and plain on the other side.</paragraph>
+                  <paragraph>Bottles of 100 .........NDC 43386-572-01</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Storage and Handling</content>
+                  </paragraph>
+                  <paragraph>Protect from moisture. Dispense in tight container with child-resistant closure.</paragraph>
+                  <paragraph>Store at 20° to 25°C (68° to 77°F) [see USP Controlled Room Temperature].</paragraph>
+               </text>
+               <effectiveTime value="20250204"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID109">
+               <id root="6c7c1606-6509-4e4b-98e5-6dc4058b75b7"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <paragraph ID="ID110">Advise the patient to read the FDA-approved patient labeling (Medication Guide). <content styleCode="underline">Abuse, Misuse, and Addiction</content>
+                  </paragraph>
+                  <paragraph>Educate patients and their families about the risks of abuse, misuse, and addiction of methylphenidate hydrochloride chewable tablets, which can lead to overdose and death, and proper disposal of any unused drug <content styleCode="italics">[see Warnings and Precautions (5.1), Drug Abuse and Dependence (9.2), Overdosage (10)]</content>. Advise patients to store methylphenidate hydrochloride chewable tablets in a safe place, preferably locked, and instruct patients to not give methylphenidate hydrochloride chewable tablets to anyone else.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Risks to Patients with Serious Cardiac Disease</content>
+                  </paragraph>
+                  <paragraph>Advise patients that there are potential risks to patients with serious cardiac disease, including sudden death with methylphenidate hydrochloride chewable tablets use. Instruct patients to contact a healthcare provider immediately if they develop symptoms such as exertional chest pain, unexplained syncope, or other symptoms suggestive of cardiac disease <content styleCode="italics">[see Warnings and Precautions (5.2)]</content>.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Increased Blood Pressure and Heart Rate</content>
+                  </paragraph>
+                  <paragraph>Advise patients and their caregivers that methylphenidate hydrochloride chewable tablets can cause elevations of their blood pressure and pulse rate <content styleCode="italics">[see Warnings and Precautions (5.3)]</content>.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Psychiatric Adverse Reactions</content>
+                  </paragraph>
+                  <paragraph>Advise patients and their caregivers that methylphenidate hydrochloride chewable tablets, at recommended doses, can cause psychotic or manic symptoms, even in patients without prior history of psychotic symptoms or mania <content styleCode="italics">[see Warnings and Precautions (5.4)]</content>.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Priapism</content>
+                  </paragraph>
+                  <paragraph>Advise patients, caregivers, and family members of the possibility of painful or prolonged penile erections (priapism). Instruct the patient to seek immediate medical attention in the event of priapism <content styleCode="italics">[see Warnings and Precautions (5.5)]</content>.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Circulation Problems in Fingers and Toes [Peripheral Vasculopathy, including</content> <content styleCode="underline">Raynaud's Phenomenon] <content styleCode="italics">[see Warnings and Precautions (5.6)]</content>
+                     </content>
+                  </paragraph>
+                  <list listType="unordered" ID="ID111" styleCode="Disc">
+                     <item>Instruct patients beginning treatment with methylphenidate hydrochloride chewable tablets about the risk of peripheral vasculopathy, including Raynaud's phenomenon, and associated signs and symptoms: fingers or toes may feel numb, cool, painful, and/or may change color from pale, to blue, to red.</item>
+                     <item>Instruct patients to report to their healthcare provider any new numbness, pain, skin color change, or sensitivity to temperature in fingers or toes.</item>
+                     <item>Instruct patients to call their physician immediately with any signs of unexplained wounds appearing on fingers or toes while taking methylphenidate hydrochloride chewable tablets.</item>
+                     <item>Further clinical evaluation (e.g., rheumatology referral) may be appropriate for certain patients.</item>
+                  </list>
+                  <paragraph ID="ID112">
+                     <content styleCode="underline">Long-Term Suppression of Growth in Pediatric Patients</content>
+                  </paragraph>
+                  <paragraph>Advise patients, families and caregivers that methylphenidate hydrochloride chewable tablets can cause slowing of growth and weight loss <content styleCode="italics">[see Warnings and Precautions (5.7)]</content>.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Increased Intraocular Pressure (IOP) and Glaucoma</content>
+                  </paragraph>
+                  <paragraph>Advise patients that IOP and glaucoma may occur during treatment with methylphenidate hydrochloride chewable tablets <content styleCode="italics">[see Warnings and Precautions (5.10)]</content>.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Motor and Verbal Tics, and Worsening of Tourette's Syndrome</content>
+                  </paragraph>
+                  <paragraph>Advise patients that motor and verbal tics and worsening of Tourette's syndrome may occur during treatment with methylphenidate hydrochloride chewable tablets. Instruct patients to notify their healthcare provider if emergence of new tics or worsening of tics or Tourette's syndrome occurs <content styleCode="italics">[see Warnings and Precautions (5.11)]</content>.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Administration Information</content>
+                  </paragraph>
+                  <paragraph>Advise patients to take methylphenidate hydrochloride chewable tablets with at least 8 ounces (a full glass) of water or other fluid because the tablet may swell and block the throat or esophagus which may result in choking. Advise patients to discontinue methylphenidate hydrochloride chewable tablets and seek immediate medical attention if they experience chest pain, vomiting, difficulty in swallowing, or difficulty in breathing <content styleCode="italics">[see Dosage and Administration (2.2) and Warnings and Precautions (5.11)]</content>.</paragraph>
+                  <paragraph>Manufactured by:                       </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Novel Laboratories, Inc</content>. </paragraph>
+                  <paragraph>400 Campus Drive,                                          </paragraph>
+                  <paragraph>Somerset, NJ 08873</paragraph>
+                  <paragraph>USA</paragraph>
+                  <paragraph>Manufactured for:</paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Lupin Pharmaceuticals, Inc.</content>
+                  </paragraph>
+                  <paragraph>Baltimore, MD 21202</paragraph>
+                  <paragraph>SAP Code: XXXXX</paragraph>
+                  <paragraph>Rev. 08/2026</paragraph>
+                  <table ID="ID113" width="100%" styleCode="Noautorules">
+                     <col width="100%"/>
+                     <tbody>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Toprule Botrule Rrule" align="center">
+                              <content styleCode="bold"> MEDICATION GUIDE</content>
+                              <br/>
+                              <content styleCode="bold"> Methylphenidate Hydrochloride Chewable CII Tablets </content>
+                              <br/>
+                              <content styleCode="bold"> (meth" il fen' i date hye" droe klor' ide)</content>
+                              <br/>
+                              <content styleCode="bold"> 2.5 mg, 5 mg, and 10 mg CII</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> What is the most important information I should know about methylphenidate hydrochloride chewable tablets?</content>
+                              <br/>
+                              <content styleCode="bold"> Methylphenidate hydrochloride chewable tablets may cause serious side effects, including:</content>
+                              <br/>                    •        <content styleCode="bold"> Abuse, misuse, and addiction. </content> Methylphenidate hydrochloride chewable tablets has a high chance for abuse and misuse and may lead to substance use problems, including addiction. Misuse and abuse of methylphenidate hydrochloride chewable tablets, other methylphenidate containing medicines, and amphetamine containing medicines, can lead to overdose and death. The risk of overdose and death is increased with higher doses of methylphenidate hydrochloride chewable tablets or when it is used in ways that are not approved, such as snorting or injection.<br/> o    Your healthcare provider should check you or your child's risk for abuse, misuse, and addiction before starting treatment with methylphenidate hydrochloride chewable tablets and will monitor you or your child during treatment.<br/> o    Methylphenidate hydrochloride chewable tablets may lead to physical dependence after prolonged use, even if taken as directed by your healthcare provider.<br/> o    Do not give methylphenidate hydrochloride chewable tablets to anyone else. See <content styleCode="bold"> "What is methylphenidate hydrochloride chewable tablets ?" </content> for more information.<br/> o    Keep methylphenidate hydrochloride chewable tablets in a safe place and properly dispose of any unused medicine. See <content styleCode="bold"> "How should I store methylphenidate hydrochloride chewable tablets?" </content> for more information.<br/> o    Tell your healthcare provider if you or your child have ever abused or been dependent on alcohol, prescription medicines, or street drugs.<br/>                    •        <content styleCode="bold"> Risks for people with serious heart disease. </content> Sudden death has happened in people who have heart defects or other serious heart disease.<br/> Your healthcare provider should check you or your child carefully for heart problems before starting and during treatment with methylphenidate hydrochloride chewable tablets. Tell your healthcare provider if you or your child have any heart problems, heart disease, or heart defects.<br/>
+                              <content styleCode="bold"> Call your healthcare provider right away or go to the nearest hospital emergency room right away if you or your child have any signs of heart problems, such as chest pain, shortness of breath, or fainting during treatment with methylphenidate hydrochloride chewable tablets.</content>
+                              <br/>                    •        <content styleCode="bold"> Increased blood pressure and heart rate.</content>
+                              <br/> Your healthcare provider should check you or your child's blood pressure and heart rate regularly during treatment with methylphenidate hydrochloride chewable tablets.<br/>                    •        <content styleCode="bold"> Mental (psychiatric) problems, including:</content>
+                              <br/> o    new or worse behavior or thought problems<br/> o    new or worse bipolar illness<br/> o    new psychotic symptoms (such as hearing voices, or seeing or believing things that are not real) or new manic symptoms<br/> Tell your healthcare provider about any mental problems you or your child have, or about a family history of suicide, bipolar illness, or depression.<br/>
+                              <content styleCode="bold"> Call your healthcare provider right away if you or your child have any new or worsening mental symptoms or problems during treatment with methylphenidate hydrochloride chewable tablets, especially hearing voices, seeing or believing things that are not real, or new manic symptoms.</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> What is methylphenidate hydrochloride chewable tablets?</content>
+                              <br/> Methylphenidate hydrochloride chewable tablets is a central nervous system (CNS) stimulant prescription medicine used for the treatment of:<br/>                    •        Attention Deficit Hyperactivity Disorder (ADHD) in people 6 years of age and older. Methylphenidate hydrochloride chewable tablets may help increase attention and decrease impulsiveness and hyperactivity in people with ADHD.<br/>                    •        a sleep disorder called narcolepsy.<br/> It is not known if methylphenidate hydrochloride chewable tablets is safe and effective in children under 6 years of age.<br/>
+                              <content styleCode="bold"> Methylphenidate hydrochloride chewable tablets is a federally controlled substance (CII) because it contains methylphenidate that can be a target for people who abuse prescription medicines or street drugs. </content> Keep methylphenidate hydrochloride chewable tablets in a safe place to protect it from theft. Never give your methylphenidate hydrochloride chewable tablets to anyone else, because it may cause death or harm them. Selling or giving away methylphenidate hydrochloride chewable tablets may harm others and is against the law.<br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> Do not take methylphenidate hydrochloride chewable tablets if you or your child:</content>
+                              <br/>                    •        are allergic to methylphenidate or any of the ingredients in methylphenidate hydrochloride chewable tablets. See the end of this Medication Guide for a complete list of ingredients in methylphenidate hydrochloride chewable tablets.<br/> are taking or have stopped taking within the past 14 days, a medicine called a monoamine oxidase inhibitor (MAOI).<br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> Before taking methylphenidate hydrochloride chewable tablets tell your healthcare provider about all of your or your child's medical conditions, including if you or your child:</content>
+                              <br/>                    •        have heart problems, heart disease, heart defects, or high blood pressure<br/>                    •        have mental problems including psychosis, mania, bipolar illness, or depression, or have a family history of suicide, bipolar illness, or depression<br/>                    •        have circulation problems in fingers or toes<br/>                    •        have eye problems, including increased pressure in your eye, glaucoma, or problems with your close-up vision (farsightedness)<br/>                    •        have or had repeated movements or sounds (tics) or Tourette's syndrome, or have a family history of tics or Tourette's syndrome<br/>                    •        have trouble swallowing<br/>                    •        have phenylketonuria (PKU). The artificial sweetener aspartame in methylphenidate hydrochloride chewable tablets contains phenylalanine, which can be harmful to people with PKU.<br/>                    •        are pregnant or plan to become pregnant. It is not known if methylphenidate hydrochloride chewable tablets will harm your unborn baby.<br/> o    There is a pregnancy registry for women who are exposed to methylphenidate hydrochloride chewable tablets during pregnancy. The purpose of the registry is to collect information about the health of women exposed to methylphenidate hydrochloride chewable tablets and their baby. If you or your child becomes pregnant during treatment with methylphenidate hydrochloride chewable tablets, talk to your healthcare provider about registering with the National Pregnancy Registry for ADHD Medications at 1-866-961-2388 or visit online at www.womensmentalhealth.org/research/pregnancyregistry/adhd-medications/.<br/>                    •        are breastfeeding or plan to breastfeed. Methylphenidate hydrochloride chewable tablets passes into breast milk. Talk to your healthcare provider about the best way to feed the baby during treatment with methylphenidate hydrochloride chewable tablets.<br/>
+                              <content styleCode="bold"> Tell your healthcare provider about all of the medicines that you or your child take, </content> including prescription and over-the-counter medicines, vitamins, and herbal supplements.<br/> Methylphenidate hydrochloride chewable tablets and some medicines may interact with each other and cause serious side effects. Sometimes the doses of other medicines will need to be during treatment with methylphenidate hydrochloride chewable tablets. Your healthcare provider will decide whether methylphenidate hydrochloride chewable tablets can be taken with other medicines.<br/>
+                              <content styleCode="bold"> Especially tell your healthcare provider if you or your child take an monoamine oxidase inhibitor (MAOI).</content>
+                              <br/> Know the medicines that you or your child take. Keep a list of your or your child's medicines with you to show your or your child's healthcare provider and pharmacist when you or your child get a new medicine. <content styleCode="bold"> Do not start any new medicine during treatment with methylphenidate hydrochloride chewable tablets without talking to your or your child's healthcare provider first.</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> How should I take Methylphenidate hydrochloride chewable tablets?</content>
+                              <br/> •        <content styleCode="bold"> Take methylphenidate hydrochloride chewable tablets exactly as prescribed by your healthcare provider. </content> Your healthcare provider may change the dose if needed.<br/> •        <content styleCode="bold"> For children 6 years of age and older:</content>
+                              <br/>         o         Take methylphenidate hydrochloride chewable tablets 2 times a day, 30 to 45 minutes before breakfast and lunch.<br/> •        <content styleCode="bold"> For adults:</content>
+                              <br/>         o         Take methylphenidate hydrochloride chewable tablets 2 or 3 times a day, 30 to 45 minutes before a meal.<br/>         o         If you have trouble sleeping when methylphenidate hydrochloride chewable tablets is taken late in the day, take your last dose before 6 p.m.<br/> •        Chew methylphenidate hydrochloride chewable tablets well and swallow with at least 8 ounces (a full glass) of water or other liquid.<br/>         o         Do not swallow methylphenidate hydrochloride chewable tablets whole.<br/>         o         If you do not take enough liquid with methylphenidate hydrochloride chewable tablets, this can cause you to choke. Stop taking methylphenidate hydrochloride chewable tablets and get medical help right away if you or your child have chest pain, vomiting, trouble swallowing, or trouble breathing after taking methylphenidate hydrochloride chewable tablets.<br/> If you or your child takes too much methylphenidate hydrochloride chewable tablets, call your healthcare provider or Poison Help line at 1- 800-222-1222 or go to the nearest hospital emergency room right away.<br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> What are the possible side effects of Methylphenidate hydrochloride chewable tablets?</content>
+                              <br/>
+                              <content styleCode="bold"> Methylphenidate hydrochloride chewable tablets may cause serious side effects, including:</content>
+                              <br/> •        See <content styleCode="bold"> "What is the most important information I should know about methylphenidate hydrochloride chewable tablets?"</content>
+                              <br/> •        <content styleCode="bold"> Painful and prolonged erections (priapism). </content> Priapism that may require surgery has happened in males who take products that contain methylphenidate. <content styleCode="bold"> If you or your child develops priapism, get medical help right away.</content>
+                              <br/> •        <content styleCode="bold"> Circulation problems in fingers and toes (peripheral vasculopathy, including Raynaud's phenomenon). Signs and symptoms may include:</content>
+                              <br/>         o        fingers or toes may feel numb, cool, or painful<br/>         o         fingers or toes may change color from pale, to blue, to red<br/> Tell your healthcare provider if you or your child have numbness, pain, skin color change, or sensitivity to temperature in the fingers or toes or if you or your child have any signs of unexplained wounds appearing on fingers or toes during treatment with methylphenidate hydrochloride chewable tablets.<br/> •        <content styleCode="bold"> Slowing of growth (height and weight) in children. </content> Children should have their height and weight checked often during treatment with methylphenidate hydrochloride chewable tablets. Your healthcare provider may stop your child's treatment with methylphenidate hydrochloride chewable tablets if your child is not growing or gaining weight as expected.<br/> •        <content styleCode="bold"> Eye problems (increased pressure in the eye and glaucoma). </content> Call your healthcare provider right away if you or your child develop changes in your vision or eye pain, swelling, or redness.<br/> •        <content styleCode="bold"> New or worsening tics or worsening Tourette's syndrome. </content> Tell your healthcare provider if you or your child get any new or worsening tics or worsening Tourette's syndrome during treatment with methylphenidate hydrochloride chewable tablets.<br/>
+                              <content styleCode="bold"> The most common side effects of methylphenidate hydrochloride chewable tablets include:</content>
+                              <br/> •        increased heart rate<br/> •        weight loss<br/> •        irregular heartbeat (palpitations)<br/> •        decreased appetite<br/> •        headache      <br/> •        dry mouth<br/> •        trouble sleeping<br/> •        nausea<br/> •        anxiety<br/> •        stomach (abdominal) pain<br/> •        sweating<br/> These are not all possible side effects of methylphenidate hydrochloride chewable tablets.<br/> Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.<br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> How should I store methylphenidate hydrochloride chewable tablets?</content>
+                              <br/> •        Store methylphenidate hydrochloride chewable tablets at room temperature between 68° to 77°F (20° to 25°C).<br/> •        Store methylphenidate hydrochloride chewable tablets in a safe place, like a locked cabinet.<br/> •        Protect methylphenidate hydrochloride chewable tablets from moisture.<br/> •        Dispose of remaining, unused, or expired methylphenidate hydrochloride chewable tablets by a medicine take-back program at a U.S. Drug Enforcement Administration (DEA) authorized collection site. If no take-back program or DEA authorized collector is available, mix methylphenidate hydrochloride chewable tablets with an undesirable, nontoxic substance such as dirt, cat litter, or used coffee grounds to make it less appealing to children and pets. Place the mixture in a container such as a sealed plastic bag and throw away methylphenidate hydrochloride chewable tablets in the household trash. Visit ww.fda.gov/drugdisposal for additional information on disposal of unused medicines.<br/>
+                              <content styleCode="bold"> Keep methylphenidate hydrochloride chewable tablets and all medicines out of the reach of children.</content>
+                              <br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> Who should not take Methylphenidate Hydrochloride Chewable Tablets? </content>
+                              <br/>
+                              <content styleCode="bold"> Do not take Methylphenidate Hydrochloride Chewable Tablets if you or your child: </content>
+                              <br/>
+                              <content styleCode="bold"> •    </content> have a condition called pheochromocytoma (a rare tumor that usually grows in the adrenal glands which are above your kidneys).<br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> General information about the safe and effective use of methylphenidate hydrochloride chewable tablets.</content>
+                              <br/> Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide. Do not use methylphenidate hydrochloride chewable tablets for a condition for which it was not prescribed. Do not give methylphenidate hydrochloride chewable tablets to other people, even if they have the same symptoms. It may harm them, and it is against the law. You can ask your pharmacist or healthcare provider for information about methylphenidate hydrochloride chewable tablets that is written for health professionals.<br/>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td valign="top" styleCode="Lrule Botrule Rrule" align="left">
+                              <content styleCode="bold"> What are the ingredients in methylphenidate hydrochloride chewable tablets?</content>
+                              <br/>
+                              <content styleCode="bold">   Active Ingredient: </content> methylphenidate hydrochloride USP<br/>
+                              <br/>
+                              <content styleCode="bold"> Inactive Ingredients: </content> aspartame, maltose, microcrystalline cellulose, grape flavor, pregelatinized starch, phosphoric acid, and stearic acid.<br/> Manufactured by:<br/>
+                              <content styleCode="bold"> Novel Laboratories Inc</content> .<br/> 400 Campus Drive,<br/> Somerset, NJ 08873<br/> USA<br/> Manufactured for:<br/>
+                              <content styleCode="bold"> Lupin Pharmaceuticals, Inc.</content>
+                              <br/> Baltimore, MD 21202<br/> SAP Code: XXXXXX<br/> Rev. 08/2026<br/>
+                              <br/>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph ID="ID114">This Medication Guide has been approved by the U.S. Food and Drug Administration. Revised 01/2025</paragraph>
+               </text>
+               <effectiveTime value="20260812"/>
+            </section>
+         </component>
+         <component>
+            <section ID="ID115">
+               <id root="d46bd24d-ea5b-4626-aa28-af430120cee5"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>PACKAGE LABEL.PRINCIPAL DISPLAY PANEL</title>
+               <text>
+                  <paragraph ID="ID116">2.5 mg container label</paragraph>
+                  <renderMultiMedia referencedObject="MM2"/>
+                  <paragraph ID="ID118">5 mg container label</paragraph>
+                  <renderMultiMedia referencedObject="MM3"/>
+                  <paragraph ID="ID120">10 mg container label</paragraph>
+                  <renderMultiMedia referencedObject="MM4"/>
+               </text>
+               <effectiveTime value="20250204"/>
+               <component>
+                  <observationMedia ID="MM2">
+                     <text>Image</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="466cd542-8283-4957-a9c7-866cc7ec7632-06.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="MM3">
+                     <text>Image</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="466cd542-8283-4957-a9c7-866cc7ec7632-07.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="MM4">
+                     <text>Image</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="466cd542-8283-4957-a9c7-866cc7ec7632-08.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

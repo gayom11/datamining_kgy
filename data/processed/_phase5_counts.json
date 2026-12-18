@@ -1,0 +1,42 @@
+{
+ "pgx_evidence": 50,
+ "pgx_study_parameters": 111,
+ "pgx_variant_annotations": 197,
+ "study_metadata": 1537,
+ "literature_screening": 1537,
+ "clinical_safety_evidence": 66,
+ "faers_aggregate": 58,
+ "variant_annotations": 40,
+ "pubmed_query_totals": {
+  "Q01": {
+   "total": 91,
+   "retrieved": 91,
+   "truncated": false
+  },
+  "Q02": {
+   "total": 1420,
+   "retrieved": 500,
+   "truncated": true
+  },
+  "Q03": {
+   "total": 130,
+   "retrieved": 130,
+   "truncated": false
+  },
+  "Q04": {
+   "total": 400,
+   "retrieved": 400,
+   "truncated": false
+  },
+  "Q05": {
+   "total": 403,
+   "retrieved": 403,
+   "truncated": false
+  },
+  "Q06": {
+   "total": 25,
+   "retrieved": 25,
+   "truncated": false
+  }
+ }
+}

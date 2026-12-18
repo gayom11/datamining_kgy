@@ -1,0 +1,268 @@
+"""Phase 14 - Verify the generated report against the evidence package.
+
+Opens the produced DOCX, converts it with the locally installed Word to measure
+the REAL page count, and checks the body against the verified numbers. Failures
+are reported; this script never edits the report. Per SKILL section 12, a
+failure is fixed by changing the prompt or SKILL and regenerating.
+"""
+import csv
+import json
+import re
+import sys
+from collections import Counter
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+EV = ROOT / "report" / "evidence"
+SEC = ROOT / "report" / "sections"
+DOCX = ROOT / "report" / "report.docx"
+PDF = ROOT / "report" / "report.pdf"
+
+results = []
+
+
+def chk(cid, name, expected, actual, ok, note=""):
+    results.append(dict(check_id=cid, check=name, expected=str(expected),
+                        actual=str(actual), status="PASS" if ok else "FAIL",
+                        note=note))
+
+
+def load(p):
+    with Path(p).open(encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def docx_text_and_images():
+    from docx import Document
+    d = Document(str(DOCX))
+    text = "\n".join(p.text for p in d.paragraphs)
+    images = sum(1 for r in d.part.rels.values() if "image" in r.reltype)
+    return text, images, d
+
+
+def real_page_count():
+    """Convert with the installed Word and read the true page count."""
+    try:
+        import win32com.client as win32
+    except ImportError:
+        return None, "pywin32 not available"
+    word = None
+    try:
+        word = win32.Dispatch("Word.Application")
+        word.Visible = False
+        doc = word.Documents.Open(str(DOCX), ReadOnly=True)
+        doc.Repaginate()
+        pages = int(doc.ComputeStatistics(2))       # wdStatisticPages
+        doc.SaveAs(str(PDF), FileFormat=17)         # wdFormatPDF
+        doc.Close(False)
+        return pages, "measured with Microsoft Word; PDF also exported"
+    except Exception as e:
+        return None, f"{type(e).__name__}: {e}"
+    finally:
+        if word is not None:
+            try:
+                word.Quit()
+            except Exception:
+                pass
+
+
+INSTRUCTION_LEAKS = [
+    "MUST STATE", "qualify this in your own words", "VALUE:", "claim_id",
+    "=== ", "ABSOLUTE RULES", "Write report/sections", "TODO", "PLACEHOLDER",
+    "[[", "]]", "forbidden_phrasings", "THE TALLY IS", "cite_priority",
+    "Do not write", "LENGTH:", "SECTION ", "As an AI", "language model",
+]
+BANNED_WORDS = ["proves", "demonstrates conclusively", "clinically significant",
+                "is safe", "is unsafe", "we recommend prescribing"]
+
+
+def main():
+    print("Verifying report/report.docx\n")
+    if not DOCX.exists():
+        print("report.docx not found - run report/build_report.py first")
+        sys.exit(2)
+
+    text, n_img, _doc = docx_text_and_images()
+    low = text.lower()
+    pkg = json.loads((EV / "report_evidence.json").read_text(encoding="utf-8"))
+    hyp = load(EV / "hypothesis_summary.csv")
+    refs = load(EV / "references.csv")
+    claims = load(EV / "claim_evidence_map.csv")
+
+    # 1. page count ----------------------------------------------------------
+    pages, note = real_page_count()
+    if pages is None:
+        words = len(text.split())
+        est = round(words / 420 + n_img * 0.42, 1)
+        chk("R01", "page count <= 20", "<=20", f"~{est} (estimated)", est <= 20,
+            f"Word conversion unavailable: {note}")
+    else:
+        chk("R01", "page count <= 20 (measured)", "<=20", pages, pages <= 20, note)
+
+    # 2. language ------------------------------------------------------------
+    hangul = len(re.findall(r"[\uac00-\ud7a3]", text))
+    chk("R02", "report body is English", 0, f"{hangul} Hangul characters",
+        hangul == 0)
+
+    # 3. figures -------------------------------------------------------------
+    chk("R03", "figures embedded", ">=8", n_img, n_img >= 8,
+        "all figures come from experiment/figures/ (matplotlib)")
+
+    # 4. sections present ----------------------------------------------------
+    missing = [n for n in range(1, 12)
+               if not re.search(rf"^\s*{n}\.\s", text, re.M)]
+    chk("R04", "all 11 sections present", 0, f"missing {missing}", not missing)
+
+    # 5. hypothesis verdicts -------------------------------------------------
+    bad = []
+    for h in hyp:
+        hid, verdict = h["hypothesis"], h["verdict"]
+        for m in re.finditer(rf"\b{hid}\b[^.]{{0,160}}", text):
+            seg = m.group(0)
+            found = [v for v in ("NOT_EVALUABLE", "PARTIALLY_SUPPORTED",
+                                 "NOT_SUPPORTED", "SUPPORTED") if v in seg]
+            if found and found[0] != verdict:
+                bad.append(f"{hid}: body says {found[0]}, truth {verdict}")
+    chk("R05", "hypothesis verdicts match the evidence package", 0,
+        "; ".join(bad) or 0, not bad)
+
+    tally = Counter(h["verdict"] for h in hyp)
+    wrong_tally = []
+    for word, num in (("SUPPORTED", tally["SUPPORTED"]),
+                      ("PARTIALLY_SUPPORTED", tally["PARTIALLY_SUPPORTED"])):
+        for m in re.finditer(r"(\w+|\d+)\s+(?:are|is)\s+" + word, text):
+            tok = m.group(1).lower()
+            names = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
+                     "six": 6}
+            val = names.get(tok, int(tok) if tok.isdigit() else None)
+            if val is not None and val != num:
+                wrong_tally.append(f"{word}: body says {val}, truth {num}")
+    chk("R06", "verdict tally is correct", 0, "; ".join(wrong_tally) or 0,
+        not wrong_tally)
+
+    # 6. forbidden phrasings / banned words ----------------------------------
+    # Only AFFIRMATIVE use is a violation. "it is not a duplication rate" is
+    # the phrasing SKILL section 7 actually requires, so a plain substring
+    # search reports the correct text as a failure.
+    def affirmative(term):
+        hits = []
+        for m in re.finditer(re.escape(term), low):
+            lead = low[max(0, m.start() - 70):m.start()]
+            # "cannot" is one word, so \bnot\b does not see it; omitting it
+            # reported the correct sentence "the ratio cannot be described as
+            # a duplication rate" as a violation.
+            if not re.search(r"(?:\bnot\b|\bnever\b|\bcannot\b|\bno\b|"
+                             r"\bnor\b|\brather than\b|\binstead of\b|"
+                             r"\bisn't\b|\bdoes not\b)[^.]{0,70}$", lead):
+                hits.append(low[max(0, m.start() - 60):m.end() + 20])
+        return hits
+    dup = affirmative("duplication rate") + affirmative("중복률")
+    chk("R07", "4.117 is never affirmatively called a duplication rate", 0,
+        dup[:2] or 0, not dup, "negated mentions are correct and allowed")
+    inc = (affirmative("incidence rate") + affirmative("incidence of adverse")
+           + affirmative("faers incidence"))
+    chk("R08", "FAERS counts never affirmatively called incidence", 0,
+        inc[:2] or 0, not inc, "negated mentions are correct and allowed")
+    h6_bad = bool(re.search(r"H6[^.]{0,80}\bis SUPPORTED", text))
+    chk("R09", "H6 is not stated as supported", False, h6_bad, not h6_bad)
+    banned = [w for w in BANNED_WORDS if w in low]
+    chk("R10", "no overclaiming vocabulary", 0, banned, not banned)
+
+    # 7. instruction leakage -------------------------------------------------
+    # Case-sensitive for the all-caps prompt labels: ordinary prose contains
+    # "Section 7", which is not a leak.
+    upper_only = {"SECTION ", "VALUE:", "ABSOLUTE RULES", "THE TALLY IS",
+                  "MUST STATE", "TODO", "PLACEHOLDER"}
+    leaks = [s for s in INSTRUCTION_LEAKS
+             if (s in text if s in upper_only else s.lower() in low)]
+    # Internal claim identifiers (C01-C23, C-H1..C-H6) are bookkeeping and had
+    # leaked into section 8 as "[C20]".
+    cids = re.findall(r"\[(C\d{2}|C-H\d)\]", text)
+    leaks += sorted(set(f"[{c}]" for c in cids))
+    # A marker left unresolved means the assembler did not place its figure.
+    leaks += [m for m in ("{{", "}}") if m in text]
+    chk("R11", "no prompt or instruction text leaked", 0, leaks, not leaks)
+
+    # 8. citations -----------------------------------------------------------
+    known_pmid = {r["pmid"] for r in refs}
+    known_doi = {r["doi"].lower() for r in refs if r["doi"] != "NA"}
+    cited_pmid = set(re.findall(r"PMID[:\s]+(\d{5,9})", text))
+    cited_doi = set(m.lower() for m in re.findall(r"(10\.\d{4,9}/[^\s,;)\]]+)", text))
+    bad_pmid = sorted(cited_pmid - known_pmid)
+    bad_doi = sorted(d.rstrip(".") for d in cited_doi
+                     if d.rstrip(".") not in known_doi)
+    chk("R12", "every cited PMID exists in references.csv", 0,
+        bad_pmid[:5] or 0, not bad_pmid, f"{len(cited_pmid)} PMIDs cited")
+    chk("R13", "every cited DOI exists in references.csv", 0, bad_doi[:5] or 0,
+        not bad_doi, f"{len(cited_doi)} DOIs cited")
+    chk("R14", "citation count in the 25-40 range", "25-40", len(cited_pmid),
+        25 <= len(cited_pmid) <= 40,
+        "a 20-page limit cannot carry an unbounded bibliography")
+
+    # 9. key figures appear verbatim -----------------------------------------
+    must = {
+        "4.117": "records per unique publication",
+        "41": "single-study pairs numerator",
+        "45": "pair denominator",
+        "0.0085": "Track A/B Jaccard",
+        "3,886": "evidence_master rows",
+    }
+    text_nospace = text.replace(",", "")
+    missing_nums = [f"{k} ({v})" for k, v in must.items()
+                    if k not in text and k.replace(",", "") not in text_nospace]
+    chk("R15", "key quantitative values present", 0, missing_nums or 0,
+        not missing_nums)
+
+    # 10. required disclosures -----------------------------------------------
+    chk("R16", "R04 is disclosed as not satisfied", True,
+        bool(re.search(r"R04", text)) and
+        bool(re.search(r"R04[^.]{0,200}not (?:satisfied|fulfilled|met)", text,
+                       re.I)),
+        bool(re.search(r"R04[^.]{0,200}not (?:satisfied|fulfilled|met)", text,
+                       re.I)))
+    chk("R17", "blocked databases are disclosed", True,
+        all(d.lower() in low for d in ("chembl", "ctd", "iuphar")),
+        all(d.lower() in low for d in ("chembl", "ctd", "iuphar")))
+    chk("R18", "limitations section present", True,
+        "limitation" in low, "limitation" in low)
+    # A sentence must not end where a marker was removed.
+    dangling = re.findall(r"(?:shown in|described in|listed in|summarised in|"
+                          r"the backing table is|illustrated in|presented in)"
+                          r"\s*$", text, re.M | re.I)
+    chk("R20", "no sentence left dangling where a marker was replaced", 0,
+        len(dangling), not dangling,
+        "a figure or table marker cannot serve as the object of a sentence")
+
+    tally_conf = ("replication_status" in low or "replication status" in low) \
+        and ("concordance" in low)
+    chk("R21", "the two 'conflicting' counts name their axis", True, tally_conf,
+        tally_conf,
+        "4 (replication_status) and 5 (concordance) classify the same 45 pairs")
+
+    chk("R19", "individual risk prediction disclaimed", True,
+        bool(re.search(r"individual[- ]level risk prediction|individual risk "
+                       r"prediction", low)),
+        bool(re.search(r"individual[- ]level risk prediction|individual risk "
+                       r"prediction", low)))
+
+    # 11. output -------------------------------------------------------------
+    out = ROOT / "experiment" / "validation" / "report_verification.csv"
+    with out.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["check_id", "check", "expected",
+                                          "actual", "status", "note"])
+        w.writeheader()
+        w.writerows(results)
+    fails = [r for r in results if r["status"] == "FAIL"]
+    for r in results:
+        mark = "PASS" if r["status"] == "PASS" else "FAIL"
+        print(f"  {mark}  {r['check_id']}  {r['check'][:52]:52} {r['actual']}")
+    print(f"\n  {len(results)-len(fails)}/{len(results)} passed   "
+          f"verified_at={datetime.now().isoformat(timespec='seconds')}")
+    print(f"  words={len(text.split()):,}  figures={n_img}  "
+          f"pages={pages if pages else 'not measured'}")
+    sys.exit(1 if fails else 0)
+
+
+if __name__ == "__main__":
+    main()

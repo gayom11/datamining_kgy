@@ -1,0 +1,18 @@
+{
+ "PropertyTable": {
+  "Properties": [
+   {
+    "CID": 4158,
+    "MolecularFormula": "C14H19NO2",
+    "MolecularWeight": "233.31",
+    "SMILES": "COC(=O)C(C1CCCCN1)C2=CC=CC=C2",
+    "ConnectivitySMILES": "COC(=O)C(C1CCCCN1)C2=CC=CC=C2",
+    "InChI": "InChI=1S/C14H19NO2/c1-17-14(16)13(11-7-3-2-4-8-11)12-9-5-6-10-15-12/h2-4,7-8,12-13,15H,5-6,9-10H2,1H3",
+    "InChIKey": "DUGOZIWVEXMGBE-UHFFFAOYSA-N",
+    "IUPACName": "methyl 2-phenyl-2-piperidin-2-ylacetate",
+    "XLogP": 0.2,
+    "TPSA": 38.3
+   }
+  ]
+ }
+}

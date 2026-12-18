@@ -1,0 +1,13 @@
+category,value,count
+disease_evidence_type,UNKNOWN,486
+disease_evidence_type,literature,476
+disease_evidence_type,genetic_association,260
+disease_evidence_type,animal_model,131
+disease_evidence_type,pathway,62
+disease_evidence_type,somatic_mutation,28
+disease_evidence_type,rna_expression,17
+publication_class,UNKNOWN,2024
+publication_class,PRIMARY,1467
+publication_class,REVIEW,326
+publication_class,LABEL,66
+publication_class,GUIDELINE,3

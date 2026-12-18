@@ -1,0 +1,25 @@
+dimension,value,n_records,pct
+population_ethnicity,NA,52,46.8
+population_ethnicity,UNKNOWN,43,38.7
+population_ethnicity,European,13,11.7
+population_ethnicity,East Asian,3,2.7
+population_types,children (pediatrics),48,43.2
+population_types,children (pediatrics);men;women,32,28.8
+population_types,NA,29,26.1
+population_types,men;women;healthy individuals,1,0.9
+population_types,men;women,1,0.9
+study_types,cohort,61,55.0
+study_types,meta-analysis;GWAS,32,28.8
+study_types,meta-analysis,7,6.3
+study_types,clinical trial,5,4.5
+study_types,NOT_REPORTED_IN_SOURCE,3,2.7
+study_types,case/control;clinical trial,1,0.9
+study_types,cohort;meta-analysis;retrospective,1,0.9
+study_types,case/control;prospective,1,0.9
+pediatric,True,80,72.1
+pediatric,False,31,27.9
+assay_type,NA,111,100.0
+characteristics_type,Disease,43,38.7
+characteristics_type,Study Cohort,38,34.2
+characteristics_type,Unknown,27,24.3
+characteristics_type,Age Group,3,2.7

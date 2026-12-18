@@ -1,0 +1,235 @@
+---
+name: evidence-report
+description: Generate the final English report for the methylphenidate multi-database evidence study from verified analysis outputs. Use when writing, regenerating or correcting report/report.docx.
+---
+
+# SKILL — Evidence Report Generation
+
+이 SKILL은 보고서 **본문을 작성하는 모델**이 따르는 지침이다.
+**데이터를 이 파일에 복사해 넣지 않는다.** 모든 수치는 아래 지정된 파일에서 읽는다.
+
+---
+
+## 1. 연구 목적
+
+연구 대상은 **Methylphenidate** (INCB Green List, IDS **PM 007**, Schedule II,
+CAS **113-45-1**)이다.
+
+연구 질문은 "이 약물이 무엇을 하는가"가 아니라
+**"여러 데이터베이스에 걸쳐 실제로 얼마나 독립적이고 추적 가능한 근거가 존재하는가"**이다.
+
+신경계 이상반응, 기존에 보고된 약물 상호작용 근거, 약물유전체학적 안전성 근거를
+다중 DB에서 수집·통합하고, **근거의 중복성과 독립성을 감사**한다.
+
+---
+
+## 2. 교수님 공식 요구사항 및 배점
+
+| 기준 | 배점 | 보고서에서 충족되는 위치 |
+|---|---:|---|
+| G01 DB 활용 다양성 | 20 | §2 Database Collection |
+| G02 DB 간 연결 | 20 | §3 Cross-Database Integration, §4 |
+| G03 시각화·가독성 | 20 | 전 절의 그림·표 |
+| G04 SKILL 재현성 | 20 | 이 파일 + §8 + 재현 명령 |
+| G05 추가 분석 | 20 | §7 (B01 정신질환, B02 개인차) |
+
+보고서 상한은 **20쪽**이다. 내부 목표는 **12~15쪽**이며 필수 내용을 보존할 수 있다면
+더 짧아도 좋다. **분량을 채우기 위해 내용을 늘리지 않는다.**
+
+요구사항 전체 매핑은 `docs/requirements_traceability.csv`.
+
+---
+
+## 3. 실제 데이터와 분석 결과의 위치
+
+**먼저 읽을 파일 (이 두 개로 거의 모든 수치가 해결된다):**
+
+| 파일 | 내용 |
+|---|---|
+| `report/evidence/report_evidence.json` | 전체 수치 요약, 안전 경계, **금지 표현 목록** |
+| `report/evidence/claim_evidence_map.csv` | 주장 28건 ↔ 수치 ↔ 근거 파일 ↔ 주의사항 |
+
+**절 구성과 분량:**
+
+| 파일 | 용도 |
+|---|---|
+| `report/evidence/report_outline.md` | 절별 명세, 쪽수 예산, 사용할 그림·표 |
+| `report/evidence/limitations.md` | Limitations 절 원본 |
+| `report/evidence/hypothesis_summary.csv` | 가설 6건의 문장·판정·규칙 |
+| `report/evidence/figure_registry.csv` | 그림 14개의 캡션·근거표·우선순위 |
+| `report/evidence/table_registry.csv` | 표 27개의 용도·우선순위 |
+| `report/evidence/references.csv` | 검증된 인용 후보 (`cite_priority` 참조) |
+
+**원 분석 산출물** (필요할 때만): `experiment/tables/*.csv`,
+`experiment/figures/*.png`, `experiment/validation/validation_checks.csv`,
+`data/integrated/*.csv`, `experiment/attempt_log.md`.
+
+**감사 문서**: `docs/final_scientific_audit.md` — 가설 판정이 왜 그 값인지의 근거.
+
+---
+
+## 4. 분석 재현 실행 방법
+
+```
+pip install -r requirements.txt
+
+# 수집 (data/cache/ 가 있으면 네트워크 호출 없음)
+python scripts/phase3_collect_chemical.py
+python scripts/phase4_collect_disease.py
+python scripts/phase5_collect_pgx_clinical.py
+
+# 통합·분석·검증 (네트워크 불필요)
+python scripts/phase6_integrate.py
+python experiment/analysis/phase7_eda.py
+python experiment/analysis/phase8_network.py
+python experiment/analysis/phase9_safety_evidence_review.py
+python experiment/analysis/phase10_evidence_independence.py
+python experiment/analysis/phase11_psychiatric_relevance.py
+python experiment/analysis/phase12_interindividual_variability.py
+python experiment/analysis/phase13_validate.py
+python scripts/phase14_build_evidence_package.py
+pytest tests/ -v
+```
+
+보고서 생성: `python report/build_report.py`
+
+---
+
+## 5. 데이터 출처 검증 규칙
+
+- 모든 근거 행은 `db_name`, `record_id`, `source_url`, `retrieved`를 갖는다.
+- **확인되지 않은 수치·논문·식별자를 생성하지 않는다.** 근거 파일에 없으면 쓰지 않는다.
+- DOI·PMID는 `references.csv`에 있는 것만 인용한다. **만들어내지 않는다.**
+- 조회일(`retrieved`)과 원자료 작성일(`source_retrieval_date = 2026-10-31`)은 다르다. 혼동하지 않는다.
+- **검색 결과 0건과 API 오류는 다르다.** 차단된 DB를 수집한 것처럼 쓰지 않는다.
+- 결측은 `NA` / `NOT_REPORTED_IN_ABSTRACT` / `NOT_REPORTED_IN_SOURCE` /
+  `CONDITION_UNKNOWN`으로 표기되어 있다. **보완하거나 추정하지 않는다.**
+
+---
+
+## 6. 가설 판단 기준
+
+판정 어휘는 **SUPPORTED / PARTIALLY_SUPPORTED / NOT_SUPPORTED / NOT_EVALUABLE** 넷뿐이다.
+임계값은 **수집 이전에** `docs/research_questions.md` §7에 선언되었다.
+
+`hypothesis_summary.csv`의 `verdict`를 **그대로** 쓴다. 다음을 특히 지킨다.
+
+- **H1은 PARTIALLY_SUPPORTED다.** 비율 0.147이 임계값을 크게 넘었다는 이유로
+  SUPPORTED라고 쓰지 않는다. 근거등급 조건이 충족되지 않았다.
+- **H3은 PARTIALLY_SUPPORTED다.** 교차 DB 공유가 0건으로 직접 검정되었다.
+- **H6은 NOT_EVALUABLE이다.** 이전에 SUPPORTED로 기록된 적이 있으나 철회되었다.
+  **"H6이 지지되었다"고 쓰지 않는다.**
+- **H5는 SUPPORTED이지만 판정 가능 그룹이 6개뿐이다.** 견고한 효과로 기술하지 않는다.
+
+---
+
+## 7. 근거 중복과 독립성 해석 규칙
+
+이 프로젝트의 핵심 구분이며, 틀리면 결론이 무너진다.
+
+| 단위 | 값 | 절대 혼동 금지 |
+|---|---|---|
+| DB 레코드 수 | 247 (ClinPGx) | 논문 수가 아님 |
+| 고유 논문 수 | 60 | 레코드 수가 아님 |
+| 고유 코호트 서명 | 62 | 논문 수가 아님 (추정치, `INFERRED`) |
+| 유전자 × 표현형 쌍 | 45 | 연구 수도 레코드 수도 아님 |
+
+- `247 / 60 = 4.117`은 **"records per unique publication within ClinPGx"**다.
+  **"duplication rate" 또는 "중복률"이라고 쓰지 않는다.**
+  별도 교차 DB 검정에서 공유 논문은 **0건**이었다.
+- **동일 원저 논문에 기반한 복수 DB 기록을 독립 근거로 세지 않는다.**
+- 코호트 재사용 후보 2건은 **추정**이며 동일 코호트로 확정하지 않는다.
+- 분모가 다른 수치(50 / 197 / 111 / 93 / 45)를 섞지 않는다 →
+  `experiment/tables/table_analysis_populations.csv`.
+
+---
+
+## 8. 관찰 사실과 계산상 추론의 구분
+
+- `relation_class = OBSERVED` → DB가 기록한 관계. 그림에서 **실선**.
+- `relation_class = INFERRED` / `PREDICTED` → 분석자 제안 또는 예측 채널. **점선**.
+- 다음 네 가지를 **반드시** 구분해 서술한다.
+  - FAERS 보고 건수는 **발생률이 아니다**.
+  - Open Targets association score는 **효과 크기가 아니다**.
+  - 경로 소속은 **인과관계가 아니다**.
+  - 통계적 연관성은 **인과관계가 아니다**.
+- 통계적 비유의성을 "반대 방향의 효과"로 해석하지 않는다.
+- 공통 노드가 많다는 이유로 상승작용을 주장하지 않는다.
+- 추적률 0%는 **레코드 스키마에 PMID 필드가 없다는 뜻**이지
+  근거가 없다는 뜻이 아니다 (`table_pmid_schema_availability.csv`).
+
+---
+
+## 9. 보고서 필수 내용
+
+1. 사용한 DB와 **접근 실패한 DB**(ChEMBL / CTD / IUPHAR) 모두 기재
+2. 수집 범위 제한과 **Q02 절단(1,420 중 500)** 명시
+3. DB 간 연결 방법과 **미매칭 351건을 보존**했다는 사실
+4. 근거 중복·독립성 감사 결과 (§7)
+5. **시도·실수·개선** 5~7건 (`attempt_log.md`에서 선택, 실제 사례만)
+6. 가설 6건의 판정과 그 근거
+7. 반례·부정적 결과 (비유의 64건이 유의 29건보다 많음)
+8. 연구 한계 (`limitations.md` 전 항목, 특히 구조적 한계)
+9. **R04 미충족 상태의 투명한 설명**
+10. 재현 방법
+
+---
+
+## 10. 그림 및 표 사용 규칙
+
+- 그림은 **Matplotlib**으로 생성된 것만 쓴다. 새로 만들지 않는다.
+- `figure_registry.csv`의 `priority = RECOMMENDED` 9개를 기본으로 하고,
+  `OPTIONAL`은 지면이 남을 때만 넣는다. **14개를 모두 넣지 않는다.**
+- 모든 그림에 캡션을 단다. 캡션은 `figure_registry.csv`에서 가져온다.
+- **그림의 수치와 본문·표의 수치가 일치해야 한다.**
+- 표는 `priority = RECOMMENDED` 중심으로 8개 내외. 27개를 모두 싣지 않는다.
+- 장식용 그래프, 분량을 늘리기 위한 중복 시각화를 만들지 않는다.
+
+---
+
+## 11. 영문 문체 및 분량 통제
+
+- 전체 **영문**. 명확한 평서문. 1인칭 복수(we) 허용.
+- 과장 금지: "proves", "demonstrates conclusively", "clinically significant",
+  "safe", "unsafe" 같은 단정을 쓰지 않는다.
+- **임상 권고를 하지 않는다.** 처방·투여·환자 관리에 대한 조언을 쓰지 않는다.
+- 수치는 근거 파일의 자릿수를 따른다. 반올림해 바꾸지 않는다.
+- 같은 내용을 여러 절에서 반복하지 않는다. 한 번 서술하고 참조한다.
+- 쪽수 예산은 `report_outline.md`를 따른다. 상한 20쪽은 **절대 초과 금지**.
+
+---
+
+## 12. 보고서 생성 후 검증 기준
+
+`python report/verify_report.py`가 아래를 자동 점검한다. 전부 통과해야 한다.
+
+| 항목 | 기준 |
+|---|---|
+| 페이지 수 | **≤ 20** |
+| 언어 | 영문 |
+| 그림 삽입 | ≥ 8개, 전부 `experiment/figures/`의 실제 파일 |
+| 핵심 수치 일치 | `claim_evidence_map.csv`의 값과 본문이 일치 |
+| 가설 판정 일치 | `hypothesis_summary.csv`와 **정확히** 일치 |
+| 금지 표현 | `report_evidence.json`의 `forbidden_phrasings` 미등장 |
+| 지시문 누출 | 프롬프트·플레이스홀더 텍스트 미등장 |
+| 인용 | `references.csv`에 없는 PMID/DOI 미등장 |
+| 한계 포함 | Limitations 절 존재, 구조적 한계 포함 |
+| R04 | 미충족 상태가 명시됨 |
+
+**본문에 문제가 있으면 본문을 직접 고치지 않는다.**
+이 SKILL.md 또는 `report/build_report.py`를 고친 뒤 **다시 생성**한다.
+
+---
+
+## 13. 안전 경계 (어떤 점수보다 우선)
+
+다음은 수행하지 않으며 보고서에 쓰지도 않는다.
+
+- 신규 독성 강화 조합 탐색, 유해 조합 생성·순위화, 위해성 최적화
+- 투여량·농도 조건 탐색
+- FAERS 보고와 약물유전체 정보의 **환자 단위 연결**
+- 공통 노드 수를 이용한 조합 위험도 순위
+- 개인별 이상반응 위험 예측을 수행했다는 주장
+
+환자 단위 유전형-결과 원자료가 없으므로 개인별 예측은 **구조적으로 불가능**하다.
+이를 수행했다고 쓰지 않는다.

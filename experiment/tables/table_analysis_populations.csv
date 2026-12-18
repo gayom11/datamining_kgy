@@ -1,0 +1,6 @@
+population,n,unit,used_for,note
+ClinPGx clinical annotations,50,annotation,evidence level (47 x L3 + 3 x L4) AND phenotype category (43 Efficacy / 4 Toxicity / 2 PK / 1 Dosage),BOTH breakdowns share this same denominator of 50
+ClinPGx variant annotations,197,annotation,"PMID traceability, significance",no levelOfEvidence field; NOT part of the 50
+ClinPGx study-parameter records,111,study record nested under a variant annotation,"cohort size, ancestry, design, significance",29 yes + 64 no + 18 not stated = 111
+study records with a stated significance,93,study record,direction-of-finding analysis,18 'not stated' records are excluded from direction counts but retained in the data
+gene x phenotype-category pairs,45,pair derived from the 111 study records,H2 replication denominator (41/45),"the 45 is a count of DISTINCT pairs, not of studies or records"

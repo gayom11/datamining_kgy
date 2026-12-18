@@ -1,0 +1,10 @@
+field,n_total,n_present,n_missing,pct_present
+Assay: organism/condition stated,274,0,274,0.0
+Assay: activity value present,274,17,257,6.2
+Literature: abstract present,1537,1429,108,93.0
+Literature: sample size in abstract,1537,209,1328,13.6
+Literature: DOI present,1537,1443,94,93.9
+PGx study: cohort size reported,111,110,1,99.1
+PGx study: ancestry specified,111,16,95,14.4
+PGx study: p-value reported,111,94,17,84.7
+Disease evidence: score present,1460,1460,0,100.0

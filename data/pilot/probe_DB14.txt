@@ -1,0 +1,6 @@
+D01296	Methylphenidate hydrochloride (JAN/USP); Concerta (TN); Metadate (TN); Quillivant xr (TN); Ritalin (TN)
+D03721	Dexmethylphenidate hydrochloride (USAN); Focalin (TN)
+D04999	Methylphenidate (USAN/INN); Daytrana (TN)
+D07806	Dexmethylphenidate (INN)
+D11401	Serdexmethylphenidate chloride (USAN)
+D11989	Serdexmethylphenidate and dexmethylphenidate; Azstarys (TN)

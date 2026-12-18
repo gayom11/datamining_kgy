@@ -1,0 +1,19 @@
+{
+ "databases_in_master": 13,
+ "evidence_rows": 3886,
+ "unique_pmids_literature": 1361,
+ "figures": [
+  "fig_database_coverage.png",
+  "fig_missingness.png",
+  "fig_publication_trend.png",
+  "fig_evidence_types.png",
+  "fig_integration_overlap.png"
+ ],
+ "tables": [
+  "table_db_coverage.csv",
+  "table_missingness.csv",
+  "table_publication_trend.csv",
+  "table_evidence_types.csv",
+  "table_identifier_mapping.csv"
+ ]
+}

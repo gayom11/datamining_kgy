@@ -1,0 +1,32 @@
+# Dependencies for this project.
+#
+# Versions below are the versions ACTUALLY VERIFIED as installed in the Phase 0
+# environment check (see docs/environment_check.md), recorded with >= so that the
+# project remains installable on newer releases. Packages that are planned but not
+# yet installed are listed at the bottom, commented out, and must not be treated
+# as verified.
+#
+# Phase 0 itself only requires openpyxl (Excel) and pypdf (PDF verification).
+
+# --- verified installed, used in Phase 0 ---
+openpyxl>=3.1.5
+pypdf>=6.18.0
+
+# --- verified installed, required from Phase 2 onward ---
+requests>=2.34.2
+pandas>=3.1.2
+numpy>=2.4.6
+matplotlib>=3.10.9
+networkx>=3.6.1
+scipy>=1.17.1
+PyYAML>=6.0.3
+pytest>=9.2.0
+
+# --- NOT installed as of the Phase 0 check; install when the phase needs it ---
+# statsmodels      # Phase 10: multiple-testing correction. NOT INSTALLED.
+python-docx>=1.2.0   # verified installed 2026-12-18 (user site-packages)
+# (superseded: python-docx is now installed and pinned above)
+#
+# scikit-learn 1.8.0 and beautifulsoup4 4.14.3 are present in the environment but
+# are not project dependencies: no planned analysis requires them, and clustering
+# or ML will not be forced onto a dataset too small to support it (see AGENTS.md).

@@ -1,0 +1,7 @@
+evidence_class,n_rows,source_schema_has_pmid_field,n_rows_with_pmid,interpretation
+Reactome / KEGG pathway,21,NO,0,"THE SOURCE RECORD TYPE HAS NO PMID FIELD AT ALL - a 0% rate here measures schema, not evidence"
+STRING protein interaction,260,NO,0,"THE SOURCE RECORD TYPE HAS NO PMID FIELD AT ALL - a 0% rate here measures schema, not evidence"
+DailyMed label section,66,YES,0,field exists but is empty in every row
+openFDA FAERS aggregate,58,NO,0,"THE SOURCE RECORD TYPE HAS NO PMID FIELD AT ALL - a 0% rate here measures schema, not evidence"
+PubChem BioAssay,274,YES,158,populated
+ClinPGx variant annotation,197,YES,197,populated

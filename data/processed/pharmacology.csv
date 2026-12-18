@@ -1,0 +1,23 @@
+target_uniprot,target_symbol,target_name,organism,interaction_type,evidence_class,db_name,record_id,source_url,retrieved
+Q01959,SLC6A3,Sodium-dependent dopamine transporter,Homo sapiens,inhibitor,OBSERVED,UniProt,Q01959,https://rest.uniprot.org/uniprotkb/Q01959,2026-12-18
+P23975,SLC6A2,Sodium-dependent noradrenaline transporter,Homo sapiens,inhibitor,OBSERVED,UniProt,P23975,https://rest.uniprot.org/uniprotkb/P23975,2026-12-18
+P31645,SLC6A4,Sodium-dependent serotonin transporter,Homo sapiens,UNKNOWN,OBSERVED,UniProt,P31645,https://rest.uniprot.org/uniprotkb/P31645,2026-12-18
+Q01959,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID64208,https://pubchem.ncbi.nlm.nih.gov/bioassay/64208,2026-12-18
+P23977,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID65807,https://pubchem.ncbi.nlm.nih.gov/bioassay/65807,2026-12-18
+P31645,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID275443,https://pubchem.ncbi.nlm.nih.gov/bioassay/275443,2026-12-18
+P23975,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID275445,https://pubchem.ncbi.nlm.nih.gov/bioassay/275445,2026-12-18
+Q64133,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID409954,https://pubchem.ncbi.nlm.nih.gov/bioassay/409954,2026-12-18
+Q8BW75,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID409956,https://pubchem.ncbi.nlm.nih.gov/bioassay/409956,2026-12-18
+P10635,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID589038,https://pubchem.ncbi.nlm.nih.gov/bioassay/589038,2026-12-18
+NP_000483,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1224863,https://pubchem.ncbi.nlm.nih.gov/bioassay/1224863,2026-12-18
+Q8C6L5,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1259397,https://pubchem.ncbi.nlm.nih.gov/bioassay/1259397,2026-12-18
+Q8N884,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1259398,https://pubchem.ncbi.nlm.nih.gov/bioassay/1259398,2026-12-18
+NP_000610,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1259416,https://pubchem.ncbi.nlm.nih.gov/bioassay/1259416,2026-12-18
+NP_001035,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1346963,https://pubchem.ncbi.nlm.nih.gov/bioassay/1346963,2026-12-18
+NP_001165975,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1346971,https://pubchem.ncbi.nlm.nih.gov/bioassay/1346971,2026-12-18
+P59594,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1479145,https://pubchem.ncbi.nlm.nih.gov/bioassay/1479145,2026-12-18
+P07203,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1845191,https://pubchem.ncbi.nlm.nih.gov/bioassay/1845191,2026-12-18
+P36969,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1845192,https://pubchem.ncbi.nlm.nih.gov/bioassay/1845192,2026-12-18
+Q8JUX6,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID1964107,https://pubchem.ncbi.nlm.nih.gov/bioassay/1964107,2026-12-18
+Q96FL8,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID2281160,https://pubchem.ncbi.nlm.nih.gov/bioassay/2281160,2026-12-18
+Q86VL8,NA,NA,CONDITION_UNKNOWN,UNKNOWN,OBSERVED,PubChem (PUG REST / PUG View),AID2281161,https://pubchem.ncbi.nlm.nih.gov/bioassay/2281161,2026-12-18

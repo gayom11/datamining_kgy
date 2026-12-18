@@ -1,0 +1,19 @@
+db_id,database,http_status,outcome,bytes,expected_key_found,note,probed
+DB02,PubChem,200,OK,419,True,"{   ""PropertyTable"": {     ""Properties"": [       {         ""CID"": 4158,         ""MolecularFormula"": ""C14H19NO2"",         ""SMILES"": ""COC(=O)C(C1CCCCN1)",2026-12-18
+DB03,ChEMBL,,TRANSPORT_ERROR,0,NA,TimeoutError: The read operation timed out,2026-12-18
+DB04,UniProt,200,OK,151,True,"{""entryType"":""UniProtKB reviewed (Swiss-Prot)"",""primaryAccession"":""Q01959"",""uniProtkbId"":""SC6A3_HUMAN"",""extraAttributes"":{""uniParcId"":""UPI000013548F""}",2026-12-18
+DB05,NCBI Gene,200,OK,442,True,"{""header"":{""type"":""esearch"",""version"":""0.3""},""esearchresult"":{""count"":""1"",""retmax"":""1"",""retstart"":""0"",""idlist"":[""6531""],""translationset"":[{""from"":""hum",2026-12-18
+DB06,Reactome,200,OK,8953,True,"{""results"":[{""entries"":[{""dbId"":""379482"",""stId"":""R-HSA-379482"",""id"":""R-HSA-379482"",""name"":""<span class=\""highlighting\"" >SLC6A3</span>"",""type"":""Protei",2026-12-18
+DB07,ClinPGx/PharmGKB,,TRANSPORT_ERROR,0,NA,URLError: <urlopen error [Errno 11001] getaddrinfo failed>,2026-12-18
+DB08,PubMed,200,OK,444,True,"{""header"":{""type"":""esearch"",""version"":""0.3""},""esearchresult"":{""count"":""19"",""retmax"":""19"",""retstart"":""0"",""idlist"":[""43056611"",""41655471"",""39868802"",""35",2026-12-18
+DB09,DailyMed,200,OK,1483,True,"{""data"": [{""spl_version"": 13, ""published_date"": ""Dec 09, 2026"", ""title"": ""METHYLPHENIDATE HYDROCHLORIDE CD (METHYLPHENIDATE HYDROCHLORIDE) CAPSULE, EX",2026-12-18
+DB10,Open Targets,200,OK,636,True,"{""data"":{""target"":{""id"":""ENSG00000142319"",""approvedSymbol"":""SLC6A3"",""associatedDiseases"":{""count"":1222,""rows"":[{""score"":0.7947447156574925,""disease"":{",2026-12-18
+DB11,CTD,302,HTTP_ERROR,0,NA,HTTPError: Moved Temporarily,2026-12-18
+DB12,dbSNP,200,OK,314,True,"{""header"":{""type"":""esearch"",""version"":""0.3""},""esearchresult"":{""count"":""3"",""retmax"":""3"",""retstart"":""0"",""idlist"":[""386572356"",""57833746"",""27072""],""trans",2026-12-18
+DB13,Ensembl,500,HTTP_ERROR,0,NA,HTTPError: Internal Server Error,2026-12-18
+DB14,KEGG,200,OK,365,True,D01296	Methylphenidate hydrochloride (JAN/USP); Concerta (TN); Metadate (TN); Quillivant xr (TN); Ritalin (TN) D03721	Dexmethylphenidate hydrochloride,2026-12-18
+DB15,STRING,200,OK,8127,True,"[{""stringId_A"": ""9606.ENSP00000176183"", ""stringId_B"": ""9606.ENSP00000496339"", ""preferredName_A"": ""DRD4"", ""preferredName_B"": ""SLC18A2"", ""ncbiTaxonId"": ",2026-12-18
+DB16,openFDA FAERS,200,OK,1071,True,"{   ""meta"": {     ""disclaimer"": ""Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is ac",2026-12-18
+DB17,IUPHAR/BPS,401,HTTP_ERROR,0,NA,HTTPError: 401,2026-12-18
+DB18,gnomAD,200,OK,68,True,"{""errors"":[{""message"":""Variant not found""}],""data"":{""variant"":null}}",2026-12-18
+DB19,NCBI BioProject,200,OK,451,True,"{""header"":{""type"":""esearch"",""version"":""0.3""},""esearchresult"":{""count"":""16"",""retmax"":""16"",""retstart"":""0"",""idlist"":[""1502901"",""1379867"",""1308133"",""12378",2026-12-18

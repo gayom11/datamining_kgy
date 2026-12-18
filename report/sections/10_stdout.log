@@ -1,0 +1,13 @@
+Report section 10 written to `report/sections/10_section.md` (~210 words). The tally and all six hypothesis verdicts are stated with their exact metrics and caveats per the verified facts.
+
+--- STDERR ---
+[0m
+> build · solar-pro4
+[0m
+[0m← [0mWrite report/sections/10_section.md
+Wrote file successfully.
+[0m
+[0m→ [0mRead skill/evidence-report/SKILL.md
+[0m→ [0mRead report/evidence/report_evidence.json
+[0m→ [0mRead report/evidence/limitations.md
+[0m→ [0mRead report/evidence/hypothesis_summary.csv

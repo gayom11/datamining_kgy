@@ -1,0 +1,4681 @@
+{
+ "Table": {
+  "Columns": {
+   "Column": [
+    "AID",
+    "Panel Member ID",
+    "SID",
+    "CID",
+    "Activity Outcome",
+    "Target Accession",
+    "Target GeneID",
+    "Activity Value [uM]",
+    "Activity Name",
+    "Assay Name",
+    "Assay Type",
+    "PubMed ID",
+    "RNAi"
+   ]
+  },
+  "Row": [
+   {
+    "Cell": [
+     "1195",
+     "",
+     "48416258",
+     "4158",
+     "Active",
+     "",
+     "",
+     "",
+     "",
+     "DSSTox (FDAMDD) FDA Maximum (Recommended) Daily Dose Database",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2062",
+     "",
+     "85209963",
+     "4158",
+     "Active",
+     "",
+     "",
+     "",
+     "",
+     "Ligands of bioamine (Class A) GPCRs",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "64208",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "Q01959",
+     "6531",
+     "0.017",
+     "IC50",
+     "Inhibition of [3H]WIN-35428 Binding to the Dopamine Transporter in Rhesus (Macaca mulatta) orCynomolgus Monkey (Macaca fascicularis) Caudate-Putamen",
+     "Confirmatory",
+     "12672255",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "65807",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "P23977",
+     "24898",
+     "0.083",
+     "IC50",
+     "Tested for the ability to bind stereoselectively and enantioselectively to the dopamine transporter (DAT); Value ranges from 34 - 83 nM",
+     "Confirmatory",
+     "12672255",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "111826",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Ability to reverse electroconvulsive shock induced amnesia in mice, after administering intraperitoneally at a dose of 1.25 mg/kg",
+     "Other",
+     "6716406",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "111828",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Ability to reverse electroconvulsive shock (ECS) induced amnesia in mice, after administering intraperitoneally, at a dose of 10.0 mg/kg",
+     "Other",
+     "6716406",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "111830",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Ability to reverse electroconvulsive shock induced amnesia in mice, after administering intraperitoneally at a dose of 2.5 mg/kg",
+     "Other",
+     "6716406",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "111834",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Ability to reverse electroconvulsive shock induced amnesia in mice, after administering intraperitoneally at a dose of 20.0 mg/kg",
+     "Other",
+     "6716406",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "111841",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Ability to reverse electroconvulsive shock induced amnesia in mice, after administering intraperitoneally at a dose of 5 mg/kg",
+     "Other",
+     "6716406",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "118787",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Retention for passive avoidance learning in mice at dose 1.25 mg/kg",
+     "Other",
+     "7265121",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "118788",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Compound was tested for cognitive activity by measuring retention for passive avoidance learning in mice at dose 10 mg/kg",
+     "Other",
+     "7265121",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "118789",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Retention for passive avoidance learning in mice at dose 2.5 mg/kg",
+     "Other",
+     "7265121",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "118790",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Retention for passive avoidance learning in mice at dose 20 mg/kg",
+     "Other",
+     "7265121",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "118793",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Retention for passive avoidance learning in mice at dose 5 mg/kg",
+     "Other",
+     "7265121",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "120997",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Compound was tested at subtoxic dose of 25 mg/kg in mice; Symptoms are hyperactivity, irritability, stereotypy.",
+     "Other",
+     "12502367",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "195887",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "",
+     "",
+     "0.438",
+     "IC50",
+     "Ability to inhibit the uptake of dopamine [3H]DA in to rat brain synaptosomes",
+     "Confirmatory",
+     "9484508",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "195888",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "",
+     "",
+     "0.171",
+     "IC50",
+     "Ability to inhibit the uptake of norepinephrine [3H]-NE in to rat brain synaptosomes",
+     "Confirmatory",
+     "9484508",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "203945",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "100",
+     "IC50",
+     "Inhibition of [3H]citalopram Binding to the Serotonin Transporter in Rhesus (Macaca mulatta) or Cynomolgus Monkey (Macaca fascicularis) Caudate-Putamen",
+     "Confirmatory",
+     "12672255",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275441",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "Q01959",
+     "6531",
+     "0.11",
+     "Ki",
+     "Displacement of [125I]RTI-55 from human DAT expressing HEK293 cells",
+     "Confirmatory",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275442",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "Q01959",
+     "6531",
+     "0.079",
+     "IC50",
+     "Inhibition of [3H]DA uptake at human DAT expressing HEK293 cells",
+     "Confirmatory",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275443",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "P31645",
+     "6532",
+     "65",
+     "Ki",
+     "Displacement of [125I]RTI-55 from human SERT expressing HEK293 cells",
+     "Confirmatory",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275444",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "P31645",
+     "",
+     "5.1",
+     "IC50",
+     "Inhibition of [3H]5-HT uptake into human SERT expressing HEK293 cells",
+     "Confirmatory",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275445",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "P23975",
+     "6530",
+     "0.66",
+     "Ki",
+     "Displacement of [125I]RTI-55 from human NET expressing HEK293 cells",
+     "Confirmatory",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275446",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "P23975",
+     "6530",
+     "0.061",
+     "IC50",
+     "Inhibition of [3H]NE uptake into human NET expressing HEK293 cells",
+     "Confirmatory",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275447",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Selectivity for human DAT over human NET in radio ligand binding assay",
+     "Other",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "275448",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Selectivity for human DAT over human NET in radio ligand uptake assay",
+     "Other",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "298031",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Lipophilicity, log D at pH7.4",
+     "Other",
+     "17725338",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "298032",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Acid dissociation constant, pKa of the compound",
+     "Other",
+     "17725338",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "395324",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Lipophilicity, log D at pH 7.4 by liquid chromatography",
+     "Other",
+     "19256501",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "395325",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Lipophilicity, log P by microemulsion electrokinetic chromatography",
+     "Other",
+     "19256501",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "395327",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Dissociation constant, pKa by capillary electrophoresis",
+     "Other",
+     "19256501",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "409954",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "Q64133",
+     "",
+     "",
+     "",
+     "Inhibition of mouse brain MAOA",
+     "Other",
+     "18834112",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "409956",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "Q8BW75",
+     "",
+     "",
+     "",
+     "Inhibition of mouse brain MAOB",
+     "Other",
+     "18834112",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "416532",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Acute toxicity in NMRI mouse assessed as behavioral changes at 25 mg/kg, ip by CNS activity test",
+     "Other",
+     "19261477",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "420090",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "P23977",
+     "24898",
+     "",
+     "",
+     "Ratio of Ki for [3H]dopamine uptake at rat dopamine transporter expressed in CHO cells to Ki for displacement of [3H]WIN-35428 from rat dopamine transporter expressed in CHO cells",
+     "Other",
+     "19442525",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "425652",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Total body clearance in human",
+     "Other",
+     "19445515",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "425653",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Renal clearance in human",
+     "Other",
+     "19445515",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "493017",
+     "",
+     "103858000",
+     "4158",
+     "Active",
+     "",
+     "6531",
+     "",
+     "",
+     "Wombat Data for BeliefDocking",
+     "Other",
+     "15026075",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496817",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Trypanosoma cruzi",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496818",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Trypanosoma brucei brucei",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496819",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Plasmodium falciparum",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496820",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Trypanosoma brucei",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496821",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Leishmania",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496823",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Trichomonas vaginalis",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496824",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Toxoplasma gondii",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496825",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Leishmania mexicana",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496826",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Entamoeba histolytica",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496827",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Leishmania amazonensis",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496828",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Leishmania donovani",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496829",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Leishmania infantum",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496830",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Leishmania major",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496831",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Cryptosporidium parvum",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "496832",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Trypanosoma brucei rhodesiense",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "497005",
+     "",
+     "103209574",
+     "4158",
+     "Inconclusive",
+     "",
+     "",
+     "",
+     "IC50",
+     "Antimicrobial activity against Pneumocystis carinii",
+     "Confirmatory",
+     "20185316",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "539464",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "411",
+     "Solubility",
+     "Solubility of the compound in 0.1 M phosphate buffer at 600 uM at pH 7.4 after 24 hrs by LC/MS/MS analysis",
+     "Confirmatory",
+     "21055935",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "540209",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Volume of distribution at steady state in human after iv administration",
+     "Other",
+     "18426954",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "540210",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Clearance in human after iv administration",
+     "Other",
+     "18426954",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "540211",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Fraction unbound in human after iv administration",
+     "Other",
+     "18426954",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "540212",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Mean residence time in human after iv administration",
+     "Other",
+     "18426954",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "540213",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Half life in human after iv administration",
+     "Other",
+     "18426954",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "588209",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Literature-mined public compounds from Greene et al multi-species hepatotoxicity modelling dataset",
+     "Other",
+     "20553011",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "588210",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Human drug-induced liver injury (DILI) modelling dataset from Ekins et al",
+     "Other",
+     "20843939",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "588211",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Literature-mined compound from Fourches et al multi-species drug-induced liver injury (DILI) dataset, effect in humans",
+     "Other",
+     "20014752",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "588212",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Literature-mined compound from Fourches et al multi-species drug-induced liver injury (DILI) dataset, effect in rodents",
+     "Other",
+     "20014752",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "588213",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Literature-mined compound from Fourches et al multi-species drug-induced liver injury (DILI) dataset, effect in non-rodents",
+     "Other",
+     "20014752",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "589038",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "P10635",
+     "",
+     "",
+     "",
+     "Clinically relevant substrates of human liver microsomal P450 enzymes, isoform CYP2D6",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "603953",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "In-vivo plasma to lung partition coefficients of the compound, logP(lung) in rat",
+     "Other",
+     "17544548",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625279",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for bilirubinemia",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625280",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for cholecystitis",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625281",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for cholelithiasis",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625282",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for cirrhosis",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625283",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for elevated liver function tests",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625284",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatic failure",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625285",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatic necrosis",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625286",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatitis",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625287",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for hepatomegaly",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625288",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for jaundice",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625289",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for liver disease",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625290",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for liver fatty",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625291",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) score for liver function tests abnormal",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "625292",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug Induced Liver Injury Prediction System (DILIps) training set; hepatic side effect (HepSE) combined score",
+     "Other",
+     "22194678",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "640615",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Clearance in human liver microsomes at 1 uM measured after 60 mins by HPLC analysis",
+     "Other",
+     "22197392",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079931",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Moderate liver toxicity, defined via clinical-chemistry results: ALT or AST serum activity 6 times the normal upper limit (N) or alkaline phosphatase serum activity of 1.7 N. Value is number of references indexed. [column 'BIOL' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079932",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Highest frequency of moderate liver toxicity observed during clinical trials, expressed as a percentage. [column '% BIOL' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079933",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Acute liver toxicity defined via clinical observations and clear clinical-chemistry results: serum ALT or AST activity > 6 N or serum alkaline phosphatases activity > 1.7 N. This category includes cytolytic, choleostatic and mixed liver toxicity. Value is number of references indexed. [column 'AIGUE' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079934",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Highest frequency of acute liver toxicity observed during clinical trials, expressed as a percentage. [column '% AIGUE' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079935",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Cytolytic liver toxicity, either proven histopathologically or where the ratio of maximal ALT or AST activity above normal to that of Alkaline Phosphatase is > 5 (see ACUTE). Value is number of references indexed. [column 'CYTOL' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079936",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Choleostatic liver toxicity, either proven histopathologically or where the ratio of maximal ALT or AST activity above normal to that of Alkaline Phosphatase is < 2 (see ACUTE). Value is number of references indexed. [column 'CHOLE' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079937",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Severe hepatitis, defined as possibly life-threatening liver failure or through clinical observations. Value is number of references indexed. [column 'MASS' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079938",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Chronic liver disease either proven histopathologically, or through a chonic elevation of serum amino-transferase activity after 6 months. Value is number of references indexed. [column 'CHRON' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079939",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Cirrhosis, proven histopathologically. Value is number of references indexed. [column 'CIRRH' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079940",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Granulomatous liver disease, proven histopathologically. Value is number of references indexed. [column 'GRAN' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079941",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Liver damage due to vascular disease: peliosis hepatitis, hepatic veno-occlusive disease, Budd-Chiari syndrome. Value is number of references indexed. [column 'VASC' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079942",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Steatosis, proven histopathologically. Value is number of references indexed. [column 'STEAT' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079943",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Malignant tumor, proven histopathologically. Value is number of references indexed. [column 'T.MAL' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079944",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Benign tumor, proven histopathologically. Value is number of references indexed. [column 'T.BEN' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079945",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Animal toxicity known. [column 'TOXIC' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079946",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Presence of at least one case with successful reintroduction. [column 'REINT' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079947",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Comments (NB not yet translated). [column 'COMMENTAIRES' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079948",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Times to onset, minimal and maximal, observed in the indexed observations. [column 'DELAI' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1079949",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Proposed mechanism(s) of liver damage. [column 'MEC' in source]",
+     "Other",
+     "15646539",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1097336",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Drug level in Homo sapiens (human) whole blood assessed as retention time by UPLC-TOF-MS analysis",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1159580",
+     "",
+     "268735199",
+     "4158",
+     "Inactive",
+     "",
+     "",
+     "",
+     "",
+     "The chemical genetic matrix (CGM) dataset as reported in Wildenhain et al. (2015) Prediction of Synergism from Chemical-Genetic Interactions by Machine Learning. Cell Systems Volume 1, Issue 6, p383-395",
+     "Summary",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1184913",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "P31645",
+     "",
+     "10",
+     "Ki",
+     "Displacement of [3H]Citolapram from human SERT expressed in HEK293E cells after 1 hr by liquid scintillation counting",
+     "Confirmatory",
+     "25050161",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1184914",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "Q01959",
+     "6531",
+     "0.034",
+     "Ki",
+     "Displacement of [3H]WIN 35,428 from human DAT expressed in HEK293E cells after 1 hr by liquid scintillation counting",
+     "Confirmatory",
+     "25050161",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1184915",
+     "",
+     "103209574",
+     "4158",
+     "Active",
+     "P23975",
+     "6530",
+     "0.34",
+     "Ki",
+     "Displacement of [3H]Nisoxetine from human NET expressed in HEK293E cells after 1 hr by liquid scintillation counting",
+     "Confirmatory",
+     "25050161",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1224863",
+     "",
+     "316919333",
+     "4158",
+     "Inactive",
+     "NP_000483",
+     "1080",
+     "",
+     "IC50",
+     "Phenotypic Assay to Identify Small Molecules that Upregulate Production of hCFTR in HeLa Cells",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259318",
+     "",
+     "336296583",
+     "4158",
+     "Inactive",
+     "",
+     "",
+     "",
+     "",
+     "uHTS identification of small molecule modulators of Rev-erb Alpha.",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259397",
+     "",
+     "354926988",
+     "4158",
+     "Inactive",
+     "Q8C6L5",
+     "214763",
+     "",
+     "",
+     "mouse cGAS RapidFire screen",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259398",
+     "",
+     "354926988",
+     "4158",
+     "Inactive",
+     "Q8N884",
+     "115004",
+     "",
+     "",
+     "human cGAS chemiluminescence screen",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259416",
+     "",
+     "340080233",
+     "4158",
+     "Inactive",
+     "NP_000610",
+     "3458",
+     "",
+     "",
+     "Toxoplasma gondii inhibition HTS in the presence of IFN-y",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259416",
+     "",
+     "375174973",
+     "4158",
+     "Inactive",
+     "NP_000610",
+     "3458",
+     "",
+     "",
+     "Toxoplasma gondii inhibition HTS in the presence of IFN-y",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259421",
+     "",
+     "340080233",
+     "4158",
+     "Inactive",
+     "NP_000610",
+     "3458",
+     "",
+     "",
+     "Toxoplasma gondii HTS in the absence of IFN-y",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259421",
+     "",
+     "375174973",
+     "4158",
+     "Inactive",
+     "NP_000610",
+     "3458",
+     "",
+     "",
+     "Toxoplasma gondii HTS in the absence of IFN-y",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1259423",
+     "",
+     "354926988",
+     "4158",
+     "Inactive",
+     "",
+     "",
+     "",
+     "",
+     "Primary cell-based high-throughput screening assay for identification of small molecule agonists of Aedes aegypti NPYLR7 [Small Molecule Inhibitors of Mosquito Biting Behavior]",
+     "Screening",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1339821",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Prevention of attention deficit/hyperactivity in sc dosed spontaneously hypertensive stroke-prone rat assessed as prolongation of cumulative entry latency administered for 30 mins by passive avoidance response test",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1346963",
+     "",
+     "178103810",
+     "4158",
+     "Active",
+     "NP_001035",
+     "6531",
+     "",
+     "",
+     "Human DAT (Monoamine transporter subfamily)",
+     "Other",
+     "17228864",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1346971",
+     "",
+     "178103810",
+     "4158",
+     "Active",
+     "NP_001165975",
+     "6530",
+     "",
+     "",
+     "Human NET (Monoamine transporter subfamily)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1474166",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Liver toxicity in human assessed as induction of drug-induced liver injury by measuring severity class index",
+     "Other",
+     "26948801",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1474167",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Liver toxicity in human assessed as induction of drug-induced liver injury by measuring verified drug-induced liver injury concern status",
+     "Other",
+     "26948801",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1479145",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "P59594",
+     "",
+     "",
+     "Potency",
+     "Primary qHTS for inhibitors of SARS-S pseudo-typed particle cell entry",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1479147",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "",
+     "",
+     "",
+     "Potency",
+     "Primary qHTS for Huh7 cytotoxicity: counterscreen for inhibitors of MERS-S pseudotyped particle cell entry",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1479149",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "",
+     "",
+     "",
+     "Potency",
+     "Primary qHTS for inhibitors of MERS-S pseudo-typed particle cell entry",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1479150",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "",
+     "",
+     "",
+     "Potency",
+     "Primary qHTS for Vero E6 cytotoxicity: counterscreen for inhibitors of SARS-S pseudo-typed particle cell entry",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1597737",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "Half life in human at 20 mg",
+     "Other",
+     "31307886",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1645845",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "",
+     "",
+     "",
+     "Potency",
+     "Cytotoxicity counterscreen for inhibitors of SARS-CoV-2 cell entry",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1645846",
+     "",
+     "405558857",
+     "4158",
+     "Inconclusive",
+     "",
+     "43740568",
+     "4.4668",
+     "Potency",
+     "Primary qHTS to identify inhibitors of SARS-CoV-2 cell entry",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1845191",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "",
+     "2876",
+     "",
+     "Potency",
+     "Primary qHTS Assay for Inhibitors of Recombinant Selenoprotein Glutathione Peroxidase 1 (GPX1)",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1845191",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "P07203",
+     "2876",
+     "",
+     "Potency",
+     "Primary qHTS Assay for Inhibitors of Recombinant Selenoprotein Glutathione Peroxidase 1 (GPX1)",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1845192",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "",
+     "2879",
+     "",
+     "Potency",
+     "Primary qHTS Assay for Inhibitors of Recombinant Selenoprotein Glutathione Peroxidase 4 (GPX4)",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1845192",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "P36969",
+     "2879",
+     "",
+     "Potency",
+     "Primary qHTS Assay for Inhibitors of Recombinant Selenoprotein Glutathione Peroxidase 4 (GPX4)",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961881",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bifidobacterium longum subsp. Infantis strain: CCUG52486 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961882",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bifidobacterium ruminantium strain: fecal isolate for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961883",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Collinsella aerofaciens strain: ATCC25986 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961884",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Collinsella intestinalis strain: DSM13280 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961885",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Eggerthella lenta strain: ATCC25559 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961886",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Alistipes indistinctus strain: DSM22520 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961887",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides caccae strain: ATCC43185 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961890",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides dorei strain: DSM17855 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961891",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides eggerthii strain: DSM20697 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961892",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides finegoldii strain: DSM17565 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961894",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides fragilis strain: 3397 (T10) for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961896",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides fragilis strain: DS-208 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961897",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides fragilis strain: HMW610 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961898",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides fragilis strain: HMW615 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961899",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides fragilis strain: ATCC43859 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961900",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides intestinalis strain: DSM17393 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961901",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides ovatus strain: ATCC8483 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961902",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides pectinophilus strain: ATCC43243 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961903",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides stercoris strain: ATCC43183 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961904",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides thetaiotaomicron strain: VPI-5482 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961905",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides thetaiotaomicron strain: 3731 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961906",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides thetaiotaomicron strain: 7330 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961907",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides uniformis strain: ATCC8492 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961909",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides sp. WH2 strain: WH2 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961910",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Bacteroides xylanisolvens strain: DSM18836 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961913",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Parabacteroides johnsonii strain: DSM18315 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961918",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Anaerotruncus colihominis strain: DSM17241 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961919",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Blautia hansenii strain: DSM20583 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961921",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Marvinbryantia formatexigens strain: DSM14469 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961923",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Clostridium bolteae strain: ATCCBAA-613 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961924",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Clostridium difficile strain: 120 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961925",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Clostridium hathewayi strain: DSM13479 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961926",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Clostridium sp. strain: fecal isolate for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961929",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Clostridium spiroforme strain: DSM1552 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961930",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Clostridium sporogenes strain: ATCC15579 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961932",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Coprococcus comes strain: ATCC27758 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961934",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Enterococcus faecalis strain: V583 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961936",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Eubacterium hallii strain: DSM3353 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961938",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Eubacterium ventriosum strain: ATCC27560 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961941",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Ruminococcus gnavus strain: ATCC29149 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961942",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Ruminococcus lactaris strain: ATCC29176 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961943",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Ruminococcus torques strain: ATCC27756 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961944",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Subdoligranulum variabile strain: DSM15176 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961946",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Edwardsiella tarda strain: ATCC23685 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961947",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Enterobacter cancerogenus strain: ATCC35316 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961948",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Escherichia coli strain: BW25113 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961949",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Proteus penneri strain: ATCC35198 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961950",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Providencia alcalifaciens strain: DSM30120 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961952",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Providencia stuartii strain: ATCC25827 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961953",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Salmonella typhimurium strain: LT2 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1961954",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Akkermansia muciniphila strain: ATCC BAA-835 for biotransformation. The drug concentrations were measured before and after a 12-h incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "31158845",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "1964107",
+     "",
+     "405558857",
+     "4158",
+     "Inactive",
+     "Q8JUX6",
+     "956309",
+     "0.8809",
+     "Potency",
+     "Primary qHTS for inhibitors of NSP2Pro chikungunya virus (CHIKV)",
+     "Confirmatory",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2201993",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-030 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561829 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2201994",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-029 corresponding to rat gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561828 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2201995",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-028 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561827 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2201996",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-027 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561826 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2201997",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-026 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561825 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2201998",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-025 corresponding to rabbit gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561824 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2201999",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-024 corresponding to pig gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561823 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202000",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-023 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561822 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202001",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-022 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561821 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202002",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-021 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561820 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202003",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-020 corresponding to rabbit gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561819 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202004",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-019 corresponding to rat gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561818 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202005",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-018 corresponding to pig gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561817 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202006",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-017 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561816 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202007",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-016 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561815 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202008",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-014 corresponding to rat gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561814 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202009",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-013 corresponding to rabbit gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561813 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202010",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-012 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561812 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202011",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-011 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561811 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202012",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-010 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561810 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202013",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-009 corresponding to pig gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561809 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202014",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-008 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561808 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202015",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-007 corresponding to rat gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561807 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202016",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-006 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561806 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202017",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-005 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561805 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202018",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-004 corresponding to metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561804 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202019",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-003 corresponding to pig gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561803 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202020",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-002 corresponding to rabbit gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561802 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202021",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on Z-001 corresponding to mouse gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561801 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202022",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-427 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561800 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202023",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-421 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561799 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202024",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-418 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561798 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202025",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-398 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561797 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202026",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-396 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561796 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202027",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-385 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561795 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202028",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-382 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561794 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202029",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-370 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561793 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202030",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-362 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561792 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202031",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-352 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561791 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202032",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-351 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561790 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202033",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-350 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561789 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202034",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-332 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561788 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202035",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-324 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561787 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202036",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-323 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561786 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202037",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-310 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561785 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202038",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-306 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561784 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202039",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-304 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561783 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202040",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-291 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561782 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202041",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-290 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561781 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202042",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-283 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561780 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202043",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-278 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561779 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202044",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-269 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561778 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202045",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-268 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561777 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202046",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-264 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561776 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202047",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-256 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561775 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202048",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-252 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561774 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202049",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-240 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561773 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202050",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-237 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561772 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202051",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-236 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561771 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202052",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-225 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561770 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202053",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-220 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561769 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202054",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-219 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561768 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202055",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-218 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561767 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202056",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-215 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561766 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202057",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-195 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561765 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202058",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-190 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561764 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202059",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-185 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561763 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202060",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-170 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561762 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202061",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-165 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561761 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202062",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-153 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561760 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202063",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-129 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561759 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202064",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-118 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561758 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202065",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-109 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561757 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202066",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-105 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561756 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202067",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-102 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561755 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202068",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-098 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561754 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202069",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-090 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561753 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202070",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-086 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561752 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202071",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-082 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561751 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202072",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-077 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561750 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202073",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-073 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561749 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202074",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-069 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561748 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202075",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-052 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561747 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202076",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-039 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561746 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202077",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-038 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561745 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202078",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-027 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561744 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202079",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-010 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561743 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202080",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-007 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561742 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2202081",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "",
+     "",
+     "",
+     "",
+     "The drug is tested on WLS-006 corresponding to human gut metagenome with ENA study accession number: PRJEB37062 and ENA sample accession number: ERS12561741 for biotransformation under anaerobic condition. The drug concentrations were measured over 9 timepoints collected between 0 and 24 hours of incubation by liquid-chromatography-coupled mass spectrometry (LC\u2013MS)",
+     "Other",
+     "",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2281160",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "Q96FL8",
+     "",
+     "",
+     "",
+     "Substrate activity at MATE1 (unknown origin) expressed in HEK293 cells assessed as fold increase in uptake by measuring uptake ratio at 2.5 uM measured after 1 min by HPLC-MS/MS analysis normalised to empty vector control",
+     "Other",
+     "40512599",
+     ""
+    ]
+   },
+   {
+    "Cell": [
+     "2281161",
+     "",
+     "103209574",
+     "4158",
+     "Unspecified",
+     "Q86VL8",
+     "",
+     "",
+     "",
+     "Substrate activity at MATE2-K (unknown origin) expressed in HEK293 cells assessed as fold increase in uptake by measuring uptake ratio at 2.5 uM measured after 1 min by HPLC-MS/MS analysis normalised to empty vector control",
+     "Other",
+     "40512599",
+     ""
+    ]
+   }
+  ]
+ }
+}

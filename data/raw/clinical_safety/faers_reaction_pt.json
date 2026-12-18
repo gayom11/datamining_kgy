@@ -1,0 +1,210 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-10-28"
+ },
+ "results": [
+  {
+   "term": "OFF LABEL USE",
+   "count": 7888
+  },
+  {
+   "term": "DRUG INEFFECTIVE",
+   "count": 7595
+  },
+  {
+   "term": "NO ADVERSE EVENT",
+   "count": 7037
+  },
+  {
+   "term": "PRODUCT QUALITY ISSUE",
+   "count": 5599
+  },
+  {
+   "term": "FATIGUE",
+   "count": 3272
+  },
+  {
+   "term": "HEADACHE",
+   "count": 3112
+  },
+  {
+   "term": "NAUSEA",
+   "count": 3081
+  },
+  {
+   "term": "ANXIETY",
+   "count": 2920
+  },
+  {
+   "term": "INSOMNIA",
+   "count": 2420
+  },
+  {
+   "term": "DEPRESSION",
+   "count": 2368
+  },
+  {
+   "term": "DECREASED APPETITE",
+   "count": 2146
+  },
+  {
+   "term": "DRUG DOSE OMISSION",
+   "count": 2076
+  },
+  {
+   "term": "DISTURBANCE IN ATTENTION",
+   "count": 2064
+  },
+  {
+   "term": "DRUG ADMINISTRATION ERROR",
+   "count": 1954
+  },
+  {
+   "term": "SOMNOLENCE",
+   "count": 1948
+  },
+  {
+   "term": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+   "count": 1918
+  },
+  {
+   "term": "DIZZINESS",
+   "count": 1884
+  },
+  {
+   "term": "VOMITING",
+   "count": 1846
+  },
+  {
+   "term": "FEELING ABNORMAL",
+   "count": 1843
+  },
+  {
+   "term": "AGGRESSION",
+   "count": 1798
+  },
+  {
+   "term": "WEIGHT DECREASED",
+   "count": 1763
+  },
+  {
+   "term": "SUICIDAL IDEATION",
+   "count": 1750
+  },
+  {
+   "term": "APPLICATION SITE ERYTHEMA",
+   "count": 1716
+  },
+  {
+   "term": "WRONG TECHNIQUE IN PRODUCT USAGE PROCESS",
+   "count": 1593
+  },
+  {
+   "term": "CONDITION AGGRAVATED",
+   "count": 1555
+  },
+  {
+   "term": "PAIN",
+   "count": 1504
+  },
+  {
+   "term": "ABNORMAL BEHAVIOUR",
+   "count": 1470
+  },
+  {
+   "term": "AGITATION",
+   "count": 1395
+  },
+  {
+   "term": "MALAISE",
+   "count": 1349
+  },
+  {
+   "term": "WEIGHT INCREASED",
+   "count": 1335
+  },
+  {
+   "term": "DIARRHOEA",
+   "count": 1299
+  },
+  {
+   "term": "HYPERTENSION",
+   "count": 1233
+  },
+  {
+   "term": "TOXICITY TO VARIOUS AGENTS",
+   "count": 1228
+  },
+  {
+   "term": "PRODUCT DOSE OMISSION ISSUE",
+   "count": 1226
+  },
+  {
+   "term": "DYSPNOEA",
+   "count": 1221
+  },
+  {
+   "term": "INCORRECT DRUG ADMINISTRATION DURATION",
+   "count": 1208
+  },
+  {
+   "term": "IRRITABILITY",
+   "count": 1193
+  },
+  {
+   "term": "DRUG PRESCRIBING ERROR",
+   "count": 1171
+  },
+  {
+   "term": "FALL",
+   "count": 1168
+  },
+  {
+   "term": "PRODUCT SUBSTITUTION ISSUE",
+   "count": 1147
+  },
+  {
+   "term": "ASTHENIA",
+   "count": 1110
+  },
+  {
+   "term": "TREMOR",
+   "count": 1105
+  },
+  {
+   "term": "OVERDOSE",
+   "count": 1079
+  },
+  {
+   "term": "DRUG ABUSE",
+   "count": 1054
+  },
+  {
+   "term": "RASH",
+   "count": 1021
+  },
+  {
+   "term": "DRUG INTERACTION",
+   "count": 1012
+  },
+  {
+   "term": "PSYCHOMOTOR HYPERACTIVITY",
+   "count": 1001
+  },
+  {
+   "term": "TACHYCARDIA",
+   "count": 979
+  },
+  {
+   "term": "PRODUCT ADHESION ISSUE",
+   "count": 918
+  },
+  {
+   "term": "ARTHRALGIA",
+   "count": 888
+  }
+ ]
+}

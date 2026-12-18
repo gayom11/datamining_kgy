@@ -1,0 +1,921 @@
+{
+ "data": {
+  "disease": {
+   "id": "MONDO_0002009",
+   "name": "major depressive disorder",
+   "associatedTargets": {
+    "count": 6780,
+    "rows": [
+     {
+      "score": 0.7426643526577807,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5982675153245052
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8542709480449686
+       },
+       {
+        "id": "clinical",
+        "score": 0.9947638966290673
+       }
+      ],
+      "target": {
+       "id": "ENSG00000149295",
+       "approvedSymbol": "DRD2",
+       "approvedName": "dopamine receptor D2"
+      }
+     },
+     {
+      "score": 0.7029711196398235,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7373561877212486
+       },
+       {
+        "id": "animal_model",
+        "score": 0.4524896474489697
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.547137717850459
+       },
+       {
+        "id": "clinical",
+        "score": 0.9975078699137504
+       }
+      ],
+      "target": {
+       "id": "ENSG00000102468",
+       "approvedSymbol": "HTR2A",
+       "approvedName": "5-hydroxytryptamine receptor 2A"
+      }
+     },
+     {
+      "score": 0.674647429590602,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.643989639599584
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.47193117833283843
+       },
+       {
+        "id": "clinical",
+        "score": 0.9774501181414181
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183454",
+       "approvedSymbol": "GRIN2A",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2A"
+      }
+     },
+     {
+      "score": 0.6721822270986476,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.22429707961059625
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.4227014841238386
+       },
+       {
+        "id": "clinical",
+        "score": 0.9950289721179636
+       }
+      ],
+      "target": {
+       "id": "ENSG00000022355",
+       "approvedSymbol": "GABRA1",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha1"
+      }
+     },
+     {
+      "score": 0.6366143515358662,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9544327806358689
+       },
+       {
+        "id": "clinical",
+        "score": 0.9994606291423709
+       }
+      ],
+      "target": {
+       "id": "ENSG00000108576",
+       "approvedSymbol": "SLC6A4",
+       "approvedName": "solute carrier family 6 member 4"
+      }
+     },
+     {
+      "score": 0.6285207391772071,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7871030210186568
+       },
+       {
+        "id": "clinical",
+        "score": 0.994513739366328
+       }
+      ],
+      "target": {
+       "id": "ENSG00000178394",
+       "approvedSymbol": "HTR1A",
+       "approvedName": "5-hydroxytryptamine receptor 1A"
+      }
+     },
+     {
+      "score": 0.6259045221172718,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6590042392623628
+       },
+       {
+        "id": "clinical",
+        "score": 0.9966152000480254
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142319",
+       "approvedSymbol": "SLC6A3",
+       "approvedName": "solute carrier family 6 member 3"
+      }
+     },
+     {
+      "score": 0.6237449252212127,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.539950254244925
+       },
+       {
+        "id": "clinical",
+        "score": 0.9990155263897711
+       }
+      ],
+      "target": {
+       "id": "ENSG00000103546",
+       "approvedSymbol": "SLC6A2",
+       "approvedName": "solute carrier family 6 member 2"
+      }
+     },
+     {
+      "score": 0.6175575888290754,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000168356",
+       "approvedSymbol": "SCN11A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 11"
+      }
+     },
+     {
+      "score": 0.6174953348645329,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.4145969830945054
+       },
+       {
+        "id": "clinical",
+        "score": 0.9950030883613342
+       }
+      ],
+      "target": {
+       "id": "ENSG00000163288",
+       "approvedSymbol": "GABRB1",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit beta1"
+      }
+     },
+     {
+      "score": 0.6159792943466194,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5560073060347248
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000144285",
+       "approvedSymbol": "SCN1A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 1"
+      }
+     },
+     {
+      "score": 0.6148417519552851,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.32749750255202326
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145863",
+       "approvedSymbol": "GABRA6",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha6"
+      }
+     },
+     {
+      "score": 0.613313993701749,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5748263212532008
+       },
+       {
+        "id": "clinical",
+        "score": 0.9801136327428239
+       }
+      ],
+      "target": {
+       "id": "ENSG00000151577",
+       "approvedSymbol": "DRD3",
+       "approvedName": "dopamine receptor D3"
+      }
+     },
+     {
+      "score": 0.6131275482518173,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9001774331357202
+       },
+       {
+        "id": "clinical",
+        "score": 0.9635393885409417
+       }
+      ],
+      "target": {
+       "id": "ENSG00000189221",
+       "approvedSymbol": "MAOA",
+       "approvedName": "monoamine oxidase A"
+      }
+     },
+     {
+      "score": 0.6113845916292215,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5467727451136892
+       },
+       {
+        "id": "clinical",
+        "score": 0.9783425916459756
+       }
+      ],
+      "target": {
+       "id": "ENSG00000069696",
+       "approvedSymbol": "DRD4",
+       "approvedName": "dopamine receptor D4"
+      }
+     },
+     {
+      "score": 0.6110050282752683,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.20127512016606158
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000151834",
+       "approvedSymbol": "GABRA2",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha2"
+      }
+     },
+     {
+      "score": 0.6108875006432609,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.19740863955777363
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000182256",
+       "approvedSymbol": "GABRG3",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit gamma3"
+      }
+     },
+     {
+      "score": 0.6104057716720815,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.14824314670384467
+       },
+       {
+        "id": "clinical",
+        "score": 0.996658987061808
+       }
+      ],
+      "target": {
+       "id": "ENSG00000147246",
+       "approvedSymbol": "HTR2C",
+       "approvedName": "5-hydroxytryptamine receptor 2C"
+      }
+     },
+     {
+      "score": 0.6086114486602636,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1225299858708951
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000145864",
+       "approvedSymbol": "GABRB2",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit beta2"
+      }
+     },
+     {
+      "score": 0.6084309607963196,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.4754622417067283
+       },
+       {
+        "id": "clinical",
+        "score": 0.9770496183745507
+       }
+      ],
+      "target": {
+       "id": "ENSG00000273079",
+       "approvedSymbol": "GRIN2B",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2B"
+      }
+     },
+     {
+      "score": 0.6083928020422934,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.11513747691384586
+       },
+       {
+        "id": "clinical",
+        "score": 0.9950030883613342
+       }
+      ],
+      "target": {
+       "id": "ENSG00000113327",
+       "approvedSymbol": "GABRG2",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit gamma2"
+      }
+     },
+     {
+      "score": 0.6082767848981165,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.1289134373053176
+       },
+       {
+        "id": "clinical",
+        "score": 0.9941234509491312
+       }
+      ],
+      "target": {
+       "id": "ENSG00000150594",
+       "approvedSymbol": "ADRA2A",
+       "approvedName": "adrenoceptor alpha 2A"
+      }
+     },
+     {
+      "score": 0.6079571943704297,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.10100601332651081
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000186297",
+       "approvedSymbol": "GABRA5",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha5"
+      }
+     },
+     {
+      "score": 0.6076208163556914,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.08982162026272986
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949990233586975
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166206",
+       "approvedSymbol": "GABRB3",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit beta3"
+      }
+     },
+     {
+      "score": 0.6072186565435761,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.09410262138029885
+       },
+       {
+        "id": "clinical",
+        "score": 0.9941234509491312
+       }
+      ],
+      "target": {
+       "id": "ENSG00000184160",
+       "approvedSymbol": "ADRA2C",
+       "approvedName": "adrenoceptor alpha 2C"
+      }
+     },
+     {
+      "score": 0.6071995000353796,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.07596095316157206
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949990233586975
+       }
+      ],
+      "target": {
+       "id": "ENSG00000187730",
+       "approvedSymbol": "GABRD",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit delta"
+      }
+     },
+     {
+      "score": 0.6070201041166625,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.07017716710096149
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000011677",
+       "approvedSymbol": "GABRA3",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha3"
+      }
+     },
+     {
+      "score": 0.6067348603315954,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06079307976116211
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000102287",
+       "approvedSymbol": "GABRE",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit epsilon"
+      }
+     },
+     {
+      "score": 0.6062327119242134,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.04415509252860263
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949990233586975
+       }
+      ],
+      "target": {
+       "id": "ENSG00000109158",
+       "approvedSymbol": "GABRA4",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit alpha4"
+      }
+     },
+     {
+      "score": 0.6058287886452421,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3898547297563343
+       },
+       {
+        "id": "clinical",
+        "score": 0.9770496183745507
+       }
+      ],
+      "target": {
+       "id": "ENSG00000176884",
+       "approvedSymbol": "GRIN1",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 1"
+      }
+     },
+     {
+      "score": 0.6057595801595107,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.02870784322054877
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000268089",
+       "approvedSymbol": "GABRQ",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit theta"
+      }
+     },
+     {
+      "score": 0.6056261207675413,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.024317231904464845
+       },
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000163285",
+       "approvedSymbol": "GABRG1",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit gamma1"
+      }
+     },
+     {
+      "score": 0.6055285986664242,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.038502283848736
+       },
+       {
+        "id": "clinical",
+        "score": 0.9941234509491312
+       }
+      ],
+      "target": {
+       "id": "ENSG00000274286",
+       "approvedSymbol": "ADRA2B",
+       "approvedName": "adrenoceptor alpha 2B"
+      }
+     },
+     {
+      "score": 0.6053390221805224,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2059585107475171
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000136531",
+       "approvedSymbol": "SCN2A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 2"
+      }
+     },
+     {
+      "score": 0.6052252036751906,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.37042743325470107
+       },
+       {
+        "id": "clinical",
+        "score": 0.9770281317559765
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198785",
+       "approvedSymbol": "GRIN3A",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 3A"
+      }
+     },
+     {
+      "score": 0.6048869610581719,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9949931199975268
+       }
+      ],
+      "target": {
+       "id": "ENSG00000094755",
+       "approvedSymbol": "GABRP",
+       "approvedName": "gamma-aminobutyric acid type A receptor subunit pi"
+      }
+     },
+     {
+      "score": 0.6034859934321358,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.16362624927235656
+       },
+       {
+        "id": "clinical",
+        "score": 0.984507322168897
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166736",
+       "approvedSymbol": "HTR3A",
+       "approvedName": "5-hydroxytryptamine receptor 3A"
+      }
+     },
+     {
+      "score": 0.6008341004045927,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.057753425773104
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196876",
+       "approvedSymbol": "SCN8A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 8"
+      }
+     },
+     {
+      "score": 0.6008289673510554,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.057584556107100775
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183873",
+       "approvedSymbol": "SCN5A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 5"
+      }
+     },
+     {
+      "score": 0.6004389568113317,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.21296718012514873
+       },
+       {
+        "id": "clinical",
+        "score": 0.9770281317559765
+       }
+      ],
+      "target": {
+       "id": "ENSG00000105464",
+       "approvedSymbol": "GRIN2D",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2D"
+      }
+     },
+     {
+      "score": 0.6001873356588945,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.03647584785669726
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000185313",
+       "approvedSymbol": "SCN10A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 10"
+      }
+     },
+     {
+      "score": 0.5999563482497166,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.028876712886552
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000169432",
+       "approvedSymbol": "SCN9A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 9"
+      }
+     },
+     {
+      "score": 0.599448175949525,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.012158615952232422
+       },
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000136546",
+       "approvedSymbol": "SCN7A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 7"
+      }
+     },
+     {
+      "score": 0.5990785960948404,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000007314",
+       "approvedSymbol": "SCN4A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 4"
+      }
+     },
+     {
+      "score": 0.5990785960948404,
+      "datatypeScores": [
+       {
+        "id": "clinical",
+        "score": 0.9854388006800143
+       }
+      ],
+      "target": {
+       "id": "ENSG00000153253",
+       "approvedSymbol": "SCN3A",
+       "approvedName": "sodium voltage-gated channel alpha subunit 3"
+      }
+     },
+     {
+      "score": 0.5972986410104556,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.10965555935470823
+       },
+       {
+        "id": "clinical",
+        "score": 0.9770281317559765
+       }
+      ],
+      "target": {
+       "id": "ENSG00000161509",
+       "approvedSymbol": "GRIN2C",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2C"
+      }
+     },
+     {
+      "score": 0.5971376814227487,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.473618050574994
+       },
+       {
+        "id": "clinical",
+        "score": 0.9585652408953452
+       }
+      ],
+      "target": {
+       "id": "ENSG00000069535",
+       "approvedSymbol": "MAOB",
+       "approvedName": "monoamine oxidase B"
+      }
+     },
+     {
+      "score": 0.594612256173101,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.021277577916406734
+       },
+       {
+        "id": "clinical",
+        "score": 0.9770281317559765
+       }
+      ],
+      "target": {
+       "id": "ENSG00000116032",
+       "approvedSymbol": "GRIN3B",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 3B"
+      }
+     },
+     {
+      "score": 0.5847385294768098,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8704704567667557
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9183269571407539
+       }
+      ],
+      "target": {
+       "id": "ENSG00000172260",
+       "approvedSymbol": "NEGR1",
+       "approvedName": "neuronal growth regulator 1"
+      }
+     },
+     {
+      "score": 0.5844431445972054,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.18328127038972145
+       },
+       {
+        "id": "clinical",
+        "score": 0.9522005307621465
+       }
+      ],
+      "target": {
+       "id": "ENSG00000134640",
+       "approvedSymbol": "MTNR1B",
+       "approvedName": "melatonin receptor 1B"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

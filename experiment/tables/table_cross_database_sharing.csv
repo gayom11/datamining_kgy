@@ -1,0 +1,6 @@
+test,value,denominator,note
+ClinPGx unique PMIDs,60,NA,clinical + variant annotations combined
+PubChem BioAssay unique PMIDs,28,NA,assay records carrying a PubMed ID
+PMIDs shared ACROSS the two databases,0,88,direct test of the cross-database element of H3
+ClinPGx PMIDs backing >=2 records (within-database),52,60,"within-database multiplicity, which IS demonstrated"
+largest number of records from one publication,65,NA,single most-reused publication

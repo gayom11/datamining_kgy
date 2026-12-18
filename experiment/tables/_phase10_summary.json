@@ -1,0 +1,31 @@
+{
+ "clinpgx_records": 247,
+ "unique_pmids": 60,
+ "r_dup": 4.117,
+ "cohort_keys": 65,
+ "pairs": 45,
+ "single_study_pairs": 41,
+ "frac_single_study": 0.911,
+ "concordance": {
+  "CONFLICTING": 5,
+  "ALL_POSITIVE": 6,
+  "NOT_EVALUABLE": 3,
+  "ALL_NULL": 31
+ },
+ "replication": {
+  "CONFLICTING": 4,
+  "SINGLE_STUDY": 41
+ },
+ "h1_ae_pmids": 5,
+ "h1_eff_pmids": 34,
+ "h1_ratio": 0.147,
+ "h1_best_level_ae": "3",
+ "h1_best_level_eff": "3",
+ "h4_abstract_coverage": 0.533,
+ "p_adj": 0.125,
+ "p_rep": 0.0,
+ "evidence_level_distribution": {
+  "3": 47,
+  "4": 3
+ }
+}

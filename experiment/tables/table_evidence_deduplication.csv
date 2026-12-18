@@ -1,0 +1,5 @@
+scope,db_records,unique_pmids,records_per_pmid
+ClinPGx clinical annotations,50,41,1.22
+ClinPGx variant annotations,197,60,3.283
+ALL ClinPGx (combined),247,60,4.117
+Study-parameter level,111,40,2.775

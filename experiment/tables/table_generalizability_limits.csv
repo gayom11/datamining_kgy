@@ -1,0 +1,5 @@
+limit,n,denominator,pct,consequence
+ancestry unspecified or unknown,95,111,85.6,ancestry-stratified generalisation is not supportable for most records
+cohort size below 100,24,110,21.8,small-sample findings are vulnerable to winner's curse
+no ClinPGx annotation above evidence level 2B,50,50,100.0,no annotation reaches the tier used for clinical prescribing guidance
+patient-level genotype + outcome data unavailable,NA,NA,NA,individual risk prediction is STRUCTURALLY not possible here and is not attempted or claimed

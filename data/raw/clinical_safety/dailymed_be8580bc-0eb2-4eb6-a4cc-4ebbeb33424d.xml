@@ -1,0 +1,2045 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:hl7-org:v3" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="6015d09c-1d55-38af-e063-6294a90ae416"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use Methylphenidate Hydrochloride Extended-Release Tablets USP CII safely and effectively. See full prescribing information for Methylphenidate Hydrochloride Extended-Release Tablets USP CII.
+ <br/>
+      <br/>
+Methylphenidate hydrochloride extended-release tablets, for oral use, CII
+ <br/>
+      <br/>
+Initial U.S. Approval: 1955
+</title>
+   <effectiveTime value="20261112"/>
+   <setId root="be8580bc-0eb2-4eb6-a4cc-4ebbeb33424d"/>
+   <versionNumber value="15"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="173360061"/>
+            <name>KVK-Tech, Inc.</name>
+            <assignedEntity>
+               <assignedOrganization>
+                  <id root="1.3.6.1.4.1.519.1" extension="079385868"/>
+                  <name>ABHAI LLC</name>
+                  <assignedEntity>
+                     <assignedOrganization>
+                        <id root="1.3.6.1.4.1.519.1" extension="173360061"/>
+                        <name>KVK-Tech, Inc.</name>
+                     </assignedOrganization>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="10702-075" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                     <performance>
+                        <actDefinition>
+                           <code code="C43360" displayName="manufacture" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <product>
+                              <manufacturedProduct classCode="MANU">
+                                 <manufacturedMaterialKind>
+                                    <code code="10702-076" codeSystem="2.16.840.1.113883.6.69"/>
+                                 </manufacturedMaterialKind>
+                              </manufacturedProduct>
+                           </product>
+                        </actDefinition>
+                     </performance>
+                  </assignedEntity>
+               </assignedOrganization>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section>
+               <id root="6016823f-51ff-24dc-e063-6294a90a2d44"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <effectiveTime value="20261112"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="10702-076" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>METHYLPHENIDATE HYDROCHLORIDE EXTENDED RELEASE</name>
+                        <formCode code="C42998" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>methylphenidate hydrochloride extended release</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="20"/>
+                              <denominator unit="1" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="4B3SC438HI" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>METHYLPHENIDATE HYDROCHLORIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="207ZZ9QZ49" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>METHYLPHENIDATE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3NXW29V3WO" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSES</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MAGNESIUM STEARATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CELLULOSE, MICROCRYSTALLINE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TALC</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="60" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="10702-076-06" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20150609"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="100" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="10702-076-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20150609"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA207488" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20150609"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="white" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">K;76</value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="7" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <policy classCode="DEADrugSchedule">
+                           <code code="C48675" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CII"/>
+                        </policy>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="10702-075" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>METHYLPHENIDATE HYDROCHLORIDE EXTENDED RELEASE</name>
+                        <formCode code="C42998" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>methylphenidate hydrochloride extended release</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator unit="mg" value="10"/>
+                              <denominator unit="1" value="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="4B3SC438HI" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>METHYLPHENIDATE HYDROCHLORIDE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="207ZZ9QZ49" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>METHYLPHENIDATE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3NXW29V3WO" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSES</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MAGNESIUM STEARATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>CELLULOSE, MICROCRYSTALLINE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="7SEV7J4R1U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TALC</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="60" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="10702-075-06" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20150609"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="100" unit="1"/>
+                              <denominator value="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="10702-075-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="Type 0: Not a Combination Product" xsi:type="CV"/>
+                              </characteristic>
+                           </subjectOf>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20150609"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <approval>
+                           <id extension="ANDA207488" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ANDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20150609"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48325" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="white" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">K;75</value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value value="1" xsi:type="INT"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value unit="mm" value="7" xsi:type="PQ"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value code="C48348" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ROUND" xsi:type="CE">
+                              <originalText/>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <policy classCode="DEADrugSchedule">
+                           <code code="C48675" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CII"/>
+                        </policy>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="Leaf74e0c-3d24-4f31-bf44-adc8ac02349f">
+               <id root="40950048-0e43-4661-e063-6394a90a2bb1"/>
+               <code code="34066-1" codeSystem="2.16.840.1.113883.6.1" displayName="BOXED WARNING SECTION"/>
+               <title>WARNING: ABUSE AND DEPENDENCE</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">CNS stimulants, including Methylphenidate hydrochloride extended-release tablets, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy [see Warnings and Precautions (5.1), Drug Abuse and Dependence (9.2, 9.3)].</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20250908"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>WARNING: ABUSE AND DEPENDENCE</paragraph>
+                        <paragraph>See full prescribing information for complete boxed warning. 
+    <br/>
+                           <br/>  • CNS stimulants, including Methylphenidate hydrochloride extended-release tablets, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence (5.1, 9.2, 9.3). 
+    <br/>
+                           <br/>  • Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy (5.1, 9.2)
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="L26217717-a5a1-4f35-81d3-692a99e51b7f">
+               <id root="40950048-0e44-4661-e063-6394a90a2bb1"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1 INDICATIONS AND USAGE</title>
+               <text>
+                  <paragraph>Methylphenidate hydrochloride extended-release tablets are indicated for the treatment of:</paragraph>
+                  <paragraph>• Attention Deficit Hyperactivity Disorders (ADHD) in pediatric patients 6 years and older and adults 
+  <br/>
+                     <br/>  • Narcolepsy
+ </paragraph>
+                  <paragraph>Limitations of Use: 
+  <br/>  The use of Methylphenidate hydrochloride is not recommended in pediatric patients younger than 6 years of age because they had higher plasma exposure and a higher incidence of adverse reactions (e.g., weight loss) than patients 6 years and older at the same dosage
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.7), Use in Specific Populations (8.4)].</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20250908"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Methylphenidate hydrochloride extended-release tablet is a central nervous system (CNS) stimulant indicated for the treatment of Attention Deficit Hyperactivity Disorders (ADHD) and Narcolepsy (1).</paragraph>
+                        <paragraph>Limitations of Use: 
+    <br/>  The use of Methylphenidate hydrochloride is not recommended in pediatric patients younger than 6 years of age because they had higher plasma exposure and a higher incidence of adverse reactions (e.g., weight loss) than patients 6 years and older at the same dosage (5.7 and 8.4).
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="L7b6258b3-8ce3-4587-9d43-bf615a034c61">
+               <id root="40950048-0e45-4661-e063-6394a90a2bb1"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2 DOSAGE AND ADMINISTRATION</title>
+               <text/>
+               <effectiveTime value="20240216"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>
+                           <content styleCode="italics">Methylphenidate hydrochloride extended-release tablets</content>(2.2): 
+    <br/>
+                           <br/>  • May switch to Methylphenidate hydrochloride extended-release tablets when the 8-hour dosage of Methylphenidate hydrochloride extended-release tablets corresponds to the titrated 8-hour dosage of methylphenidate hydrochloride tablets. 
+    <br/>
+                           <br/>  • Must be swallowed whole and never crushed or chewed.
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="Lf8dfa788-c26f-499a-8be4-39d5761c06f3">
+                     <id root="40950048-0e46-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.1 Pretreatment Screening</title>
+                     <text>
+                        <paragraph>Prior to treating pediatric patients and adults with central nervous system (CNS) stimulants, including Methylphenidate hydrochloride extended-release tablets, assess for the presence of cardiac disease (i.e., perform a careful history including family history of sudden death or ventricular arrhythmia, and physical examination)
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.2)]</content>.
+
+ </paragraph>
+                        <paragraph>Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy. Maintain careful prescription records, educate patients about abuse, monitor for signs of abuse and overdose, and periodically reevaluate the need for Methylphenidate hydrochloride extended-release tablets use
+ 
+  <content styleCode="italics">[see Boxed Warning, Warnings and Precautions (5.1), Drug Abuse and Dependence (9.2, 9.3)]</content>.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20240216"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L96dded5a-3840-4aec-8cc6-ecf36493e0d9">
+                     <id root="40950048-0e47-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.2 General Dosing Information</title>
+                     <text>
+                        <paragraph>Methylphenidate hydrochloride extended-release tablets have a duration of action of approximately 8 hours. Therefore, Methylphenidate hydrochloride extended-release tablets may be used in place of methylphenidate hydrochloride tablets when the 8-hour dosage of Methylphenidate hydrochloride extended-release tablets corresponds to the titrated 8-hour dosage of methylphenidate hydrochloride tablets. Methylphenidate hydrochloride extended-release tablets must be swallowed whole and never crushed or chewed.</paragraph>
+                        <paragraph>Pharmacological treatment of ADHD may be needed for extended periods. Periodically reevaluate the long-term use of Methylphenidate hydrochloride extended-release tablets, and adjust dosage as needed.</paragraph>
+                     </text>
+                     <effectiveTime value="20210405"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Lc44bd520-9cae-4050-8d3f-28ac7a4e1868">
+                     <id root="40950048-0e48-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.3 Dose Reduction and Discontinuation</title>
+                     <text>
+                        <paragraph>If paradoxical worsening of symptoms or other adverse reactions occur, reduce the dosage, or, if necessary, discontinue Methylphenidate hydrochloride extended-release tablets. If improvement is not observed after appropriate dosage adjustment over a one-month period, the drug should be discontinued.</paragraph>
+                     </text>
+                     <effectiveTime value="20210405"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Ld6a9e788-bc5e-4552-97ce-2e643e66e5e9">
+               <id root="40950048-0e49-4661-e063-6394a90a2bb1"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3 DOSAGE FORMS AND STRENGTHS</title>
+               <text>
+                  <paragraph>• 10 mg extended-release tablets, white to off-white, round, biconvex tablets debossed “K75” on one side and plain on the other side. 
+  <br/>  • 20 mg extended-release tablets, white to off-white, round, biconvex tablets debossed “K76” on one side and plain on the other side.
+ </paragraph>
+               </text>
+               <effectiveTime value="20210405"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>• Extended-Release Tablets: 10 mg and 20 mg (3)</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="Le1c63c52-8833-42c5-834a-5dd07b34e575">
+               <id root="40950048-0e4a-4661-e063-6394a90a2bb1"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS</title>
+               <text>
+                  <paragraph>• Hypersensitivity to methylphenidate or other components of Methylphenidate hydrochloride extended-release tablets. Hypersensitivity reactions, such as angioedema and anaphylactic reactions, have been reported in patients treated with methylphenidate
+ 
+  <content styleCode="italics">[see Adverse Reactions (6)]</content>. 
+  <br/>
+                     <br/>  • Concomitant treatment with monoamine oxidase inhibitors (MAOIs), or within 14 days following discontinuation of treatment with an MAOI, because of the risk of hypertensive crises
+ 
+  <content styleCode="italics">[see Drug Interactions (7.1)]</content>.
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20210406"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>• Known hypersensitivity to methylphenidate or other product components of Methylphenidate hydrochloride extended-release tablets (4). 
+    <br/>
+                           <br/>  • Concurrent treatment with a monoamine oxidase inhibitor (MAOI), or use of an MAOI within the preceding 14 days (4).
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="L8cecf714-f3b0-422e-a3e7-a213fcb4015f">
+               <id root="40950048-0e4b-4661-e063-6394a90a2bb1"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5 WARNINGS AND PRECAUTIONS</title>
+               <text/>
+               <effectiveTime value="20250908"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>•
+ 
+    <content styleCode="italics">Serious Cardiovascular Events</content>: Sudden death has been reported in association with CNS-stimulant treatment at usual doses in pediatric patients with structural cardiac abnormalities or other serious heart problems. In adults, sudden death, stroke, and myocardial infarction have been reported. Avoid use in patients with known structural cardiac abnormalities, cardiomyopathy, serious heart rhythm arrhythmias, or coronary artery disease (5.2). 
+    <br/>
+                           <br/>  •
+ 
+    <content styleCode="italics">Blood Pressure and Heart Rate Increases</content>: Monitor blood pressure and pulse. Consider the benefits and risk in patients for whom an increase in blood pressure or heart rate would be problematic (5.3). 
+    <br/>
+                           <br/>  •
+ 
+    <content styleCode="italics">Psychiatric Adverse Reactions</content>: Use of stimulants may cause psychotic or manic symptoms in patients with no prior history or exacerbation of symptoms in patients with preexisting psychiatric illness. Evaluate for preexisting psychotic or bipolar disorder prior to Methylphenidate hydrochloride extended-release tablets use (5.4). 
+    <br/>
+                           <br/>  •
+ 
+    <content styleCode="italics">Priapism</content>: Cases of painful and prolonged penile erections, and priapism have been reported with methylphenidate products. Immediate medical attention should be sought if signs or symptoms of prolonged penile erections or priapism are observed (5.5). 
+    <br/>
+                           <br/>  •
+ 
+    <content styleCode="italics">Peripheral Vasculopathy, including Raynaud’s Phenomenon</content>: Stimulants used to treat ADHD are associated with peripheral vasculopathy, including Raynaud’s phenomenon. Careful observation for digital changes is necessary during treatment with ADHD stimulants (5.6). 
+    <br/>
+                           <br/>  •
+ 
+    <content styleCode="italics">Long-Term Suppression of Growth in Pediatric Patients</content>: Monitor height and weight at appropriate intervals in pediatric patients (5.7).
+
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="La5b31657-567b-4b98-8105-56dfe0fa26ce">
+                     <id root="40950048-0e4c-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.1 Potential for Abuse and Dependence</title>
+                     <text>
+                        <paragraph>CNS stimulants, including Methylphenidate hydrochloride extended-release tablets, other methylphenidate-containing products, and amphetamines, have a high potential for abuse and dependence. Assess the risk of abuse prior to prescribing, and monitor for signs of abuse and dependence while on therapy
+ 
+  <content styleCode="italics">[see Boxed Warning, Drug Abuse and Dependence (9.2, 9.3)]</content>.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20250908"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L48f3e015-af69-4727-aa22-73108314aafd">
+                     <id root="40950048-0e4d-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.2 Serious Cardiovascular Reactions</title>
+                     <text>
+                        <paragraph>Sudden death, stroke, and myocardial infarction have been reported in adults with CNS stimulant treatment at recommended doses. Sudden death has been reported in pediatric patients with structural cardiac abnormalities and other serious heart problems taking CNS stimulants at recommended doses for ADHD. Avoid use in patients with known serious structural cardiac abnormalities, cardiomyopathy, serious heart rhythm abnormalities, coronary artery disease, and other serious heart problems. Further evaluate patients who develop exertional chest pain, unexplained syncope, or arrhythmias during Methylphenidate hydrochloride extended-release tablets treatment.</paragraph>
+                     </text>
+                     <effectiveTime value="20210405"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L9fc50b15-5e6e-4468-bc30-23413cc27f69">
+                     <id root="40950048-0e4e-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.3 Blood Pressure and Heart Rate Increases</title>
+                     <text>
+                        <paragraph>CNS stimulants cause an increase in blood pressure (mean increase approximately 2 to 4 mmHg) and heart rate (mean increase approximately 3 to 6 beats per minute). Individuals may have larger increases. Monitor all patients for hypertension and tachycardia.</paragraph>
+                     </text>
+                     <effectiveTime value="20240216"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L0fc378da-06fc-4f9b-bd33-43094662d8a4">
+                     <id root="40950048-0e4f-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.4 Psychiatric Adverse Reactions</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Exacerbation of Preexisting Psychosis</content>
+                        </paragraph>
+                        <paragraph>CNS stimulants may exacerbate symptoms of behavior disturbance and thought disorder in patients with a preexisting psychotic disorder.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Induction of a Manic Episode in Patients with Bipolar Disorder</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="underline"/>CNS stimulants may induce a manic or mixed mood episode in patients. Prior to initiating treatment, screen patients for risk factors for developing a manic episode (e.g., comorbid or history of depressive symptoms or a family history of suicide, bipolar disorder, or depression).
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">New Psychotic or Manic Symptoms</content>
+                        </paragraph>
+                        <paragraph>CNS stimulants, at recommended doses, may cause psychotic or manic symptoms (e.g., hallucinations, delusional thinking, or mania) in patients without a prior history of psychotic illness or mania. If such symptoms occur, consider discontinuing Methylphenidate hydrochloride extended-release tablets. In a pooled analysis of multiple short-term, placebo-controlled studies of CNS stimulants, psychotic or manic symptoms occurred in approximately 0.1% of CNS stimulant-treated patients, compared to 0 in placebo-treated patients.</paragraph>
+                     </text>
+                     <effectiveTime value="20210405"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L27f4538c-0546-4f82-bbed-0a54b220d459">
+                     <id root="40950048-0e50-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.5 Priapism</title>
+                     <text>
+                        <paragraph>Prolonged and painful erections, sometimes requiring surgical intervention, have been reported with methylphenidate products in both pediatric and adult patients. Priapism was not reported with drug initiation but developed after some time on the drug, often subsequent to an increase in dose. Priapism has also appeared during a period of drug withdrawal (drug holidays or during discontinuation). Patients who develop abnormally sustained or frequent and painful erections should seek immediate medical attention.</paragraph>
+                     </text>
+                     <effectiveTime value="20210405"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L61314e98-ef31-48d0-8926-8bd207d3bf8b">
+                     <id root="40950048-0e51-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.6 Peripheral Vasculopathy, including Raynaud’s Phenomenon</title>
+                     <text>
+                        <paragraph>CNS stimulants, including Methylphenidate hydrochloride extended-release tablets, used to treat ADHD are associated with peripheral vasculopathy, including Raynaud’s phenomenon. Signs and symptoms are usually intermittent and mild; however, very rare sequelae include digital ulceration and/or soft tissue breakdown. Effects of peripheral vasculopathy, including Raynaud’s phenomenon, were observed in postmarketing reports at different times and at therapeutic doses in all age groups throughout the course of treatment. Signs and symptoms generally improve after reduction in dose or discontinuation of drug. Careful observation for digital changes is necessary during treatment with ADHD stimulants. Further clinical evaluation (e.g., rheumatology referral) may be appropriate for certain patients.</paragraph>
+                     </text>
+                     <effectiveTime value="20210405"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Lf9823849-d721-416f-9878-3aefc1f974a1">
+                     <id root="40950048-0e52-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.7 Long-Term Suppression of Growth in Pediatric Patients</title>
+                     <text>
+                        <paragraph>Methylphenidate hydrochloride is not approved for use and is not recommended in pediatric patients below 6 years of age
+ 
+  <content styleCode="italics">[see Use in Specific Populations (8.4)].</content>
+                        </paragraph>
+                        <paragraph>CNS stimulants have been associated with weight loss and slowing of growth rate in pediatric patients.</paragraph>
+                        <paragraph>Careful follow-up of weight and height in pediatric patients ages 7 to 10 years who were randomized to either methylphenidate or non-medication treatment groups over 14 months, as well as in naturalistic subgroups of newly methylphenidate-treated and non-medication treated patients over 36 months (to the ages of 10 to 13 years), suggests that consistently medicated pediatric patients (i.e., treatment for 7 days per week throughout the year) have a temporary slowing in growth rate (on average, a total of about 2 cm less growth in height and 2.7 kg less growth in weight over 3 years), without evidence of growth rebound during this period of development.</paragraph>
+                        <paragraph>Closely monitor growth (weight and height) in pediatric patients treated with CNS stimulants, including Methylphenidate hydrochloride extended-release tablets. Patients who are not growing or gaining height or weight as expected may need to have their treatment interrupted.</paragraph>
+                     </text>
+                     <effectiveTime value="20250908"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="L0f0aa4f9-4a23-4385-94cd-8a1c4b1318b7">
+               <id root="40950048-0e53-4661-e063-6394a90a2bb1"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6 ADVERSE REACTIONS</title>
+               <text>
+                  <paragraph>The following are discussed in more detail in other sections of the labeling:</paragraph>
+                  <paragraph>• Abuse and Dependence
+ 
+  <content styleCode="italics">[see Boxed Warning, Warnings and Precautions (5.1), Drug Abuse and Dependence (9.2, 9.3)]</content>
+                     <br/>
+                     <br/>  • Known hypersensitivity to methylphenidate or other ingredients of Methylphenidate hydrochloride extended-release tablets
+ 
+  <content styleCode="italics">[see Contraindications (4)]</content>
+                     <br/>
+                     <br/>  • Hypertensive crisis with Concomitant Use of Monoamine Oxidase Inhibitors
+ 
+  <content styleCode="italics">[see Contraindications (4), Drug Interactions (7.1)]</content>
+                     <br/>
+                     <br/>  • Serious Cardiovascular Reactions
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.2)]</content>
+                     <br/>
+                     <br/>  • Blood Pressure and Heart Rate Increases
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.3)]</content>
+                     <br/>
+                     <br/>  • Psychiatric Adverse Reactions
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.4)]</content>
+                     <br/>
+                     <br/>  • Priapism
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.5)]</content>
+                     <br/>
+                     <br/>  • Peripheral Vasculopathy, Including Raynaud’s Phenomenon
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.6)]</content>
+                     <br/>
+                     <br/>  • Long-term Suppression of Growth in Pediatric Patients 
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.7)]</content>
+                  </paragraph>
+                  <paragraph>The following adverse reactions associated with the use of Methylphenidate hydrochloride extended-release tablets and other methylphenidate products were identified in clinical trials, spontaneous reports, and literature. Because these reactions were reported voluntarily from a population of uncertain size, it is not always possible to estimate their frequency reliably or to establish a causal relationship to drug exposure.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Adverse Reactions Reported with Methylphenidate hydrochloride extended-release tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Infections and Infestations:</content>nasopharyngitis 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Blood and the Lymphatic System Disorders:</content>leukopenia, thrombocytopenia, anemia 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Immune System Disorders:</content>hypersensitivity reactions, including angioedema, and anaphylaxis 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Metabolism and Nutrition Disorders:</content>decreased appetite, reduced weight gain, and suppression of growth during prolonged use in pediatric patients 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Psychiatric Disorders:</content>insomnia, anxiety, restlessness, agitation, psychosis (sometimes with visual and tactile hallucinations), depressed mood 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Nervous System Disorders:</content>headache, dizziness, tremor, dyskinesia, including choreoathetoid movements, drowsiness, convulsions, cerebrovascular disorders (including vasculitis, cerebral hemorrhages and cerebrovascular accidents), serotonin syndrome in combination with serotonergic drugs 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Eye Disorders:</content>blurred vision, difficulties in visual accommodation 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Cardiac Disorders:</content>tachycardia, palpitations, increased blood pressure, arrhythmias, angina pectoris 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Respiratory, Thoracic, and Mediastinal Disorders:</content>cough 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Gastrointestinal Disorders:</content>dry mouth, nausea, vomiting, abdominal pain, dyspepsia
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Hepatobiliary Disorders:</content>abnormal liver function, ranging from transaminase elevation to severe hepatic injury 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Skin and Subcutaneous Tissue Disorders:</content>hyperhidrosis, pruritus, urticaria, exfoliative dermatitis, scalp hair loss, erythema multiforme rash, thrombocytopenic purpura 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Musculoskeletal and Connective Tissue Disorders:</content>arthralgia, muscle cramps, rhabdomyolysis 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Investigations:</content>weight loss (adult ADHD patients)
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Additional Adverse Reactions Reported with Other Methylphenidate-Containing Products</content>
+                  </paragraph>
+                  <paragraph>The list below shows adverse reactions not listed for Methylphenidate hydrochloride extended-release tablets that have been reported with other methylphenidate-containing products.</paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Blood and Lymphatic Disorders:</content>pancytopenia 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Immune System Disorders:</content>hypersensitivity reactions, such as auricular swelling, bullous conditions, eruptions, exanthemas 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Psychiatric Disorders:</content>affect lability, mania, disorientation, and libido changes 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Nervous System Disorders:</content>migraine 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Eye Disorders:</content>diplopia, mydriasis 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Cardiac Disorders:</content>sudden cardiac death, myocardial infarction, bradycardia, extrasystole 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Vascular Disorders:</content>peripheral coldness, Raynaud's phenomenon 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Respiratory, Thoracic and Mediastinal Disorders:</content>pharyngolaryngeal pain, dyspnea 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Gastrointestinal Disorders:</content>diarrhea, constipation 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Skin and Subcutaneous Tissue Disorders:</content>angioneurotic edema, erythema, fixed drug eruption 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Musculoskeletal, Connective Tissue and bone Disorders:</content>myalgia, muscle twitching 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Renal and Urinary Disorders:</content>hematuria 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Reproductive System and Breast Disorders:</content>gynecomastia 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">General Disorders:</content>fatigue, hyperpyrexia 
+  <br/>
+                     <br/>
+                     <content styleCode="italics">Urogenital Disorders:</content>priapism
+
+ </paragraph>
+               </text>
+               <effectiveTime value="20250723"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Common adverse reactions: tachycardia, palpitations, headache, insomnia, anxiety, hyperhidrosis, weight loss, decreased appetite, dry mouth, nausea, and abdominal pain (6).</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">To report SUSPECTED ADVERSE REACTIONS, contact KVK-Tech, Inc. at 1-800-862-3895 or FDA at 1-800-FDA-1088 or www.fda.gov/medwatch.</content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="L95f0d4d4-e4dd-459c-95cd-cbc844c28e39">
+               <id root="40950048-0e54-4661-e063-6394a90a2bb1"/>
+               <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+               <title>7 DRUG INTERACTIONS</title>
+               <text/>
+               <effectiveTime value="20250723"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>• Antihypertensive drugs: Monitor blood pressure. Adjust dosage of antihypertensive drug as needed (7.1). 
+    <br/>
+                           <br/>  • Halogenated anesthetics: Avoid use of Methylphenidate hydrochloride extended-release tablets on the day of surgery if halogenated anesthetics will be used (7.1). 
+   </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="L020078e7-5574-4cef-b0b5-37b65f0eba04">
+                     <id root="40950048-0e55-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.1 Clinically Important Drug Interactions with Methylphenidate hydrochloride extended-release tablets</title>
+                     <text>
+                        <paragraph>Table 1 presents clinically important drug interactions with Methylphenidate hydrochloride extended-release tablets.</paragraph>
+                        <paragraph>Table 1: Clinically Important Drug Interactions with Methylphenidate hydrochloride extended-release tablets</paragraph>
+                        <table width="100%" border="1">
+                           <tbody>
+                              <tr>
+                                 <td colspan="2" align="left">
+                                    <content styleCode="bold">Monoamine Oxidase Inhibitors (MAOI)</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left">
+                                    <content styleCode="italics">Clinical Impact</content>
+                                 </td>
+                                 <td>Concomitant use of MAOIs and CNS stimulants, including Methylphenidate hydrochloride extended-release tablets can cause hypertensive crisis. Potential outcomes include death, stroke, myocardial infarction, aortic dissection, ophthalmological complications, eclampsia, pulmonary edema, and renal failure
+    
+     <content styleCode="italics">[see Contraindications (4)]</content>.
+   
+    </td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Intervention</content>
+                                 </td>
+                                 <td>Concomitant use of Methylphenidate hydrochloride extended-release tablets with MAOIs or within 14 days after discontinuing MAOI treatment is contraindicated.</td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Examples</content>
+                                 </td>
+                                 <td>selegiline, tranylcypromine, isocarboxazid, phenelzine, linezolid, methylene blue</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left">
+                                    <content styleCode="bold">Antihypertensive Drugs</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Clinical Impact</content>
+                                 </td>
+                                 <td>Methylphenidate hydrochloride extended-release tablets may decrease the effectiveness of drugs used to treat hypertension
+    
+     <content styleCode="italics">[see Warnings and Precautions (5.3)]</content>.
+   
+    </td>
+                              </tr>
+                              <tr>
+                                 <td align="left">
+                                    <content styleCode="italics">Intervention</content>
+                                 </td>
+                                 <td>Monitor blood pressure and adjust the dosage of the antihypertensive drug as needed.</td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Examples</content>
+                                 </td>
+                                 <td>Potassium-sparing and thiazide diuretics, calcium channel blockers, angiotensin-converting-enzyme (ACE) inhibitors, angiotensin II receptor blockers (ARBs), beta blockers, centrally acting alpha-2 receptor agonists</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2">
+                                    <content styleCode="bold">Halogenated Anesthetics</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Clinical Impact</content>
+                                 </td>
+                                 <td>Concomitant use of halogenated anesthetics and Methylphenidate hydrochloride extended-release tablets may increase the risk of sudden blood pressure and heart rate increase during surgery.</td>
+                              </tr>
+                              <tr>
+                                 <td align="left">
+                                    <content styleCode="italics">Intervention</content>
+                                 </td>
+                                 <td>Avoid use of Methylphenidate hydrochloride extended-release tablets in patients being treated with anesthetics on the day of surgery.</td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Examples</content>
+                                 </td>
+                                 <td>halothane, isoflurane, enflurane, desflurane, sevoflurane</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2">
+                                    <content styleCode="bold">Risperidone</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Clinical Impact</content>
+                                 </td>
+                                 <td>Combined use of methylphenidate with risperidone when there is change, whether an increase or decrease, in dosage of either or both medications, may increase the risk of extrapyramidal symptoms (EPS)</td>
+                              </tr>
+                              <tr>
+                                 <td>
+                                    <content styleCode="italics">Intervention</content>
+                                 </td>
+                                 <td>Monitor for signs of EPS</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                        <paragraph/>
+                     </text>
+                     <effectiveTime value="20250723"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="L7315a795-1238-4884-a754-e4b638725ea1">
+               <id root="40950048-0e56-4661-e063-6394a90a2bb1"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8 USE IN SPECIFIC POPULATIONS</title>
+               <text/>
+               <effectiveTime value="20250908"/>
+               <component>
+                  <section ID="L7447be6c-4e6f-4bcf-9704-53d735f3009f">
+                     <id root="40950048-0e57-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.1 Pregnancy</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Pregnancy Exposure Registry</content>
+                        </paragraph>
+                        <paragraph>There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to ADHD medications, including Methylphenidate hydrochloride extended-release tablets, during pregnancy. Healthcare providers are encouraged to register patients by calling the National Pregnancy Registry for ADHD Medications at 1-866-961-2388 or visit https://womensmentalhealth.org/adhd-medications/</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>Published studies and postmarketing reports on methylphenidate use during pregnancy have not identified a drug- associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. There may be risks to the fetus associated with the use of CNS stimulants use during pregnancy
+ 
+  <content styleCode="italics">(see Clinical Considerations)</content>.
+
+ </paragraph>
+                        <paragraph>No effects on morphological development were observed in embryo-fetal development studies with oral administration of methylphenidate to pregnant rats and rabbits during organogenesis at doses up to 10 and 15 times, respectively, the maximum recommended human dose (MRHD) of 60 mg/day given to adolescents on a mg/m2 basis. However, spina bifida was observed in rabbits at a dose 52 times the MRHD given to adolescents. A decrease in pup body weight was observed in a pre- and post-natal development study with oral administration of methylphenidate to rats throughout pregnancy and lactation at doses 6 times the MRHD given to adolescents
+ 
+  <content styleCode="italics">(see Data)</content>.
+
+ </paragraph>
+                        <paragraph>The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Clinical Considerations</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Fetal/Neonatal Adverse Reactions</content>
+                           <br/>  CNS stimulants, such as Methylphenidate hydrochloride extended-release tablets, can cause vasoconstriction and thereby decrease placental perfusion. No fetal and/or neonatal adverse reactions have been reported with the use of therapeutic doses of methylphenidate during pregnancy; however, premature delivery and low birth weight infants have been reported in amphetamine-dependent mothers.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Data</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Animal Data</content>
+                        </paragraph>
+                        <paragraph>In embryo-fetal development studies conducted in rats and rabbits, methylphenidate was administered orally at doses of up to 75 and 200 mg/kg/day, respectively, during the period of organogenesis. Malformations (increased incidence of fetal spina bifida) were observed in rabbits at the highest dose, which is approximately 52 times the MRHD of 60 mg/day given to adolescents on a mg/m
+ 
+  <sup>2</sup>basis. The no effect level for embryo-fetal development in rabbits was 60 mg/kg/day (15times the MRHD given to adolescents on a mg/m
+ 
+  <sup>2</sup>basis). There was no evidence of morphological development effects in rats, although increased incidences of fetal skeletal variations were seen at the highest dose level (10 times the MRHD of 60 mg/day given to adolescents on a mg/m
+ 
+  <sup>2</sup>basis), which was also maternally toxic. The no effect level for embryo-fetal development in rats was 25 mg/kg/day (3 times the MRHD on a mg/m
+ 
+  <sup>2</sup>basis). When  methylphenidate was administered to rats throughout pregnancy and lactation at doses of up to 45 mg/kg/day, offspring body weight gain was decreased at the highest dose (6 times the MRHD of 60 mg/day given to adolescents on a mg/m
+ 
+  <sup>2</sup>basis), but no other effects on postnatal development were observed. The no effect level for pre- and postnatal development in rats was 15 mg/kg/day (~2 times the MRHD given to adolescents on a mg/m
+ 
+  <sup>2</sup>basis).
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20250908"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L0d975632-e862-477b-9bb3-2b9c5c849413">
+                     <id root="40950048-0e58-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.2 Lactation</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Risk Summary</content>
+                        </paragraph>
+                        <paragraph>Limited published literature, based on milk sampling from seven mothers reports that methylphenidate is present in human milk, which resulted in infant doses of 0.16% to 0.7% of the maternal weight-adjusted dosage and a milk/plasma ratio ranging between 1.1 and 2.7. There are no reports of adverse effects on the breastfed infant and no effects on milk production. Long-term neurodevelopmental effects on infants from stimulant exposure are unknown. The developmental and health benefits of breastfeeding should be considered along with the mother’s clinical need for Methylphenidate hydrochloride extended-release tablets and any potential adverse effects on the breastfed infant from Methylphenidate hydrochloride extended-release tablets or from the underlying maternal condition.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Clinical Considerations</content>
+                        </paragraph>
+                        <paragraph>Monitor breastfeeding infants for adverse reactions, such as agitation, insomnia, anorexia, and reduced weight gain.</paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Lc02764fc-b189-4ab4-953e-055b81a1cdcb">
+                     <id root="40950048-0e59-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.4 Pediatric Use</title>
+                     <text>
+                        <paragraph>The safety and effectiveness of Methylphenidate hydrochloride have not been established in pediatric patients below the age of 6 years.</paragraph>
+                        <paragraph>In studies evaluating extended-release [methylphenidate] products, patients 4 to &lt;6 years of age had higher systemic [methylphenidate] exposures than those observed in older pediatric patients at the same dosage. Pediatric patients 4 to &lt;6 years of age also had a higher incidence of adverse reactions, including weight loss.</paragraph>
+                        <paragraph>The safety and effectiveness of Methylphenidate hydrochloride extended-release tablets for the treatment of ADHD have been established in pediatric patients 6 to 17 years.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Long-Term Suppression of Growth</content>
+                        </paragraph>
+                        <paragraph>Growth should be monitored during treatment with stimulants, including Methylphenidate hydrochloride extended-release tablets. Pediatric patients who are not growing or gaining weight as expected may need to have their treatment interrupted
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.7)]</content>.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Juvenile Animal Toxicity Data</content>
+                        </paragraph>
+                        <paragraph>Rats treated with methylphenidate early in the postnatal period through sexual maturation demonstrated a decrease in spontaneous locomotor activity in adulthood. A deficit in acquisition of a specific learning task was observed in females only. The doses at which these findings were observed are at least 4 times the MRHD of 60 mg/day given to children on a mg/m
+ 
+  <sup>2</sup>basis.
+
+ </paragraph>
+                        <paragraph>In a study conducted in young rats, methylphenidate was administered orally at doses of up to 100 mg/kg/day for 9 weeks, starting early in the postnatal period (postnatal Day 7) and continuing through sexual maturity (postnatal Week 10). When these animals were tested as adults (postnatal Weeks 13 to 14), decreased spontaneous locomotor activity was observed in males and females previously treated with 50 mg/kg/day (approximately 4 times the MRHD of 60 mg/day given to children on a mg/m
+ 
+  <sup>2</sup>basis) or greater, and a deficit in the acquisition of a specific learning task was seen in females exposed to the highest dose (8 times the MRHD given to children on a mg/m
+ 
+  <sup>2</sup>basis). The no effect level for juvenile neurobehavioral development in rats was 5 mg/kg/day (approximately 0.5 times the MRHD given to children on a mg/m
+ 
+  <sup>2</sup>basis). The clinical significance of the long-term behavioral effects observed in rats is unknown.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20250908"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L171f92eb-8d75-4c23-99b5-0b184dfaaaf7">
+                     <id root="40950048-0e5a-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.5 Geriatric Use</title>
+                     <text>
+                        <paragraph>Methylphenidate hydrochloride extended-release tablet has not been studied in the geriatric population.</paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="L5ec31499-4e7a-4bd4-95ab-0292568bda35">
+               <id root="40950048-0e5b-4661-e063-6394a90a2bb1"/>
+               <code code="42227-9" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG ABUSE AND DEPENDENCE SECTION"/>
+               <title>9 DRUG ABUSE AND DEPENDENCE</title>
+               <text/>
+               <effectiveTime value="20210406"/>
+               <component>
+                  <section ID="Lf3537f9a-42dc-4248-8f95-77ad15acc38a">
+                     <id root="40950048-0e5c-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>9.1 Controlled Substance</title>
+                     <text>
+                        <paragraph>Methylphenidate hydrochloride extended-release tablets contain methylphenidate hydrochloride, a Schedule II controlled substance.</paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L90b91fb3-fa25-4707-9ea8-2a1f98a13e78">
+                     <id root="40950048-0e5d-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>9.2 Abuse</title>
+                     <text>
+                        <paragraph>CNS stimulants, including Methylphenidate hydrochloride extended-release tablets, have a high potential for abuse. Abuse is characterized by impaired control over drug use despite harm, and craving.</paragraph>
+                        <paragraph>Signs and symptoms of CNS stimulant abuse include increased heart rate, respiratory rate, blood pressure, and/or sweating, dilated pupils, hyperactivity, restlessness, insomnia, decreased appetite, loss of coordination, tremors, flushed skin, vomiting, and/or abdominal pain. Anxiety, psychosis, hostility, aggression, and suicidal or homicidal ideation have also been observed. Abusers of CNS stimulants may chew, snort, inject, or use other unapproved routes of administration which may result in overdose and death
+ 
+  <content styleCode="italics">[see Overdosage (10)]</content>.
+
+ </paragraph>
+                        <paragraph>To reduce the abuse of CNS stimulants including Methylphenidate hydrochloride extended-release tablets, assess the risk of abuse prior to prescribing. After prescribing, keep careful prescription records, educate patients and their families about abuse and on proper storage and disposal of CNS stimulants
+ 
+  <content styleCode="italics">[see How Supplied/Storage and Handling (16)]</content>, monitor for signs of abuse while on therapy, and reevaluate the need for Methylphenidate hydrochloride extended-release tablets use.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="Lb67ecbd2-0544-4e2c-819d-46e8a3f53ec1">
+                     <id root="40950048-0e5e-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>9.3 Dependence</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Tolerance</content>
+                        </paragraph>
+                        <paragraph>Tolerance (a state of adaptation in which exposure to a drug results in a reduction of the drug’s desired and/or undesired effects over time) can occur during chronic therapy with CNS stimulants, including Methylphenidate hydrochloride extended-release tablets.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Dependence</content>
+                        </paragraph>
+                        <paragraph>Physical dependence (which is manifested by a withdrawal syndrome produced by abrupt cessation, rapid dose reduction, or administration of an antagonist) may occur in patients treated with CNS stimulants including Methylphenidate hydrochloride extended-release tablets. Withdrawal symptoms after abrupt cessation following prolonged high-dosage administration of CNS stimulants include dysphoric mood; fatigue; vivid, unpleasant dreams; insomnia or hypersomnia; increased appetite; and psychomotor retardation or agitation.</paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Lbe07129c-389b-4858-b6dc-89e1aaf56493">
+               <id root="40950048-0e5f-4661-e063-6394a90a2bb1"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>10 OVERDOSAGE</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="underline">Human Experience</content>
+                  </paragraph>
+                  <paragraph>Signs and symptoms of acute overdosage, resulting principally from overstimulation of the central nervous system and from excessive sympathomimetic effects, may include the following: nausea, vomiting, diarrhea, restlessness, anxiety, agitation, tremors, hyperreflexia, muscle twitching, convulsions (which may be followed by coma), euphoria, confusion, hallucinations, delirium, sweating, flushing, headache, hyperpyrexia, tachycardia, palpitations, cardiac arrhythmias, hypertension, hypotension, tachypnea, mydriasis, dryness of mucous membranes, and rhabdomyolysis.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Overdose Management</content>
+                  </paragraph>
+                  <paragraph>Consult with a Certified Poison Control Center (1-800-222-1222) for the latest recommendations.</paragraph>
+               </text>
+               <effectiveTime value="20210406"/>
+            </section>
+         </component>
+         <component>
+            <section ID="L417722b9-bbf3-4575-a839-54e959346dcf">
+               <id root="40950048-0e60-4661-e063-6394a90a2bb1"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11 DESCRIPTION</title>
+               <text>
+                  <paragraph>Methylphenidate hydrochloride extended-release tablet contains methylphenidate hydrochloride, a CNS stimulant. It is available as extended-release tablets of 10 mg and 20 mg strength for oral administration. Methylphenidate hydrochloride is methyl α-phenyl-2-piperidineacetate hydrochloride, and its structural formula is:</paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_bfdff56f-b599-b57a-e053-2995a90afe99"/>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph>Methylphenidate hydrochloride USP is a white, odorless, fine crystalline powder. Its solutions are acid to litmus. It is freely soluble in water and in methanol, soluble in alcohol, and slightly soluble in chloroform and in acetone. Its molecular weight is 269.77 g/mol.</paragraph>
+                  <paragraph>Methylphenidate hydrochloride extended-release tablet contains the following inactive ingredients: hydroxypropyl methylcellulose, magnesium stearate, microcrystalline cellulose, and talc.</paragraph>
+               </text>
+               <effectiveTime value="20210406"/>
+               <component>
+                  <observationMedia ID="img_bfdff56f-b599-b57a-e053-2995a90afe99">
+                     <text>chemical structure</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="figure-01-chemical-structure.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="L54cc7daa-461c-458f-adf3-8a50187d54ab">
+               <id root="40950048-0e61-4661-e063-6394a90a2bb1"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12 CLINICAL PHARMACOLOGY</title>
+               <text/>
+               <effectiveTime value="20240216"/>
+               <component>
+                  <section ID="L95fd477a-f34f-4c57-b8a0-3385f975ea3d">
+                     <id root="40950048-0e62-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>12.1 Mechanism of Action</title>
+                     <text>
+                        <paragraph>Methylphenidate hydrochloride is a CNS stimulant. The mode of therapeutic action in ADHD and narcolepsy is not known.</paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L78048606-f196-4678-bf91-6ef4669a761d">
+                     <id root="40950048-0e63-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>12.2 Pharmacodynamics</title>
+                     <text>
+                        <paragraph>Methylphenidate is a racemic mixture comprised of the
+ 
+  <content styleCode="italics">d-</content>and
+ 
+  <content styleCode="italics">l-threo</content>enantiomers. The
+ 
+  <content styleCode="italics">d-threo</content>enantiomer is more pharmacologically active than the
+ 
+  <content styleCode="italics">l-threo</content>enantiomer. Methylphenidate blocks the reuptake of norepinephrine and dopamine into the presynaptic neuron and increase the release of these monoamines into the extraneuronal space.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Cardiac Electrophysiology</content>
+                        </paragraph>
+                        <paragraph>A formal QT study has not been conducted in patients taking Methylphenidate hydrochloride extended-release tablets.</paragraph>
+                        <paragraph>The effect of dexmethylphenidate, the pharmacologically active d-enantiomer of Methylphenidate hydrochloride tablets, on the QT interval was evaluated in a double-blind, placebo- and open-label active (moxifloxacin)-controlled study following single doses of dexmethylphenidate XR 40 mg (maximum recommended adult total daily dosage) in 75 healthy volunteers. Electrocardiograms were collected up to 12 hours postdose. Frederica’s method for heart rate correction was employed to derive the corrected QT interval (QTcF). The maximum mean prolongation of QTcF intervals was less than 5 ms, and the upper limit of the 90% confidence interval was below 10 ms for all time-matched comparisons versus placebo. This was below the threshold of clinical concern and there was no evident exposure response relationship.</paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="L00a0a7f9-7cfd-4692-8883-bd6c03eb17f6">
+                     <id root="40950048-0e64-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>12.3 Pharmacokinetics</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Absorption</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate hydrochloride in the extended-release tablets is more slowly but as extensively absorbed as in the regular tablets. Relative bioavailability of the extended-release tablet compared to the Methylphenidate hydrochloride tablet, measured by the urinary excretion of Methylphenidate hydrochloride major metabolite (α-phenyl-2-piperidine acetic acid) was 105% (49% to 168%) in children and 101% (85% to 152%) in adults. The time to peak rate in children was 1.9 hours (0.3 to 4.4 hours) for the Methylphenidate hydrochloride tablets and 4.7 hours (1.3 to 8.2 hours) for the Methylphenidate hydrochloride extended-release tablets. An average of 67% of extended-release tablet dose was excreted in children as compared to 86% in adults.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Effect of Food</content>
+                        </paragraph>
+                        <paragraph>After a high-fat meal, both area under the curve (AUC) (by 25 %) and C
+ 
+  <sub>max</sub>(by 27 %) are higher. Time to C
+ 
+  <sub>max</sub>(T
+ 
+  <sub>max</sub>) is faster after a high-fat meal (median T
+ 
+  <sub>max</sub>: 2.5 hours) as compared to without food (median T
+ 
+  <sub>max</sub>: 3 hours).
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Distribution</content>
+                        </paragraph>
+                        <paragraph>Binding to plasma proteins is low (10% to 33%). The volume of distribution was 2.65 ± 1.11 L/kg for d- methylphenidate and 1.80 ± 0.91 L/kg for l- methylphenidate.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Elimination</content>
+                        </paragraph>
+                        <paragraph>The systemic clearance is 0.40 ± 0.12 L/h/kg for d-methylphenidate and 0.73 ± 0.28 L/h/kg for l-methylphenidate.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Metabolism</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate is metabolized primarily by de-esterification to alpha-phenyl-piperidine acetic acid (ritalinic acid), which has little or no pharmacologic activity.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Excretion</content>
+                        </paragraph>
+                        <paragraph>After oral administration, 78% to 97% of the dose is excreted in the urine and 1% to 3% in feces in the form of metabolites within 48 to 96 hours. Most of the dose is excreted in the urine as alpha-phenyl-2-piperidine acetic acid (60% to 86%). The cumulative urinary excretion of alpha-phenyl-2-piperidine acetic acid are not significantly different for Methylphenidate hydrochloride extended-release tablets.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Studies in Specific Populations</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Male and Female Patients</content>
+                        </paragraph>
+                        <paragraph>In a clinical study involving adult subjects who received Methylphenidate hydrochloride extended-release tablets, plasma concentrations of Methylphenidate hydrochloride's major metabolite appeared to be greater in females than in males. No gender differences were observed for Methylphenidate hydrochloride plasma concentration in the same subjects.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Racial or Ethnic Groups</content>
+                        </paragraph>
+                        <paragraph>There is insufficient experience with the use of Methylphenidate hydrochloride extended-release tablets to detect ethnic variations in pharmacokinetics.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Patients with Renal Impairment</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate hydrochloride has not been studied in renally-impaired patients. Renal impairment is expected to have minimal effect on the pharmacokinetics of methylphenidate since less than 1% of a radiolabeled dose is excreted in the urine as unchanged compound, and the major metabolite (ritalinic acid), has little or no pharmacologic activity.</paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Patients with Hepatic Impairment</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate hydrochloride has not been studied in patients with hepatic impairment. Hepatic impairment is expected to have minimal effect on the pharmacokinetics of methylphenidate since it is metabolized primarily to ritalinic acid by nonmicrosomal hydrolytic esterases that are widely distributed throughout the body.</paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="L2220604f-363a-43b4-b8dc-9d11752981bc">
+               <id root="40950048-0e65-4661-e063-6394a90a2bb1"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13 NONCLINICAL TOXICOLOGY</title>
+               <text/>
+               <effectiveTime value="20240216"/>
+               <component>
+                  <section ID="Lcf2f6d43-a432-48ca-959f-d2251c80f552">
+                     <id root="40950048-0e66-4661-e063-6394a90a2bb1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>13.1 Carcinogenesis, Mutagenesis, and Impairment of Fertility</title>
+                     <text>
+                        <paragraph>
+                           <content styleCode="underline">Carcinogenesis</content>
+                        </paragraph>
+                        <paragraph>In a lifetime carcinogenicity study carried out in B6C3F1 mice, methylphenidate caused an increase in hepatocellular adenomas, and in males only, an increase in hepatoblastomas at a daily dose of approximately 60 mg/kg/day. This dose is approximately 2 times the MRHD of 60 mg/day given to children on mg/m2 basis. Hepatoblastoma is a relatively rare rodent malignant tumor type. There was no increase in total malignant hepatic tumors. The mouse strain used is sensitive to the development of hepatic tumors and the significance of these results to humans is unknown.</paragraph>
+                        <paragraph>Methylphenidate did not cause any increase in tumors in a lifetime carcinogenicity study carried out in F344 rats; the highest dose used was approximately 45 mg/kg/day, which is approximately 4 times the MRHD (children) on a mg/m
+ 
+  <sup>2</sup>basis.
+
+ </paragraph>
+                        <paragraph>In a 24-week carcinogenicity study in the transgenic mouse strain p53+/-, which is sensitive to genotoxic carcinogens, there was no evidence of carcinogenicity. Male and female mice were fed diets containing the same concentration of methylphenidate as in the lifetime carcinogenicity study; the high-dose groups were exposed to 60 to 74 mg/kg/day of methylphenidate.</paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Mutagenesis</content>
+                        </paragraph>
+                        <paragraph>Methylphenidate was not mutagenic in the in vitro Ames reverse mutation assay, in the
+ 
+  <content styleCode="italics">in vitro</content>mouse lymphoma cell forward mutation assay, or in the in vitro chromosomal aberration assay using human lymphocytes. Sister chromatid exchanges and chromosome aberrations were increased, indicative of a weak clastogenic response, in an
+ 
+  <content styleCode="italics">in vitro</content>assay in cultured Chinese Hamster Ovary cells. Methylphenidate was negative
+ 
+  <content styleCode="italics">in vivo</content>in males and females in the mouse bone marrow micronucleus assay.
+
+ </paragraph>
+                        <paragraph>
+                           <content styleCode="underline">Impairment of Fertility</content>
+                        </paragraph>
+                        <paragraph>No human data on the effect of methylphenidate on fertility are available. Methylphenidate did not impair fertility in male or female mice that were fed diets containing the drug in an 18-week continuous breeding study. The study was conducted at doses up to 160 mg/kg/day, approximately 10times the MRHD of 60 mg/day given to adolescents on a mg/m
+ 
+  <sup>2</sup>basis.
+
+ </paragraph>
+                     </text>
+                     <effectiveTime value="20210406"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="Lf5ba9aa7-b6f5-4ab0-a432-70367f155f91">
+               <id root="40950048-0e67-4661-e063-6394a90a2bb1"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16 HOW SUPPLIED/STORAGE AND HANDLING</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="underline">Methylphenidate hydrochloride extended-release tablets, USP are available as follows:</content>
+                  </paragraph>
+                  <paragraph>Tablets 10 mg – White to off-white, round, biconvex tablets debossed “K75” on one side and plain on the other side.</paragraph>
+                  <paragraph>Bottles of 60 NDC 10702-075-06 
+  <br/>  Bottles of 100 NDC 10702-075-01
+ </paragraph>
+                  <paragraph>Tablets 20 mg – White to off-white, round, biconvex tablets debossed “K76” on one side and plain on the other side.</paragraph>
+                  <paragraph>Bottles of 60 NDC 10702-076-06 
+  <br/>  Bottles of 100 NDC 10702-076-01
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="italics">Note:</content>Methylphenidate hydrochloride extended-release tablets are color additive free.
+
+ </paragraph>
+                  <paragraph>Store at 20°C to 25°C (68°F to 77°F), excursions permitted 15°C to 30°C (59°F to 86°F). [see USP controlled room temperature].</paragraph>
+                  <paragraph>Protect from moisture.</paragraph>
+                  <paragraph>Dispense in tight, light-resistant container, as defined in the USP, with a child-resistant closure.</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Disposal</content>
+                  </paragraph>
+                  <paragraph>Comply with local laws and regulations on drug disposal of CNS stimulants. Dispose of remaining, unused, or expired Methylphenidate hydrochloride extended-release tablets, USP by a medicine takeback program or by an authorized collector registered with the Drug Enforcement Administration. If no take-back program or authorized collector is available, mix Methylphenidate hydrochloride extended-release tablets, USP with an undesirable, nontoxic substance to make it less appealing to children and pets. Place the mixture in a container such as a sealed plastic bag and discard Methylphenidate hydrochloride extended-release tablets, USP in the household trash.</paragraph>
+               </text>
+               <effectiveTime value="20210406"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Ld460dfc1-2ef8-4029-81a6-ac2a4c84dad0">
+               <id root="40950048-0e68-4661-e063-6394a90a2bb1"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17 PATIENT COUNSELING INFORMATION</title>
+               <text>
+                  <paragraph>Advise the patient to read the FDA-approved patient labeling (Medication Guide).</paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Controlled Substance Status/High Potential for Abuse and Dependence</content>
+                  </paragraph>
+                  <paragraph>Advise patients that Methylphenidate hydrochloride extended-release tablets are controlled substances, and they can be abused and lead to dependence. Instruct patients that they should not give Methylphenidate hydrochloride extended-release tablets to anyone else. Advise patients to store Methylphenidate hydrochloride extended-release tablets in a safe place, preferably locked, to prevent abuse. Advise patients to comply with laws and regulations on drug disposal. Advise patients to dispose of remaining, unused, or expired Methylphenidate hydrochloride extended-release tablets by a medicine take-back program if available
+ 
+  <content styleCode="italics">[see Boxed Warning, Warnings and Precautions (5.1), Drug Abuse and Dependence (9.1, 9.2, 9.3), How Supplied/Storage and Handling (16)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Serious Cardiovascular Risks</content>
+                  </paragraph>
+                  <paragraph>Advise patients that there is a potential serious cardiovascular risk, including sudden death, myocardial infarction, stroke, and hypertension with Methylphenidate hydrochloride extended-release tablets use. Instruct patients to contact a healthcare provider immediately if they develop symptoms, such as exertional chest pain, unexplained syncope, or other symptoms suggestive of cardiac disease
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.2)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Blood Pressure and Heart Rate Increases</content>
+                  </paragraph>
+                  <paragraph>Instruct patients that Methylphenidate hydrochloride extended-release tablets can cause elevations of their blood pressure and pulse rate
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.3)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Psychiatric Risks</content>
+                  </paragraph>
+                  <paragraph>Advise patients that Methylphenidate hydrochloride extended-release tablets, at recommended doses, can cause psychotic or manic symptoms, even in patients without prior history of psychotic symptoms or mania
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.4)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Priapism</content>
+                  </paragraph>
+                  <paragraph>Advise patients of the possibility of painful or prolonged penile erections (priapism). Instruct them to seek immediate medical attention in the event of priapism
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.5)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Circulation Problems in Fingers and Toes [Peripheral Vasculopathy, Including Raynaud’s Phenomenon]</content>
+                  </paragraph>
+                  <paragraph>Instruct patients about the risk of peripheral vasculopathy, including Raynaud’s phenomenon, and associated signs and symptoms: fingers or toes may feel numb, cool, painful, and/or may change color from pale, to blue, to red. Instruct patients to report to their physician any new numbness, pain, skin color change, or sensitivity to temperature in fingers or toes.</paragraph>
+                  <paragraph>Instruct patients to call their physician immediately with any signs of unexplained wounds appearing on fingers or toes while taking Methylphenidate hydrochloride extended-release tablets. Further clinical evaluation (e.g., rheumatology referral) may be appropriate for certain patients
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.6)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Suppression of Growth</content>
+                     <br/>
+                     <br/>  Advise patients that Methylphenidate hydrochloride extended-release tablets may cause slowing of growth and weight loss
+ 
+  <content styleCode="italics">[see Warnings and Precautions (5.7)]</content>.
+
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="underline">Pregnancy Registry</content>
+                  </paragraph>
+                  <paragraph>Advise patients that there is a pregnancy exposure registry that monitors pregnancy outcomes in patients exposed to ADHD medications, including Methylphenidate hydrochloride extended-release tablets, during pregnancy
+ 
+  <content styleCode="italics">[see Use in Specific Populations (8.1)]</content>.
+
+ </paragraph>
+                  <paragraph>Manufactured by: 
+  <br/>
+                     <br/>  KVK-Tech, Inc. 
+  <br/>
+                     <br/>  110 Terry Drive 
+  <br/>
+                     <br/>  Newtown, PA 18940
+ </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_bfdff548-ab36-d51a-e053-2995a90a18c8"/>
+                  </paragraph>
+                  <paragraph>Manufacturer’s code: 10702 
+  <br/>
+                     <br/>  Item ID #: 6236/09 Rev: 09/2025
+ </paragraph>
+               </text>
+               <effectiveTime value="20250908"/>
+               <component>
+                  <observationMedia ID="img_bfdff548-ab36-d51a-e053-2995a90a18c8">
+                     <text>company logo</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="figure-02-company-logo.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="L9962b30e-63a1-472b-be9f-f3d6aee3fb22">
+               <id root="40950048-0e69-4661-e063-6394a90a2bb1"/>
+               <code code="42231-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL MEDGUIDE SECTION"/>
+               <title>MEDICATION GUIDE</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Methylphenidate Hydrochloride Extended-Release Tablets CII</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">(meth’’ il fen’ i date hye’’ droe klor’ ide)</content>
+                  </paragraph>
+                  <paragraph/>
+                  <table width="100%">
+                     <caption/>
+                     <tbody>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">What is the most important information I should know about Methylphenidate hydrochloride extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">Methylphenidate hydrochloride extended-release tablets is a federal controlled substance (CII) because it can be abused or lead to dependence. Keep Methylphenidate hydrochloride extended-release tablets in a safe place to prevent misuse and abuse. Selling or giving away Methylphenidate hydrochloride extended-release tablets may harm others, and is against the law.</content>Tell your doctor if you or your child have ever abused or been dependent on alcohol, prescription medicines or street drugs.
+    
+     </paragraph>
+                              <paragraph/>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">The following have been reported with use of methylphenidate hydrochloride and other stimulant medicines:</content>
+                              </paragraph>
+                              <paragraph/>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">1.
+      
+       <content styleCode="underline">Heart-related problems:</content>
+                                 </content>
+                              </paragraph>
+                              <paragraph/>
+                              <paragraph/>
+                              <list listType="unordered">
+                                 <item>
+                                    <content styleCode="bold">sudden death in patients who have heart problems or heart defects</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">stroke and heart attack in adults</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">increased blood pressure and heart rate</content>
+                                 </item>
+                              </list>
+                              <paragraph>Tell your doctor if you or your child have any heart problems, heart defects, high blood pressure, or a family history of these problems.</paragraph>
+                              <paragraph/>
+                              <paragraph>Your doctor should check you or your child carefully for heart problems before starting methylphenidate hydrochloride extended-release tablets.</paragraph>
+                              <paragraph/>
+                              <paragraph>Your doctor should check your or your childs blood pressure and heart rate regularly during treatment with methylphenidate hydrochloride extended-release tablets.</paragraph>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">Call your doctor right away if you or your child has any signs of heart problems such as chest pain, shortness of breath, or fainting while taking methylphenidate hydrochloride extended-release tablets.</content>
+                              </paragraph>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">2.
+      
+       <content styleCode="underline">Mental (Psychiatric) problems:</content>
+                                 </content>
+                              </paragraph>
+                              <paragraph/>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">All Patients</content>
+                              </paragraph>
+                              <paragraph/>
+                              <paragraph/>
+                              <list listType="unordered">
+                                 <item>
+                                    <content styleCode="bold">new or worse behavior and thought problems</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">new or worse bipolar illness</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">new or worse aggressive behavior or hostility</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">new psychotic symptoms (such as hearing voices, believing things that are not true, are suspicious) or new manic symptoms</content>
+                                 </item>
+                              </list>
+                              <paragraph>Tell your doctor about any mental problems you or your child have, or about a family history of suicide, bipolar illness, or depression.</paragraph>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">Call your doctor right away if you or your child have any new or worsening mental symptoms or problems while taking Methylphenidate hydrochloride extended-release tablets, especially seeing or hearing things that are not real, believing things that are not real, or are suspicious.</content>
+                              </paragraph>
+                              <paragraph/>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">What is Methylphenidate hydrochloride extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph/>
+                              <paragraph>Methylphenidate hydrochloride extended-release tablets is a central nervous system (CNS) stimulant prescription medicine 
+     
+      <content styleCode="bold">used for the treatment of Attention-Deficit Hyperactivity Disorder (ADHD)</content>in people 6 years of age and older
+     
+      <content styleCode="bold">.</content>Methylphenidate hydrochloride extended-release tablets may help increase attention and decrease impulsiveness and hyperactivity in people with ADHD.
+    
+     </paragraph>
+                              <paragraph/>
+                              <paragraph>Methylphenidate hydrochloride extended-release tablets should be used as a part of a total treatment program for ADHD that may include counseling or other therapies.</paragraph>
+                              <paragraph/>
+                              <paragraph>Methylphenidate hydrochloride extended-release tablets is also used in the treatment of a sleep disorder called narcolepsy</paragraph>
+                              <paragraph/>
+                              <paragraph>Methylphenidate hydrochloride extended-release tablets is not recommended for use in children under 6 years of age with ADHD.</paragraph>
+                              <paragraph/>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">Who should not take Methylphenidate hydrochloride extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">Methylphenidate hydrochloride extended-release tablets should not be taken if you or your child:</content>
+                              </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">•</content>are allergic to methylphenidate hydrochloride, or any of the ingredients in Methylphenidate hydrochloride extended-release tablets. See the end of this Medication Guide for a complete list of ingredients in Methylphenidate hydrochloride extended-release tablets. 
+      <br/>
+                                 <br/>  • are taking or have taken within the past 14 days an anti-depression medicine called a monoamine oxidase inhibitor or MAOI.
+    
+     </paragraph>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">Methylphenidate hydrochloride extended-release tablets may not be right for you or your child. Before starting Methylphenidate hydrochloride extended-release tablets tell you or your child’s doctor about all health conditions (or a family history of) including:</content>
+                              </paragraph>
+                              <paragraph>• heart problems, heart defects, high blood pressure 
+      <br/>
+                                 <br/>  • mental problems including psychosis, mania, bipolar illness, or depression 
+      <br/>
+                                 <br/>  • circulation problems in fingers or toes 
+      <br/>
+                                 <br/>  • if you are pregnant or plan to become pregnant. It is not known if Methylphenidate hydrochloride extended-release tablets will harm your unborn baby.
+     </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>  o There is a pregnancy registry for females who are exposed to ADHD medications, including Methylphenidate hydrochloride extended-release tablets, during pregnancy. The purpose of the registry is to collect information about the health of females exposed to Methylphenidate hydrochloride extended-release tablets and their baby. If you or your child becomes pregnant during treatment with Methylphenidate hydrochloride extended-release tablets, talk to your healthcare provider about registering with the National Pregnancy Registry of ADHD Medications at 1-866-961-2388 or visit online at https://womensmentalhealth.org/adhd- medications/.
+     </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>  • if you are breastfeeding or plan to breastfeed. Methylphenidate hydrochloride extended-release tablets passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby during treatment with Methylphenidate hydrochloride extended-release tablets.
+     </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">Tell your doctor about all of the medicines that you or your child takes including prescription and over-the- counter medicines, vitamins, and herbal supplements.</content>Methylphenidate hydrochloride extended-release tablets and some medicines may interact with each other and cause serious side effects. Sometimes the doses of other medicines will need to be adjusted while taking Methylphenidate hydrochloride extended-release tablets.
+    
+     </paragraph>
+                              <paragraph>Your doctor will decide whether Methylphenidate hydrochloride extended-release tablets can be taken with other medicines.</paragraph>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">Especially tell your doctor if you or your child takes:</content>
+                                 <br/>
+                                 <br/>  • anti-depression medicines including MAOIs 
+      <br/>
+                                 <br/>  • blood pressure medicines (anti-hypertensive)
+    
+     </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>  Know the medicines that you or your child takes. Keep a list of your medicines with you to show your doctor and pharmacist.
+     </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">Do not start any new medicine while taking Methylphenidate hydrochloride extended-release tablets without talking to your doctor first.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">How should Methylphenidate hydrochloride extended-release tablets be taken?</content>
+                              </paragraph>
+                              <paragraph>•Take Methylphenidate hydrochloride extended-release tablets exactly as prescribed. Your doctor may adjust the dose until it is right for you or your child. 
+      <br/>
+                                 <br/>  • Take Methylphenidate hydrochloride extended-release tablets 30 to 45 minutes before a meal. The effect of a dose of Methylphenidate hydrochloride extended-release tablets usually lasts about 8 hours. 
+      <br/>
+                                 <br/>
+                                 <content styleCode="bold">• Do not chew or crush Methylphenidate hydrochloride extended-release tablets.</content>Swallow Methylphenidate hydrochloride extended-release tablets whole with water or other liquids. Tell your doctor if you or your child cannot swallow Methylphenidate hydrochloride extended-release tablets whole. A different medicine may need to be prescribed. 
+      <br/>
+                                 <br/>  • From time to time, your doctor may stop Methylphenidate hydrochloride extended-release tablets treatment for a while to check ADHD symptoms. 
+      <br/>
+                                 <br/>  • Your doctor may do regular checks of the blood, heart, and blood pressure while taking Methylphenidate hydrochloride extended-release tablets. 
+      <br/>
+                                 <br/>  • Children should have their height and weight checked often while taking Methylphenidate hydrochloride extended-release tablets. Methylphenidate hydrochloride extended-release tablets treatment may be stopped if a problem is found during these check-ups. 
+      <br/>
+                                 <br/>
+                                 <content styleCode="bold">• In case of poisoning call your poison control center at 1-800-222-1222 right away, or go to the nearest hospital emergency room.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">What are the possible side effects of Methylphenidate hydrochloride extended-release tablets? Methylphenidate hydrochloride extended-release tablets may cause serious side effects, including:</content>
+                              </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">What are possible side effects of Methylphenidate hydrochloride extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">•</content>See
+     
+      <content styleCode="bold">“What is the most important information I should know about Methylphenidate hydrochloride extended-release tablets?”</content>for information on reported heart and mental problems. 
+      <br/>
+                                 <br/>
+                                 <content styleCode="bold">• painful and prolonged erections (priapism)</content>have occurred with methylphenidate. If you or your child develops priapism, seek medical help right away. Because of the potential for lasting damage, priapism should be evaluated by a doctor immediately. 
+      <br/>
+                                 <br/>
+                                 <content styleCode="bold">• circulation problems in fingers and toes</content>(Peripheral Vasculopathy, including Raynaud’s phenomenon):
+    
+     </paragraph>
+                              <paragraph>o fingers or toes may feel numb, cool, painful 
+      <br/>
+                                 <br/>  o fingers or toes may change color from pale, to blue, to red 
+      <br/>
+                                 <br/>  Tell your doctor if you or your child have numbness, pain, skin color change, or sensitivity to temperature in the fingers or toes.
+     </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">• Call your doctor right away if you have or your child has any signs of unexplained wounds appearing on fingers or toes while taking Methylphenidate hydrochloride extended-release tablets.</content>
+                              </paragraph>
+                              <paragraph>
+                                 <content styleCode="bold">• slowing of growth (height and weight) in children</content>
+                              </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">Common side effects include:</content>• fast heart beat • abnormal heartbeat (palpitations) • headache • trouble sleeping • nervousness 
+      <br/>
+                                 <br/>  • sweating a lot • decreased appetite • dry mouth • nausea • stomach pain
+    
+     </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">How should I store Methylphenidate hydrochloride extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>• Store Methylphenidate hydrochloride extended-release tablets in a safe place and in a tightly closed container at room temperature between 68°F to 77°F (20°C to 25°C). 
+      <br/>
+                                 <br/>  • Protect from moisture. 
+      <br/>
+                                 <br/>  • Dispose of remaining, unused, or expired Methylphenidate hydrochloride extended-release tablets by a medicine take-back program at authorized collection sites such as retail pharmacies, hospital or clinic pharmacies, and law enforcement locations. If no take-back program or authorized collector is available, mix Methylphenidate hydrochloride extended-release tablets with an undesirable, nontoxic substance such as dirt, cat litter, or used coffee grounds to make it less appealing to children and pets. Place the mixture in a container such as a sealed plastic bag and throw away (discard) Methylphenidate hydrochloride extended-release tablets in the household trash.
+     </paragraph>
+                              <paragraph/>
+                              <paragraph>
+                                 <content styleCode="bold">Keep Methylphenidate hydrochloride extended-release tablets and all medicines out of the reach of children.</content>
+                              </paragraph>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">General information about the safe and effective use of Methylphenidate hydrochloride extended-release tablets.</content>
+                              </paragraph>
+                              <paragraph>Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide. You can ask your pharmacist or doctor for information about Methylphenidate hydrochloride extended-release tablets that is written for healthcare professionals. Do not use Methylphenidate hydrochloride extended-release tablets for a condition for which it was not prescribed. Do not give Methylphenidate hydrochloride extended-release tablets to other people, even if they have the same symptoms. It may harm them and it is against the law.</paragraph>
+                           </td>
+                        </tr>
+                        <tr styleCode="First Last">
+                           <td>
+                              <paragraph>
+                                 <content styleCode="bold">What are the ingredients in Methylphenidate hydrochloride extended-release tablets?</content>
+                              </paragraph>
+                              <paragraph>
+                                 <br/>
+                                 <br/>
+                                 <content styleCode="bold">Active ingredient:</content>methylphenidate hydrochloride, USP 
+      <br/>
+                                 <br/>
+                                 <content styleCode="bold">Inactive ingredients:</content>hydroxypropyl methylcellulose, magnesium stearate, microcrystalline cellulose, and talc.
+    
+     </paragraph>
+                              <paragraph/>
+                           </td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>This Medication Guide has been approved by the U.S. Food and Drug Administration Revised: 09/2025</paragraph>
+                  <paragraph>Manufactured by: 
+  <br/>
+                     <br/>  KVK-Tech, Inc. 
+  <br/>
+                     <br/>  110 Terry Drive 
+  <br/>
+                     <br/>  Newtown, PA 18940
+ </paragraph>
+                  <paragraph/>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_bfdfc182-c75b-66dd-e053-2995a90aac00"/>
+                  </paragraph>
+                  <paragraph>Manufacturer’s code: 10702 
+  <br/>
+                     <br/>  Item ID #: 6236/09 Rev: 09/2025
+ </paragraph>
+               </text>
+               <effectiveTime value="20250908"/>
+               <component>
+                  <observationMedia ID="img_bfdfc182-c75b-66dd-e053-2995a90aac00">
+                     <text>company logo 1</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="figure-02-company-logo.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_11841f76-8218-0ecd-e063-6394a90aec3d">
+               <id root="40950048-0e6a-4661-e063-6394a90a2bb1"/>
+               <code code="43683-2" codeSystem="2.16.840.1.113883.6.1" displayName="RECENT MAJOR CHANGES SECTION"/>
+               <effectiveTime value="20240216"/>
+            </section>
+         </component>
+         <component>
+            <section ID="id_link_bfe010ce-955f-6e30-e053-2995a90a4dba">
+               <id root="6016501c-a050-d0ed-e063-6294a90a11f3"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>
+                  <content styleCode="bold">PACKAGE LABEL.PRINCIPAL DISPLAY PANEL</content>
+               </title>
+               <text>
+                  <paragraph>
+                     <content styleCode="underline">
+                        <content styleCode="bold">10 mg- 60 Tablets Bottle Label:</content>
+                     </content>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph>NDC 10702- 
+  <content styleCode="bold">0075</content>-06
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Methylphenidate Hydrochloride Extended-Release Tablets, USP</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">10 mg CII</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Pharmacist: Dispense the accompanying Mediaction Guide to each patient.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Rx Only 60 Tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">KVK-TECH, INC.</content>
+                  </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_6015ec71-0386-22ea-e063-6394a90a8ec2"/>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph>
+                     <content styleCode="underline">10 mg- 100 Tablets Bottle Label:</content>
+                  </paragraph>
+                  <paragraph>
+                     <br/>
+NDC 10702- 
+  <content styleCode="bold">0075</content>-01
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Methylphenidate Hydrochloride</content>
+                     <content styleCode="bold">Extended-Release Tablets, USP</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">10 mg</content>
+                     <content styleCode="bold">
+                        <content styleCode="bold">CII</content>
+                     </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Pharmacist: Dispense the accompanying Mediaction Guide to each patient.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Rx Only 100 Tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">KVK-TECH, INC.</content>
+                  </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_60164519-670b-bf86-e063-6294a90ac49c"/>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph>
+                     <content styleCode="underline">20 mg- 60 Tablets Bottle Label:</content>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph>NDC 10702- 
+  <content styleCode="bold">0076</content>-06
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Methylphenidate Hydrochloride Extended-Release Tablets, USP</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">20 mg CII</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Pharmacist: Dispense the accompanying Mediaction Guide to each patient.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Rx Only 60 Tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">KVK-TECH, INC.</content>
+                  </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_60164e17-a722-ccfb-e063-6294a90afcdc"/>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph/>
+                  <paragraph>
+                     <content styleCode="underline">20 mg- 100 Tablets Bottle Label:</content>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph>NDC 10702- 
+  <content styleCode="bold">076</content>-01
+ </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Methylphenidate Hydrochloride</content>
+                     <content styleCode="bold">Extended-Release Tablets, USP</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">
+                        <content styleCode="bold">20 mg</content>CII 
+  </content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Pharmacist: Dispense the accompanying Mediaction Guide to each patient.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Rx Only 100 Tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">KVK-TECH, INC.</content>
+                  </paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="img_60164ea8-014d-cd14-e063-6294a90afb15"/>
+                  </paragraph>
+                  <paragraph/>
+                  <paragraph/>
+               </text>
+               <effectiveTime value="20181218"/>
+               <component>
+                  <observationMedia ID="img_6015ec71-0386-22ea-e063-6394a90a8ec2">
+                     <text>figure-03-10mg-60tabs</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="figure-03-10mg-60tabs.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="img_60164519-670b-bf86-e063-6294a90ac49c">
+                     <text>figure-04-10mg-100tabs</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="figure-04-10mg-100tabs.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="img_60164e17-a722-ccfb-e063-6294a90afcdc">
+                     <text>figure-05-20mg-60tabs</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="figure-05-20mg-60tabs.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+               <component>
+                  <observationMedia ID="img_60164ea8-014d-cd14-e063-6294a90afb15">
+                     <text>figure-06-20mg-100tabs</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="figure-06-20mg-100tabs.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

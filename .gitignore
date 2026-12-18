@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------------------
+# Professor-supplied source material.
+# Excluded until redistribution rights are confirmed. The files stay on disk and
+# remain identifiable through reference/input_manifest.csv (name + SHA-256 +
+# official URL), which is explicitly NOT ignored.
+# ---------------------------------------------------------------------------
+/INCB_수업안내.md
+/INCB_PubChem_대조표.xlsx
+/INCB_Green_List_36th_EN.pdf
+/INCB_Yellow_List_65th_EN.pdf
+/final_project_example/
+/reference/professor_example/
+
+# Never ignore the manifest that lets the originals be re-identified.
+!/reference/input_manifest.csv
+
+# ---------------------------------------------------------------------------
+# Secrets — never commit API keys or tokens.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+config/credentials*
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# HTTP response cache (regenerable; raw extracts are committed instead)
+# ---------------------------------------------------------------------------
+data/cache/
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

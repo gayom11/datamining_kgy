@@ -1,0 +1,422 @@
+internal_entity_id,entity_type,source_db,source_identifier,target_db,target_identifier,mapping_method,mapping_status,source_url,retrieved
+GENE:SLC6A3,gene,NCBI Gene,6531,Ensembl,ENSG00000142319,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/gene/6531,2026-12-18
+GENE:SLC6A2,gene,NCBI Gene,6530,Ensembl,ENSG00000103546,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/gene/6530,2026-12-18
+GENE:SLC6A4,gene,NCBI Gene,6532,Ensembl,ENSG00000108576,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/gene/6532,2026-12-18
+GENE:CFTR,gene,NCBI Gene,1080,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/1080,2026-12-18
+GENE:CGAS,gene,NCBI Gene,115004,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/115004,2026-12-18
+GENE:Cgas,gene,NCBI Gene,214763,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/214763,2026-12-18
+GENE:Slc6a3,gene,NCBI Gene,24898,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/24898,2026-12-18
+GENE:GPX1,gene,NCBI Gene,2876,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/2876,2026-12-18
+GENE:GPX4,gene,NCBI Gene,2879,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/2879,2026-12-18
+GENE:IFNG,gene,NCBI Gene,3458,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/3458,2026-12-18
+GENE:S,gene,NCBI Gene,43740568,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/43740568,2026-12-18
+GENE:CHIKVgp1,gene,NCBI Gene,956309,Ensembl,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/gene/956309,2026-12-18
+PROT:Q01959,protein,UniProt,Q01959,NCBI Gene,6531,SYMBOL_LOOKUP,MATCHED,https://rest.uniprot.org/uniprotkb/Q01959,2026-12-18
+PROT:P23975,protein,UniProt,P23975,NCBI Gene,6530,SYMBOL_LOOKUP,MATCHED,https://rest.uniprot.org/uniprotkb/P23975,2026-12-18
+PROT:P31645,protein,UniProt,P31645,NCBI Gene,6532,SYMBOL_LOOKUP,MATCHED,https://rest.uniprot.org/uniprotkb/P31645,2026-12-18
+GENE:SLC6A3,gene,Open Targets Platform,ENSG00000142319,NCBI Gene / UniProt (Track A),6531,SYMBOL_LOOKUP,MATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SLC6A2,gene,Open Targets Platform,ENSG00000103546,NCBI Gene / UniProt (Track A),6530,SYMBOL_LOOKUP,MATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:ADRA2A,gene,Open Targets Platform,ENSG00000150594,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SLC18A2,gene,Open Targets Platform,ENSG00000165646,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:ADRA2C,gene,Open Targets Platform,ENSG00000184160,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:ADRA2B,gene,Open Targets Platform,ENSG00000274286,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SLC6A4,gene,Open Targets Platform,ENSG00000108576,NCBI Gene / UniProt (Track A),6532,SYMBOL_LOOKUP,MATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:FOXP2,gene,Open Targets Platform,ENSG00000128573,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SORCS3,gene,Open Targets Platform,ENSG00000156395,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:DRD2,gene,Open Targets Platform,ENSG00000149295,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SEMA6D,gene,Open Targets Platform,ENSG00000137872,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:CDH2,gene,Open Targets Platform,ENSG00000170558,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:ADGRL1,gene,Open Targets Platform,ENSG00000072071,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:KIF18A,gene,Open Targets Platform,ENSG00000121621,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:NEGR1,gene,Open Targets Platform,ENSG00000172260,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:TCF4,gene,Open Targets Platform,ENSG00000196628,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:FOXP1,gene,Open Targets Platform,ENSG00000114861,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:NPAS3,gene,Open Targets Platform,ENSG00000151322,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:MEF2C,gene,Open Targets Platform,ENSG00000081189,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:DUSP6,gene,Open Targets Platform,ENSG00000139318,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:TPH2,gene,Open Targets Platform,ENSG00000139287,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:CDH8,gene,Open Targets Platform,ENSG00000150394,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:GRIN2A,gene,Open Targets Platform,ENSG00000183454,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:TMEM161B,gene,Open Targets Platform,ENSG00000164180,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:TMEM200C,gene,Open Targets Platform,ENSG00000206432,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:PCDH7,gene,Open Targets Platform,ENSG00000169851,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:FES,gene,Open Targets Platform,ENSG00000182511,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:RBFOX1,gene,Open Targets Platform,ENSG00000078328,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:DCC,gene,Open Targets Platform,ENSG00000187323,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:PMFBP1,gene,Open Targets Platform,ENSG00000118557,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:TSNARE1,gene,Open Targets Platform,ENSG00000171045,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:ZEB2,gene,Open Targets Platform,ENSG00000169554,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:RUNX1T1,gene,Open Targets Platform,ENSG00000079102,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:POU3F2,gene,Open Targets Platform,ENSG00000184486,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:FURIN,gene,Open Targets Platform,ENSG00000140564,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:CRY1,gene,Open Targets Platform,ENSG00000008405,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:IGSF9B,gene,Open Targets Platform,ENSG00000080854,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:PTPRN2,gene,Open Targets Platform,ENSG00000155093,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:CACNA1C,gene,Open Targets Platform,ENSG00000151067,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:CTTNBP2,gene,Open Targets Platform,ENSG00000077063,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:TENM2,gene,Open Targets Platform,ENSG00000145934,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:PTPRF,gene,Open Targets Platform,ENSG00000142949,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:ARID1B,gene,Open Targets Platform,ENSG00000049618,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SLC39A8,gene,Open Targets Platform,ENSG00000138821,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SOX2,gene,Open Targets Platform,ENSG00000181449,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:TET2,gene,Open Targets Platform,ENSG00000168769,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:CA10,gene,Open Targets Platform,ENSG00000154975,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:RWDD3,gene,Open Targets Platform,ENSG00000122481,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:SGO1,gene,Open Targets Platform,ENSG00000129810,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:RFX3,gene,Open Targets Platform,ENSG00000080298,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0007743/associations,2026-12-18
+GENE:APOE,gene,Open Targets Platform,ENSG00000130203,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:MAPT,gene,Open Targets Platform,ENSG00000186868,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:NRGN,gene,Open Targets Platform,ENSG00000154146,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:PRG4,gene,Open Targets Platform,ENSG00000116690,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:AKT2,gene,Open Targets Platform,ENSG00000105221,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:SOX9,gene,Open Targets Platform,ENSG00000125398,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:PLP1,gene,Open Targets Platform,ENSG00000123560,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:BRD2,gene,Open Targets Platform,ENSG00000204256,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:COL5A1,gene,Open Targets Platform,ENSG00000130635,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:SNAP25,gene,Open Targets Platform,ENSG00000132639,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:IL17C,gene,Open Targets Platform,ENSG00000124391,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:BACE1,gene,Open Targets Platform,ENSG00000186318,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:SNCB,gene,Open Targets Platform,ENSG00000074317,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:KCNJ10,gene,Open Targets Platform,ENSG00000177807,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:ACAN,gene,Open Targets Platform,ENSG00000157766,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:TMEM119,gene,Open Targets Platform,ENSG00000183160,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:SLITRK1,gene,Open Targets Platform,ENSG00000178235,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:PHF1,gene,Open Targets Platform,ENSG00000112511,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:NEFL,gene,Open Targets Platform,ENSG00000277586,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:MDH2,gene,Open Targets Platform,ENSG00000146701,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:GH1,gene,Open Targets Platform,ENSG00000259384,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:SNCA,gene,Open Targets Platform,ENSG00000145335,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:PSEN1,gene,Open Targets Platform,ENSG00000080815,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:NPTX2,gene,Open Targets Platform,ENSG00000106236,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:GFAP,gene,Open Targets Platform,ENSG00000131095,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:NF1,gene,Open Targets Platform,ENSG00000196712,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:MUC5AC,gene,Open Targets Platform,ENSG00000215182,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:TIMP3,gene,Open Targets Platform,ENSG00000100234,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:UBC,gene,Open Targets Platform,ENSG00000150991,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:GLI1,gene,Open Targets Platform,ENSG00000111087,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:IGFALS,gene,Open Targets Platform,ENSG00000099769,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:DLG4,gene,Open Targets Platform,ENSG00000132535,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:C7,gene,Open Targets Platform,ENSG00000112936,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:KLF10,gene,Open Targets Platform,ENSG00000155090,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:MMP9,gene,Open Targets Platform,ENSG00000100985,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:GRN,gene,Open Targets Platform,ENSG00000030582,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:NPHS2,gene,Open Targets Platform,ENSG00000116218,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:HCRT,gene,Open Targets Platform,ENSG00000161610,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:TGFB1,gene,Open Targets Platform,ENSG00000105329,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:CISD1,gene,Open Targets Platform,ENSG00000122873,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:DDIT3,gene,Open Targets Platform,ENSG00000175197,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:ACE,gene,Open Targets Platform,ENSG00000159640,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:PRL,gene,Open Targets Platform,ENSG00000172179,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:MMP3,gene,Open Targets Platform,ENSG00000149968,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:MOG,gene,Open Targets Platform,ENSG00000204655,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:AIF1,gene,Open Targets Platform,ENSG00000204472,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:PLOD1,gene,Open Targets Platform,ENSG00000083444,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005302/associations,2026-12-18
+GENE:SCN1A,gene,Open Targets Platform,ENSG00000144285,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:SCN2A,gene,Open Targets Platform,ENSG00000136531,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:SCN8A,gene,Open Targets Platform,ENSG00000196876,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GABRG2,gene,Open Targets Platform,ENSG00000113327,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:SCN3A,gene,Open Targets Platform,ENSG00000153253,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:KCNQ2,gene,Open Targets Platform,ENSG00000075043,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:SLC2A1,gene,Open Targets Platform,ENSG00000117394,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GABRA1,gene,Open Targets Platform,ENSG00000022355,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CACNA1A,gene,Open Targets Platform,ENSG00000141837,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GABRB3,gene,Open Targets Platform,ENSG00000166206,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:TPP1,gene,Open Targets Platform,ENSG00000166340,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CLN6,gene,Open Targets Platform,ENSG00000128973,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:STXBP1,gene,Open Targets Platform,ENSG00000136854,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:KCNT1,gene,Open Targets Platform,ENSG00000107147,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CDKL5,gene,Open Targets Platform,ENSG00000008086,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GABRB2,gene,Open Targets Platform,ENSG00000145864,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:PCDH19,gene,Open Targets Platform,ENSG00000165194,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:DEPDC5,gene,Open Targets Platform,ENSG00000100150,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:PPT1,gene,Open Targets Platform,ENSG00000131238,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CLN8,gene,Open Targets Platform,ENSG00000182372,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:WWOX,gene,Open Targets Platform,ENSG00000186153,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CLN5,gene,Open Targets Platform,ENSG00000102805,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:NHLRC1,gene,Open Targets Platform,ENSG00000187566,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:PRRT2,gene,Open Targets Platform,ENSG00000167371,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:KCNMA1,gene,Open Targets Platform,ENSG00000156113,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GABRD,gene,Open Targets Platform,ENSG00000187730,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:EPM2A,gene,Open Targets Platform,ENSG00000112425,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CTSD,gene,Open Targets Platform,ENSG00000117984,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:PNKP,gene,Open Targets Platform,ENSG00000039650,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:MFSD8,gene,Open Targets Platform,ENSG00000164073,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:ALDH7A1,gene,Open Targets Platform,ENSG00000164904,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:TBC1D24,gene,Open Targets Platform,ENSG00000162065,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:LGI1,gene,Open Targets Platform,ENSG00000108231,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CACNA1E,gene,Open Targets Platform,ENSG00000198216,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:SCN1B,gene,Open Targets Platform,ENSG00000105711,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CLN3,gene,Open Targets Platform,ENSG00000188603,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:HCN1,gene,Open Targets Platform,ENSG00000164588,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:ARX,gene,Open Targets Platform,ENSG00000004848,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:KCTD7,gene,Open Targets Platform,ENSG00000243335,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GABRB1,gene,Open Targets Platform,ENSG00000163288,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:KDM5C,gene,Open Targets Platform,ENSG00000126012,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:KCNQ3,gene,Open Targets Platform,ENSG00000184156,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GNAO1,gene,Open Targets Platform,ENSG00000087258,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:PIGA,gene,Open Targets Platform,ENSG00000165195,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:PPP3CA,gene,Open Targets Platform,ENSG00000138814,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:CSTB,gene,Open Targets Platform,ENSG00000160213,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:SYNGAP1,gene,Open Targets Platform,ENSG00000197283,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:GABRA2,gene,Open Targets Platform,ENSG00000151834,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005027/associations,2026-12-18
+GENE:SCN5A,gene,Open Targets Platform,ENSG00000183873,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:TCF7L2,gene,Open Targets Platform,ENSG00000148737,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:DARS1,gene,Open Targets Platform,ENSG00000115866,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:ZFHX3,gene,Open Targets Platform,ENSG00000140836,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:SERPINC1,gene,Open Targets Platform,ENSG00000117601,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:LIPC,gene,Open Targets Platform,ENSG00000166035,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:SORT1,gene,Open Targets Platform,ENSG00000134243,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:FTO,gene,Open Targets Platform,ENSG00000140718,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:CETP,gene,Open Targets Platform,ENSG00000087237,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:CELSR2,gene,Open Targets Platform,ENSG00000143126,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:LPL,gene,Open Targets Platform,ENSG00000175445,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:APOA5,gene,Open Targets Platform,ENSG00000110243,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GPD1L,gene,Open Targets Platform,ENSG00000152642,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:SCN3B,gene,Open Targets Platform,ENSG00000166257,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:RYR2,gene,Open Targets Platform,ENSG00000198626,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:ANK2,gene,Open Targets Platform,ENSG00000145362,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:MYL2,gene,Open Targets Platform,ENSG00000111245,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:SEMA5B,gene,Open Targets Platform,ENSG00000082684,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:HMGCR,gene,Open Targets Platform,ENSG00000113161,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:RAB3GAP1,gene,Open Targets Platform,ENSG00000115839,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:LCT,gene,Open Targets Platform,ENSG00000115850,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:NR3C1,gene,Open Targets Platform,ENSG00000113580,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:TLR1,gene,Open Targets Platform,ENSG00000174125,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:TRIB1,gene,Open Targets Platform,ENSG00000173334,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:TLR6,gene,Open Targets Platform,ENSG00000174130,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:FAM114A1,gene,Open Targets Platform,ENSG00000197712,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRE,gene,Open Targets Platform,ENSG00000102287,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GLRA1,gene,Open Targets Platform,ENSG00000145888,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:KCNK18,gene,Open Targets Platform,ENSG00000186795,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRA4,gene,Open Targets Platform,ENSG00000109158,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:KCNK10,gene,Open Targets Platform,ENSG00000100433,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:KCNK3,gene,Open Targets Platform,ENSG00000171303,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRP,gene,Open Targets Platform,ENSG00000094755,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRA5,gene,Open Targets Platform,ENSG00000186297,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:KCNK9,gene,Open Targets Platform,ENSG00000169427,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GLRB,gene,Open Targets Platform,ENSG00000109738,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRG3,gene,Open Targets Platform,ENSG00000182256,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:KCNK2,gene,Open Targets Platform,ENSG00000082482,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRG1,gene,Open Targets Platform,ENSG00000163285,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRQ,gene,Open Targets Platform,ENSG00000268089,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRA3,gene,Open Targets Platform,ENSG00000011677,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:GABRA6,gene,Open Targets Platform,ENSG00000145863,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/EFO_0004352/associations,2026-12-18
+GENE:SHANK3,gene,Open Targets Platform,ENSG00000251322,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:RTN4R,gene,Open Targets Platform,ENSG00000040608,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:DRD3,gene,Open Targets Platform,ENSG00000151577,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:MTHFR,gene,Open Targets Platform,ENSG00000177000,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:DRD4,gene,Open Targets Platform,ENSG00000069696,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR1A,gene,Open Targets Platform,ENSG00000178394,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR2A,gene,Open Targets Platform,ENSG00000102468,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR2C,gene,Open Targets Platform,ENSG00000147246,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR4,gene,Open Targets Platform,ENSG00000164270,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:GRM3,gene,Open Targets Platform,ENSG00000198822,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR1B,gene,Open Targets Platform,ENSG00000135312,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR5A,gene,Open Targets Platform,ENSG00000157219,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR6,gene,Open Targets Platform,ENSG00000158748,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR3A,gene,Open Targets Platform,ENSG00000166736,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR7,gene,Open Targets Platform,ENSG00000148680,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR3B,gene,Open Targets Platform,ENSG00000149305,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:SETD1A,gene,Open Targets Platform,ENSG00000099381,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR3D,gene,Open Targets Platform,ENSG00000186090,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR3E,gene,Open Targets Platform,ENSG00000186038,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR3C,gene,Open Targets Platform,ENSG00000178084,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR2B,gene,Open Targets Platform,ENSG00000135914,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR1F,gene,Open Targets Platform,ENSG00000179097,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR1D,gene,Open Targets Platform,ENSG00000179546,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:HTR1E,gene,Open Targets Platform,ENSG00000168830,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:RBM12,gene,Open Targets Platform,ENSG00000244462,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:RGS6,gene,Open Targets Platform,ENSG00000182732,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:GPM6A,gene,Open Targets Platform,ENSG00000150625,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:ZNF804A,gene,Open Targets Platform,ENSG00000170396,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:NRXN1,gene,Open Targets Platform,ENSG00000179915,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:CSMD1,gene,Open Targets Platform,ENSG00000183117,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:PJA1,gene,Open Targets Platform,ENSG00000181191,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:BCL11B,gene,Open Targets Platform,ENSG00000127152,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:TMTC1,gene,Open Targets Platform,ENSG00000133687,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:OPRM1,gene,Open Targets Platform,ENSG00000112038,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:IMMP2L,gene,Open Targets Platform,ENSG00000184903,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:NMUR2,gene,Open Targets Platform,ENSG00000132911,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:ESAM,gene,Open Targets Platform,ENSG00000149564,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:CACNA1I,gene,Open Targets Platform,ENSG00000100346,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:OPRK1,gene,Open Targets Platform,ENSG00000082556,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:ZNF536,gene,Open Targets Platform,ENSG00000198597,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:OPRD1,gene,Open Targets Platform,ENSG00000116329,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005090/associations,2026-12-18
+GENE:APP,gene,Open Targets Platform,ENSG00000142192,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:PSEN2,gene,Open Targets Platform,ENSG00000143801,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:ABCA7,gene,Open Targets Platform,ENSG00000064687,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:SORL1,gene,Open Targets Platform,ENSG00000137642,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:GRIN1,gene,Open Targets Platform,ENSG00000176884,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:ADAM10,gene,Open Targets Platform,ENSG00000137845,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CDK5,gene,Open Targets Platform,ENSG00000164885,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:GRIN3B,gene,Open Targets Platform,ENSG00000116032,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:APH1B,gene,Open Targets Platform,ENSG00000138613,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:ACHE,gene,Open Targets Platform,ENSG00000087085,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:GRIN2B,gene,Open Targets Platform,ENSG00000273079,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:BCHE,gene,Open Targets Platform,ENSG00000114200,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CD33,gene,Open Targets Platform,ENSG00000105383,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:GRIN2C,gene,Open Targets Platform,ENSG00000161509,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:GRIN2D,gene,Open Targets Platform,ENSG00000105464,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CDK5R1,gene,Open Targets Platform,ENSG00000176749,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:EPHA1,gene,Open Targets Platform,ENSG00000146904,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:GRIN3A,gene,Open Targets Platform,ENSG00000198785,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:HFE,gene,Open Targets Platform,ENSG00000010704,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CDC25B,gene,Open Targets Platform,ENSG00000101224,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CR1,gene,Open Targets Platform,ENSG00000203710,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:TREM2,gene,Open Targets Platform,ENSG00000095970,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:NCK2,gene,Open Targets Platform,ENSG00000071051,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CLU,gene,Open Targets Platform,ENSG00000120885,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:PLCG2,gene,Open Targets Platform,ENSG00000197943,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:FOXO3,gene,Open Targets Platform,ENSG00000118689,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:APOC1,gene,Open Targets Platform,ENSG00000130208,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:MS4A6A,gene,Open Targets Platform,ENSG00000110077,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:PSAP,gene,Open Targets Platform,ENSG00000197746,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:ABI3,gene,Open Targets Platform,ENSG00000108798,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:GSK3B,gene,Open Targets Platform,ENSG00000082701,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:BIN1,gene,Open Targets Platform,ENSG00000136717,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:MME,gene,Open Targets Platform,ENSG00000196549,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CDKN2B,gene,Open Targets Platform,ENSG00000147883,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:JAZF1,gene,Open Targets Platform,ENSG00000153814,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:SMPD1,gene,Open Targets Platform,ENSG00000166311,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CTSH,gene,Open Targets Platform,ENSG00000103811,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CDKN1A,gene,Open Targets Platform,ENSG00000124762,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:NDUFAB1,gene,Open Targets Platform,ENSG00000004779,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:PLK1,gene,Open Targets Platform,ENSG00000166851,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:CDK4,gene,Open Targets Platform,ENSG00000135446,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0004975/associations,2026-12-18
+GENE:SCN11A,gene,Open Targets Platform,ENSG00000168356,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:MAOA,gene,Open Targets Platform,ENSG00000189221,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:SCN10A,gene,Open Targets Platform,ENSG00000185313,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:SCN9A,gene,Open Targets Platform,ENSG00000169432,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:SCN7A,gene,Open Targets Platform,ENSG00000136546,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:SCN4A,gene,Open Targets Platform,ENSG00000007314,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:MAOB,gene,Open Targets Platform,ENSG00000069535,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:MTNR1B,gene,Open Targets Platform,ENSG00000134640,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0002009/associations,2026-12-18
+GENE:CHD8,gene,Open Targets Platform,ENSG00000100888,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:TMLHE,gene,Open Targets Platform,ENSG00000185973,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:TBR1,gene,Open Targets Platform,ENSG00000136535,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:SHANK1,gene,Open Targets Platform,ENSG00000161681,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:SLC9A9,gene,Open Targets Platform,ENSG00000181804,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:SHANK2,gene,Open Targets Platform,ENSG00000162105,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:NLGN3,gene,Open Targets Platform,ENSG00000196338,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:CNTNAP2,gene,Open Targets Platform,ENSG00000174469,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:PTCHD1,gene,Open Targets Platform,ENSG00000165186,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:CAMK4,gene,Open Targets Platform,ENSG00000152495,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:NLGN4X,gene,Open Targets Platform,ENSG00000146938,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:KMT2E,gene,Open Targets Platform,ENSG00000005483,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:PRR12,gene,Open Targets Platform,ENSG00000126464,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:PIDD1,gene,Open Targets Platform,ENSG00000177595,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:KAT8,gene,Open Targets Platform,ENSG00000103510,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:MECP2,gene,Open Targets Platform,ENSG00000169057,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:CSDE1,gene,Open Targets Platform,ENSG00000009307,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:STX1A,gene,Open Targets Platform,ENSG00000106089,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:TCF20,gene,Open Targets Platform,ENSG00000100207,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:TRRAP,gene,Open Targets Platform,ENSG00000196367,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:SYNCRIP,gene,Open Targets Platform,ENSG00000135316,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:AUTS2,gene,Open Targets Platform,ENSG00000158321,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:MTNR1A,gene,Open Targets Platform,ENSG00000168412,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:EIF4E,gene,Open Targets Platform,ENSG00000151247,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:TBL1XR1,gene,Open Targets Platform,ENSG00000177565,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:BRSK2,gene,Open Targets Platform,ENSG00000174672,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:RPL10,gene,Open Targets Platform,ENSG00000147403,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:NCKAP1,gene,Open Targets Platform,ENSG00000061676,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:MSL2,gene,Open Targets Platform,ENSG00000174579,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:SIN3A,gene,Open Targets Platform,ENSG00000169375,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:NONO,gene,Open Targets Platform,ENSG00000147140,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:FBXW11,gene,Open Targets Platform,ENSG00000072803,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:CSNK1G1,gene,Open Targets Platform,ENSG00000169118,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:POLR2A,gene,Open Targets Platform,ENSG00000181222,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:SMARCD1,gene,Open Targets Platform,ENSG00000066117,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005260/associations,2026-12-18
+GENE:TP53,gene,Open Targets Platform,ENSG00000141510,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:RB1,gene,Open Targets Platform,ENSG00000139687,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:TTR,gene,Open Targets Platform,ENSG00000118271,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:POLG,gene,Open Targets Platform,ENSG00000140521,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:ATM,gene,Open Targets Platform,ENSG00000149311,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:VHL,gene,Open Targets Platform,ENSG00000134086,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:TSC2,gene,Open Targets Platform,ENSG00000103197,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:RYR1,gene,Open Targets Platform,ENSG00000196218,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:TSC1,gene,Open Targets Platform,ENSG00000165699,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:KIF1A,gene,Open Targets Platform,ENSG00000130294,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:MPZ,gene,Open Targets Platform,ENSG00000158887,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:ABCA4,gene,Open Targets Platform,ENSG00000198691,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:SHH,gene,Open Targets Platform,ENSG00000164690,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:SPAST,gene,Open Targets Platform,ENSG00000021574,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:OPA1,gene,Open Targets Platform,ENSG00000198836,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:PEX6,gene,Open Targets Platform,ENSG00000124587,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:ATP1A3,gene,Open Targets Platform,ENSG00000105409,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:BEST1,gene,Open Targets Platform,ENSG00000167995,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:SOD1,gene,Open Targets Platform,ENSG00000142168,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:CACNA1F,gene,Open Targets Platform,ENSG00000102001,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:NF2,gene,Open Targets Platform,ENSG00000186575,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:ATRX,gene,Open Targets Platform,ENSG00000085224,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:RPE65,gene,Open Targets Platform,ENSG00000116745,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:LMNA,gene,Open Targets Platform,ENSG00000160789,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:PTCH1,gene,Open Targets Platform,ENSG00000185920,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:TTN,gene,Open Targets Platform,ENSG00000155657,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:DMD,gene,Open Targets Platform,ENSG00000198947,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:ARSA,gene,Open Targets Platform,ENSG00000100299,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:GMPPB,gene,Open Targets Platform,ENSG00000173540,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:PEX1,gene,Open Targets Platform,ENSG00000127980,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:KCNA1,gene,Open Targets Platform,ENSG00000111262,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:CRB1,gene,Open Targets Platform,ENSG00000134376,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+GENE:ABCD1,gene,Open Targets Platform,ENSG00000101986,NCBI Gene / UniProt (Track A),NA,SYMBOL_LOOKUP,UNMATCHED,https://platform.opentargets.org/disease/MONDO_0005071/associations,2026-12-18
+VAR:rs10413455,variant,dbSNP,rs10413455,NCBI Gene,ZNF134,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs10413455,2026-12-18
+VAR:rs10420097,variant,dbSNP,rs10420097,NCBI Gene,ZNF211,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs10420097,2026-12-18
+VAR:rs1042098,variant,dbSNP,rs1042098,NCBI Gene,SLC6A3,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1042098,2026-12-18
+VAR:rs1044396,variant,dbSNP,rs1044396,NCBI Gene,CHRNA4,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1044396,2026-12-18
+VAR:rs1048786,variant,dbSNP,rs1048786,NCBI Gene,PDIA2,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1048786,2026-12-18
+VAR:rs1051312,variant,dbSNP,rs1051312,NCBI Gene,SNAP25,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1051312,2026-12-18
+VAR:rs1061115,variant,dbSNP,rs1061115,NCBI Gene,HPS1,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1061115,2026-12-18
+VAR:rs1061735,variant,dbSNP,rs1061735,NCBI Gene,ESYT2,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1061735,2026-12-18
+VAR:rs1065852,variant,dbSNP,rs1065852,NCBI Gene,CYP2D6,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1065852,2026-12-18
+VAR:rs1076560,variant,dbSNP,rs1076560,NCBI Gene,DRD2,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1076560,2026-12-18
+VAR:rs11134178,variant,dbSNP,rs11134178,NCBI Gene,LOC105374641,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs11134178,2026-12-18
+VAR:rs11246226,variant,dbSNP,rs11246226,NCBI Gene,DRD4,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs11246226,2026-12-18
+VAR:rs1135840,variant,dbSNP,rs1135840,NCBI Gene,CYP2D6,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1135840,2026-12-18
+VAR:rs114119971,variant,dbSNP,rs114119971,NCBI Gene,CES1,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs114119971,2026-12-18
+VAR:rs11552708,variant,dbSNP,rs11552708,NCBI Gene,TNFSF13;TNFSF12-TNFSF13,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs11552708,2026-12-18
+VAR:rs11553441,variant,dbSNP,rs11553441,NCBI Gene,RRP7A,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs11553441,2026-12-18
+VAR:rs11559290,variant,dbSNP,rs11559290,NCBI Gene,ETFDH,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs11559290,2026-12-18
+VAR:rs11564750,variant,dbSNP,rs11564750,NCBI Gene,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/snp/rs11564750,2026-12-18
+VAR:rs11568817,variant,dbSNP,rs11568817,NCBI Gene,HTR1B;LOC105377864,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs11568817,2026-12-18
+VAR:rs12302749,variant,dbSNP,rs12302749,NCBI Gene,TPI1;USP5,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs12302749,2026-12-18
+VAR:rs12409352,variant,dbSNP,rs12409352,NCBI Gene,PIGM,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs12409352,2026-12-18
+VAR:rs12443580,variant,dbSNP,rs12443580,NCBI Gene,CES1,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs12443580,2026-12-18
+VAR:rs1308673087,variant,dbSNP,rs1308673087,NCBI Gene,SLC6A3,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1308673087,2026-12-18
+VAR:rs13212041,variant,dbSNP,rs13212041,NCBI Gene,HTR1B;LOC105377864,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs13212041,2026-12-18
+VAR:rs1355368,variant,dbSNP,rs1355368,NCBI Gene,ADGRL3,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1355368,2026-12-18
+VAR:rs147055479,variant,dbSNP,rs147055479,NCBI Gene,CES1,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs147055479,2026-12-18
+VAR:rs1555511231,variant,dbSNP,rs1555511231,NCBI Gene,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1555511231,2026-12-18
+VAR:rs1611115,variant,dbSNP,rs1611115,NCBI Gene,DBH,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1611115,2026-12-18
+VAR:rs17279558,variant,dbSNP,rs17279558,NCBI Gene,GGH,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs17279558,2026-12-18
+VAR:rs17685420,variant,dbSNP,rs17685420,NCBI Gene,PEBP4,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs17685420,2026-12-18
+VAR:rs17712523,variant,dbSNP,rs17712523,NCBI Gene,CDH23,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs17712523,2026-12-18
+VAR:rs1800497,variant,dbSNP,rs1800497,NCBI Gene,ANKK1,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1800497,2026-12-18
+VAR:rs1800544,variant,dbSNP,rs1800544,NCBI Gene,ADRA2A,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1800544,2026-12-18
+VAR:rs1800545,variant,dbSNP,rs1800545,NCBI Gene,ADRA2A,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1800545,2026-12-18
+VAR:rs1843809,variant,dbSNP,rs1843809,NCBI Gene,TPH2,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1843809,2026-12-18
+VAR:rs1868790,variant,dbSNP,rs1868790,NCBI Gene,ADGRL3,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1868790,2026-12-18
+VAR:rs1947274,variant,dbSNP,rs1947274,NCBI Gene,ADGRL3,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1947274,2026-12-18
+VAR:rs1947275,variant,dbSNP,rs1947275,NCBI Gene,ADGRL3,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs1947275,2026-12-18
+VAR:rs199944431,variant,dbSNP,rs199944431,NCBI Gene,NA,CROSSREF_FIELD,UNMATCHED,https://www.ncbi.nlm.nih.gov/snp/rs199944431,2026-12-18
+VAR:rs2002577,variant,dbSNP,rs2002577,NCBI Gene,CES1,CROSSREF_FIELD,MATCHED,https://www.ncbi.nlm.nih.gov/snp/rs2002577,2026-12-18
+PATH:R-HSA-379401,pathway,Reactome,R-HSA-379401,UniProt,Q01959,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-379401,2026-12-18
+PATH:R-HSA-442660,pathway,Reactome,R-HSA-442660,UniProt,Q01959,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-442660,2026-12-18
+PATH:R-HSA-5619081,pathway,Reactome,R-HSA-5619081,UniProt,Q01959,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-5619081,2026-12-18
+PATH:R-HSA-5660724,pathway,Reactome,R-HSA-5660724,UniProt,Q01959,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-5660724,2026-12-18
+PATH:R-HSA-442660,pathway,Reactome,R-HSA-442660,UniProt,P23975,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-442660,2026-12-18
+PATH:R-HSA-5619109,pathway,Reactome,R-HSA-5619109,UniProt,P23975,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-5619109,2026-12-18
+PATH:R-HSA-380615,pathway,Reactome,R-HSA-380615,UniProt,P31645,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-380615,2026-12-18
+PATH:R-HSA-442660,pathway,Reactome,R-HSA-442660,UniProt,P31645,EXACT_ID,MATCHED,https://reactome.org/content/detail/R-HSA-442660,2026-12-18
+PATH:hsa04082,pathway,KEGG,hsa04082,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04082,2026-12-18
+PATH:hsa04721,pathway,KEGG,hsa04721,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04721,2026-12-18
+PATH:hsa04728,pathway,KEGG,hsa04728,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04728,2026-12-18
+PATH:hsa05012,pathway,KEGG,hsa05012,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa05012,2026-12-18
+PATH:hsa05022,pathway,KEGG,hsa05022,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa05022,2026-12-18
+PATH:hsa05030,pathway,KEGG,hsa05030,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa05030,2026-12-18
+PATH:hsa05031,pathway,KEGG,hsa05031,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa05031,2026-12-18
+PATH:hsa05034,pathway,KEGG,hsa05034,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa05034,2026-12-18
+PATH:hsa04082,pathway,KEGG,hsa04082,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04082,2026-12-18
+PATH:hsa04721,pathway,KEGG,hsa04721,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04721,2026-12-18
+PATH:hsa04082,pathway,KEGG,hsa04082,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04082,2026-12-18
+PATH:hsa04721,pathway,KEGG,hsa04721,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04721,2026-12-18
+PATH:hsa04726,pathway,KEGG,hsa04726,UniProt,NA,SYMBOL_LOOKUP,UNMATCHED,https://www.kegg.jp/entry/hsa04726,2026-12-18

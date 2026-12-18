@@ -1,0 +1,20 @@
+axis,stratum,n_records,n_groups,n_conflicting,conflict_rate,change_vs_overall
+OVERALL (no stratification),all,111,6,5,0.833,NA
+ancestry,NA,52,4,3,0.75,-0.083
+ancestry,UNKNOWN,43,4,3,0.75,-0.083
+ancestry,European,13,4,1,0.25,-0.583
+ancestry,East Asian,3,1,1,1.0,0.167
+cohort_size,100 <= n < 300,46,5,4,0.8,-0.033
+cohort_size,n >= 300,40,2,2,1.0,0.167
+cohort_size,n < 100,24,4,4,1.0,0.167
+cohort_size,size NOT_REPORTED,1,0,0,NOT_EVALUABLE,NOT_EVALUABLE
+study_design,cohort,61,6,4,0.667,-0.167
+study_design,meta-analysis;GWAS,32,0,0,NOT_EVALUABLE,NOT_EVALUABLE
+study_design,meta-analysis,7,1,1,1.0,0.167
+study_design,clinical trial,5,1,1,1.0,0.167
+study_design,NOT_REPORTED_IN_SOURCE,3,0,0,NOT_EVALUABLE,NOT_EVALUABLE
+study_design,case/control;clinical trial,1,0,0,NOT_EVALUABLE,NOT_EVALUABLE
+study_design,cohort;meta-analysis;retrospective,1,0,0,NOT_EVALUABLE,NOT_EVALUABLE
+study_design,case/control;prospective,1,0,0,NOT_EVALUABLE,NOT_EVALUABLE
+age_group,pediatric,80,5,5,1.0,0.167
+age_group,non-pediatric/unspecified,31,3,3,1.0,0.167

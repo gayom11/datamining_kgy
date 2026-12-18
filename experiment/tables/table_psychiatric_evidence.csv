@@ -1,0 +1,10 @@
+disease_id,disease_name,category,n_genes,n_evidence_rows,genetic_association,literature,animal_model,known_drug,rna_expression,pathway,somatic_mutation,overlap_with_mph_targets,n_overlap
+MONDO_0007743,ADHD,psychiatric,50,94,43,37,2,0,0,0,0,SLC6A2;SLC6A3;SLC6A4,3
+MONDO_0005302,ADHD (inattentive),psychiatric,50,51,0,49,0,0,0,0,0,SLC6A2;SLC6A3,2
+MONDO_0005090,schizophrenia,psychiatric,50,125,30,50,11,0,1,0,0,NONE,0
+MONDO_0002009,major depressive disorder,psychiatric,50,102,5,47,1,0,0,0,0,SLC6A2;SLC6A3;SLC6A4,3
+MONDO_0005260,anxiety disorder,psychiatric,50,121,19,46,10,0,1,1,0,SLC6A4,1
+EFO_0004352,Tourette syndrome,psychiatric,50,51,25,0,0,0,0,0,0,NONE,0
+MONDO_0005027,epilepsy,neurological,50,215,50,50,41,0,0,0,8,NONE,0
+MONDO_0004975,Alzheimer disease,neurological,50,161,28,50,17,0,14,23,0,SLC6A2;SLC6A3,2
+MONDO_0005071,nervous system disorder,neurological,50,275,50,50,47,0,0,33,20,SLC6A3,1

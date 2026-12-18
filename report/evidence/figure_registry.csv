@@ -1,0 +1,15 @@
+figure_file,caption,backing_table,suggested_section,priority,bytes,sha256_16,library
+experiment/figures/fig_clinical_safety_evidence.png,Label statements versus retrievable primary literature,experiment/tables/table_safety_evidence.csv,Section 6,RECOMMENDED,75678,f9eb0c0f928f4c54,matplotlib
+experiment/figures/fig_database_coverage.png,"Evidence records contributed per database, by collection track",experiment/tables/table_db_coverage.csv,Section 2,RECOMMENDED,72156,84cbcbde180e0aef,matplotlib
+experiment/figures/fig_disease_association.png,"Psychiatric relevance from recorded relations, not from indication",experiment/tables/table_psychiatric_evidence.csv,Section 7,RECOMMENDED,97067,0bfc96bff27378f8,matplotlib
+experiment/figures/fig_evidence_concordance.png,Direction of reported findings; negative results retained,experiment/tables/table_variant_replication.csv,Section 5,RECOMMENDED,56413,48d3db8f5045c0c2,matplotlib
+experiment/figures/fig_evidence_deduplication.png,Database records are not publications; replication status of 45 pairs,experiment/tables/table_evidence_deduplication.csv,Section 5,RECOMMENDED,58756,808f1e3ea9e6b4c3,matplotlib
+experiment/figures/fig_evidence_network.png,Evidence network; every edge carries a source record,experiment/tables/table_network_edges.csv,Section 4,RECOMMENDED,367611,edf4591d92390976,matplotlib
+experiment/figures/fig_evidence_types.png,"Evidence counted by type, not pooled into one score",experiment/tables/table_evidence_types.csv,Section 3,OPTIONAL,54340,0373116a25d60356,matplotlib
+experiment/figures/fig_faers_reported_terms.png,Most reported MedDRA terms; report counts are not incidence,experiment/tables/table_safety_evidence.csv,Section 6,OPTIONAL,73838,be55e56b0e4d40c4,matplotlib
+experiment/figures/fig_hypothesis_verdicts.png,Hypothesis verdicts against pre-declared thresholds,experiment/tables/table_hypothesis_verdicts.csv,Section 9,OPTIONAL,19199,c05f359257ab25bc,matplotlib
+experiment/figures/fig_integration_overlap.png,Cross-database identifier mapping outcome and Track A/B gene overlap,experiment/tables/table_identifier_mapping.csv,Section 3,RECOMMENDED,49616,37463e2bb9248e7a,matplotlib
+experiment/figures/fig_missingness.png,Field completeness by source; missing values are never imputed,experiment/tables/table_missingness.csv,Section 2,RECOMMENDED,73254,b7a49f7e6643f6c0,matplotlib
+experiment/figures/fig_network_degree.png,Most connected nodes; degree reflects evidence volume,experiment/tables/table_node_degree.csv,Section 4,OPTIONAL,74669,36cb51d2eb61a1d9,matplotlib
+experiment/figures/fig_pgx_evidence_matrix.png,Between-study heterogeneity and the H5 stratification test,experiment/tables/table_h5_stratification.csv,Section 7,RECOMMENDED,84641,e87753b7ef2e73b9,matplotlib
+experiment/figures/fig_publication_trend.png,Retrieved literature by year and research focus,experiment/tables/table_publication_trend.csv,Section 2,OPTIONAL,36688,8018d3ae83c357cb,matplotlib

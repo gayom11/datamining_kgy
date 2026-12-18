@@ -1,0 +1,1157 @@
+{
+ "data": {
+  "disease": {
+   "id": "MONDO_0004975",
+   "name": "Alzheimer disease",
+   "associatedTargets": {
+    "count": 13006,
+    "rows": [
+     {
+      "score": 0.8743017509514485,
+      "datatypeScores": [
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "clinical",
+        "score": 0.9775231241955992
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "literature",
+        "score": 0.9972599521523058
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.927092402006943
+       },
+       {
+        "id": "animal_model",
+        "score": 0.47538638787264004
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142192",
+       "approvedSymbol": "APP",
+       "approvedName": "amyloid beta precursor protein"
+      }
+     },
+     {
+      "score": 0.8678833473880588,
+      "datatypeScores": [
+       {
+        "id": "rna_expression",
+        "score": 0.04988096311450684
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.8880632854712809
+       },
+       {
+        "id": "clinical",
+        "score": 0.6426855212816258
+       },
+       {
+        "id": "literature",
+        "score": 0.9860459628256597
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.954496377837
+       },
+       {
+        "id": "animal_model",
+        "score": 0.6968061402275691
+       }
+      ],
+      "target": {
+       "id": "ENSG00000080815",
+       "approvedSymbol": "PSEN1",
+       "approvedName": "presenilin 1"
+      }
+     },
+     {
+      "score": 0.818963537542181,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8866352900841123
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9105732536393558
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.7717343736347523
+       },
+       {
+        "id": "clinical",
+        "score": 0.6426855212816258
+       }
+      ],
+      "target": {
+       "id": "ENSG00000143801",
+       "approvedSymbol": "PSEN2",
+       "approvedName": "presenilin 2"
+      }
+     },
+     {
+      "score": 0.7882988926262811,
+      "datatypeScores": [
+       {
+        "id": "rna_expression",
+        "score": 0.017251532679053088
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.2670020417823128
+       },
+       {
+        "id": "literature",
+        "score": 0.9992205238110711
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9115233387812932
+       },
+       {
+        "id": "animal_model",
+        "score": 0.42296389477088336
+       }
+      ],
+      "target": {
+       "id": "ENSG00000130203",
+       "approvedSymbol": "APOE",
+       "approvedName": "apolipoprotein E"
+      }
+     },
+     {
+      "score": 0.740796098932307,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.973273568642197
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8616280175986917
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000064687",
+       "approvedSymbol": "ABCA7",
+       "approvedName": "ATP binding cassette subfamily A member 7"
+      }
+     },
+     {
+      "score": 0.7146776827220991,
+      "datatypeScores": [
+       {
+        "id": "rna_expression",
+        "score": 0.04768036208430157
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.3647584785669727
+       },
+       {
+        "id": "literature",
+        "score": 0.9816093940986609
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7885172448639786
+       },
+       {
+        "id": "animal_model",
+        "score": 0.3268843898757687
+       }
+      ],
+      "target": {
+       "id": "ENSG00000137642",
+       "approvedSymbol": "SORL1",
+       "approvedName": "sortilin related receptor 1"
+      }
+     },
+     {
+      "score": 0.7049058021654173,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8752802787547966
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.5815977506239859
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5374519955132447
+       },
+       {
+        "id": "clinical",
+        "score": 0.9879482584169764
+       }
+      ],
+      "target": {
+       "id": "ENSG00000176884",
+       "approvedSymbol": "GRIN1",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 1"
+      }
+     },
+     {
+      "score": 0.68705203316385,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9412848816131375
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.02040312242200407
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7886885287475386
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000137845",
+       "approvedSymbol": "ADAM10",
+       "approvedName": "ADAM metallopeptidase domain 10"
+      }
+     },
+     {
+      "score": 0.6802283721851972,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9452247503486507
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.877437422074483
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.08977986793197987
+       }
+      ],
+      "target": {
+       "id": "ENSG00000164885",
+       "approvedSymbol": "CDK5",
+       "approvedName": "cyclin dependent kinase 5"
+      }
+     },
+     {
+      "score": 0.6771580875817478,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3021303714107068
+       },
+       {
+        "id": "animal_model",
+        "score": 0.289131887344087
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.46238888038262355
+       },
+       {
+        "id": "clinical",
+        "score": 0.9879482584169764
+       }
+      ],
+      "target": {
+       "id": "ENSG00000116032",
+       "approvedSymbol": "GRIN3B",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 3B"
+      }
+     },
+     {
+      "score": 0.6500686439034259,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.977845420257691
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8880018248916495
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "clinical",
+        "score": 0.12158615952232422
+       }
+      ],
+      "target": {
+       "id": "ENSG00000159640",
+       "approvedSymbol": "ACE",
+       "approvedName": "angiotensin I converting enzyme"
+      }
+     },
+     {
+      "score": 0.6458500209243263,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.44588362790280606
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8917943376402444
+       },
+       {
+        "id": "clinical",
+        "score": 0.6426855212816258
+       }
+      ],
+      "target": {
+       "id": "ENSG00000138613",
+       "approvedSymbol": "APH1B",
+       "approvedName": "aph-1B gamma-secretase subunit"
+      }
+     },
+     {
+      "score": 0.6415699813554469,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9566766407732888
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5289747376767766
+       },
+       {
+        "id": "clinical",
+        "score": 0.9957450767217717
+       }
+      ],
+      "target": {
+       "id": "ENSG00000087085",
+       "approvedSymbol": "ACHE",
+       "approvedName": "acetylcholinesterase (Yt blood group)"
+      }
+     },
+     {
+      "score": 0.6371636272211622,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9544734320854464
+       },
+       {
+        "id": "animal_model",
+        "score": 0.45119821667821
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8169882292374255
+       }
+      ],
+      "target": {
+       "id": "ENSG00000030582",
+       "approvedSymbol": "GRN",
+       "approvedName": "granulin precursor"
+      }
+     },
+     {
+      "score": 0.6347573469243794,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8921974825015186
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.03279389384323798
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5021811171583134
+       },
+       {
+        "id": "clinical",
+        "score": 0.9879482584169764
+       }
+      ],
+      "target": {
+       "id": "ENSG00000273079",
+       "approvedSymbol": "GRIN2B",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2B"
+      }
+     },
+     {
+      "score": 0.6276339007069329,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9489015849462428
+       },
+       {
+        "id": "clinical",
+        "score": 0.9849650292267436
+       }
+      ],
+      "target": {
+       "id": "ENSG00000114200",
+       "approvedSymbol": "BCHE",
+       "approvedName": "butyrylcholinesterase"
+      }
+     },
+     {
+      "score": 0.6239424818285392,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5302564926509077
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5004442419825704
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.01937961546337943
+       },
+       {
+        "id": "clinical",
+        "score": 0.9884619517389774
+       }
+      ],
+      "target": {
+       "id": "ENSG00000183454",
+       "approvedSymbol": "GRIN2A",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2A"
+      }
+     },
+     {
+      "score": 0.6236171141464621,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9534031573897029
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.5688988359014587
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.862391353782897
+       }
+      ],
+      "target": {
+       "id": "ENSG00000105383",
+       "approvedSymbol": "CD33",
+       "approvedName": "CD33 molecule"
+      }
+     },
+     {
+      "score": 0.6204701646440309,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.30041191779439125
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5114842652671974
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.03424116316113702
+       },
+       {
+        "id": "clinical",
+        "score": 0.9879482584169764
+       }
+      ],
+      "target": {
+       "id": "ENSG00000161509",
+       "approvedSymbol": "GRIN2C",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2C"
+      }
+     },
+     {
+      "score": 0.6175061728197492,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.44464275606500897
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.47462246497174854
+       },
+       {
+        "id": "animal_model",
+        "score": 0.4135786990085059
+       },
+       {
+        "id": "clinical",
+        "score": 0.882044465014109
+       }
+      ],
+      "target": {
+       "id": "ENSG00000142319",
+       "approvedSymbol": "SLC6A3",
+       "approvedName": "solute carrier family 6 member 3"
+      }
+     },
+     {
+      "score": 0.6169162742654611,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5366433676695502
+       },
+       {
+        "id": "clinical",
+        "score": 0.9879482584169764
+       }
+      ],
+      "target": {
+       "id": "ENSG00000105464",
+       "approvedSymbol": "GRIN2D",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 2D"
+      }
+     },
+     {
+      "score": 0.6148287560726069,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8201716468516115
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9549947196932794
+       },
+       {
+        "id": "animal_model",
+        "score": 0.6904492132085975
+       }
+      ],
+      "target": {
+       "id": "ENSG00000176749",
+       "approvedSymbol": "CDK5R1",
+       "approvedName": "cyclin dependent kinase 5 regulatory subunit 1"
+      }
+     },
+     {
+      "score": 0.6131079408497452,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6970565862920935
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.5531979966234456
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8547263619922619
+       }
+      ],
+      "target": {
+       "id": "ENSG00000146904",
+       "approvedSymbol": "EPHA1",
+       "approvedName": "EPH receptor A1"
+      }
+     },
+     {
+      "score": 0.6114914538780584,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.3581750153927665
+       },
+       {
+        "id": "clinical",
+        "score": 0.9879482584169764
+       }
+      ],
+      "target": {
+       "id": "ENSG00000198785",
+       "approvedSymbol": "GRIN3A",
+       "approvedName": "glutamate ionotropic receptor NMDA type subunit 3A"
+      }
+     },
+     {
+      "score": 0.6036312973440967,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.38623281462176856
+       },
+       {
+        "id": "animal_model",
+        "score": 0.4102536552849023
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8270002910534164
+       },
+       {
+        "id": "genetic_literature",
+        "score": 0.607930797611621
+       }
+      ],
+      "target": {
+       "id": "ENSG00000010704",
+       "approvedSymbol": "HFE",
+       "approvedName": "homeostatic iron regulator"
+      }
+     },
+     {
+      "score": 0.5990850383690725,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.12544472800090656
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.7861293896877616
+       }
+      ],
+      "target": {
+       "id": "ENSG00000101224",
+       "approvedSymbol": "CDC25B",
+       "approvedName": "cell division cycle 25B"
+      }
+     },
+     {
+      "score": 0.5958894934437446,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.94069022745118
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.933158457604859
+       }
+      ],
+      "target": {
+       "id": "ENSG00000203710",
+       "approvedSymbol": "CR1",
+       "approvedName": "complement C3b/C4b receptor 1 (Knops blood group)"
+      }
+     },
+     {
+      "score": 0.5922697592467004,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9939179746384907
+       },
+       {
+        "id": "animal_model",
+        "score": 0.28846316346671425
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9181325898275182
+       }
+      ],
+      "target": {
+       "id": "ENSG00000095970",
+       "approvedSymbol": "TREM2",
+       "approvedName": "triggering receptor expressed on myeloid cells 2"
+      }
+     },
+     {
+      "score": 0.5879248886931446,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.25341946208714744
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.3903072934014509
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8638834319875245
+       }
+      ],
+      "target": {
+       "id": "ENSG00000071051",
+       "approvedSymbol": "NCK2",
+       "approvedName": "NCK adaptor protein 2"
+      }
+     },
+     {
+      "score": 0.5852343323307129,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7880303622924277
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8055170751528565
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.009364719397570819
+       },
+       {
+        "id": "clinical",
+        "score": 0.5580804722074681
+       }
+      ],
+      "target": {
+       "id": "ENSG00000113161",
+       "approvedSymbol": "HMGCR",
+       "approvedName": "3-hydroxy-3-methylglutaryl-CoA reductase"
+      }
+     },
+     {
+      "score": 0.5835737951346023,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.986719629796917
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.02558786498941004
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7280239837729752
+       }
+      ],
+      "target": {
+       "id": "ENSG00000120885",
+       "approvedSymbol": "CLU",
+       "approvedName": "clusterin"
+      }
+     },
+     {
+      "score": 0.5813671208424943,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9467772507097609
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.9089659062416696
+       }
+      ],
+      "target": {
+       "id": "ENSG00000197943",
+       "approvedSymbol": "PLCG2",
+       "approvedName": "phospholipase C gamma 2"
+      }
+     },
+     {
+      "score": 0.5746482507386391,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.771830017392634
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.9066612367713315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000118689",
+       "approvedSymbol": "FOXO3",
+       "approvedName": "forkhead box O3"
+      }
+     },
+     {
+      "score": 0.5739947588912473,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9266426096924627
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8978456626890433
+       }
+      ],
+      "target": {
+       "id": "ENSG00000130208",
+       "approvedSymbol": "APOC1",
+       "approvedName": "apolipoprotein C1"
+      }
+     },
+     {
+      "score": 0.563732831509632,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.06839221473130737
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.5284734393254834
+       },
+       {
+        "id": "clinical",
+        "score": 0.7936595150254856
+       }
+      ],
+      "target": {
+       "id": "ENSG00000274286",
+       "approvedSymbol": "ADRA2B",
+       "approvedName": "adrenoceptor alpha 2B"
+      }
+     },
+     {
+      "score": 0.5623023960354822,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6216233819569426
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8938635750154643
+       }
+      ],
+      "target": {
+       "id": "ENSG00000110077",
+       "approvedSymbol": "MS4A6A",
+       "approvedName": "membrane spanning 4-domains A6A"
+      }
+     },
+     {
+      "score": 0.5588571650702385,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7884902257773442
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.865457038266544
+       },
+       {
+        "id": "animal_model",
+        "score": 0.6478223052216499
+       }
+      ],
+      "target": {
+       "id": "ENSG00000197746",
+       "approvedSymbol": "PSAP",
+       "approvedName": "prosaposin"
+      }
+     },
+     {
+      "score": 0.5583443475207838,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.2691417839237135
+       },
+       {
+        "id": "clinical",
+        "score": 0.9049769656573474
+       }
+      ],
+      "target": {
+       "id": "ENSG00000103546",
+       "approvedSymbol": "SLC6A2",
+       "approvedName": "solute carrier family 6 member 2"
+      }
+     },
+     {
+      "score": 0.5551218152268709,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.915886866477751
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8673388906030315
+       }
+      ],
+      "target": {
+       "id": "ENSG00000108798",
+       "approvedSymbol": "ABI3",
+       "approvedName": "ABI family member 3"
+      }
+     },
+     {
+      "score": 0.5542938971670681,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.966664437019769
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8434018776286261
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.01687786532291258
+       },
+       {
+        "id": "clinical",
+        "score": 0.17842768909901077
+       }
+      ],
+      "target": {
+       "id": "ENSG00000082701",
+       "approvedSymbol": "GSK3B",
+       "approvedName": "glycogen synthase kinase 3 beta"
+      }
+     },
+     {
+      "score": 0.5534359003603624,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.9806132003244774
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8613293719720337
+       }
+      ],
+      "target": {
+       "id": "ENSG00000136717",
+       "approvedSymbol": "BIN1",
+       "approvedName": "bridging integrator 1"
+      }
+     },
+     {
+      "score": 0.5523716899400194,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8255935638212776
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.8673298084645278
+       }
+      ],
+      "target": {
+       "id": "ENSG00000196549",
+       "approvedSymbol": "MME",
+       "approvedName": "membrane metalloendopeptidase"
+      }
+     },
+     {
+      "score": 0.5510479353932854,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.11712782752497901
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8142840046102876
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.35818066288419675
+       }
+      ],
+      "target": {
+       "id": "ENSG00000147883",
+       "approvedSymbol": "CDKN2B",
+       "approvedName": "cyclin dependent kinase inhibitor 2B"
+      }
+     },
+     {
+      "score": 0.5507056641211826,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.17178032679769653
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.607930797611621
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.03600855258961789
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7496188537843333
+       }
+      ],
+      "target": {
+       "id": "ENSG00000153814",
+       "approvedSymbol": "JAZF1",
+       "approvedName": "JAZF zinc finger 1"
+      }
+     },
+     {
+      "score": 0.5494364177298126,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.8771168439986651
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8476183455564804
+       },
+       {
+        "id": "animal_model",
+        "score": 0.5538149548970008
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166311",
+       "approvedSymbol": "SMPD1",
+       "approvedName": "sphingomyelin phosphodiesterase 1"
+      }
+     },
+     {
+      "score": 0.5493439983471465,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.6002650371104838
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.5882083538425265
+       },
+       {
+        "id": "rna_expression",
+        "score": 0.017683290537924133
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.7430168112480742
+       }
+      ],
+      "target": {
+       "id": "ENSG00000103811",
+       "approvedSymbol": "CTSH",
+       "approvedName": "cathepsin H"
+      }
+     },
+     {
+      "score": 0.549132748514295,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.7564927137319996
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.865457038266544
+       }
+      ],
+      "target": {
+       "id": "ENSG00000124762",
+       "approvedSymbol": "CDKN1A",
+       "approvedName": "cyclin dependent kinase inhibitor 1A"
+      }
+     },
+     {
+      "score": 0.5481714982096735,
+      "datatypeScores": [
+       {
+        "id": "rna_expression",
+        "score": 0.07015121357208141
+       },
+       {
+        "id": "clinical",
+        "score": 0.030396539880581056
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.8136276094564562
+       },
+       {
+        "id": "literature",
+        "score": 0.3417272812704419
+       },
+       {
+        "id": "genetic_association",
+        "score": 0.3120717908056077
+       }
+      ],
+      "target": {
+       "id": "ENSG00000004779",
+       "approvedSymbol": "NDUFAB1",
+       "approvedName": "NADH:ubiquinone oxidoreductase subunit AB1"
+      }
+     },
+     {
+      "score": 0.5429304218158207,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5524455845902813
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.865457038266544
+       }
+      ],
+      "target": {
+       "id": "ENSG00000166851",
+       "approvedSymbol": "PLK1",
+       "approvedName": "polo like kinase 1"
+      }
+     },
+     {
+      "score": 0.5422132403029617,
+      "datatypeScores": [
+       {
+        "id": "literature",
+        "score": 0.5288514019735542
+       },
+       {
+        "id": "affected_pathway",
+        "score": 0.865457038266544
+       }
+      ],
+      "target": {
+       "id": "ENSG00000135446",
+       "approvedSymbol": "CDK4",
+       "approvedName": "cyclin dependent kinase 4"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+check_id,scope,metric,value_before,value_after,status,note
+ID01,UniProt accession,malformed,3,0,PASS,
+ID02,Ensembl gene ID,malformed,345,0,PASS,
+ID03,dbSNP rsID,malformed,40,0,PASS,
+ID04,PMID,malformed,1537,0,PASS,
+ID05,DOI prefix,malformed,1443,0,PASS,DOIs are format-checked only; existence is verified in Phase 13
+MAP01,entity_mapping,rows,0,421,PASS,
+MAP02,entity_mapping,MATCHED,421,54,PASS,
+MAP03,entity_mapping,UNMATCHED,421,367,PASS,"unmatched links are preserved, not merged"
+INT01,evidence_master,rows_in_vs_out,3942,3886,PASS,pgx rows fan out per PMID; label/assay rows map 1:1
+PROV01,evidence_master,rows_missing_provenance,3886,0,PASS,
+RQ4A,gene symbols,track_A_unique,0,12,PASS,
+RQ4B,gene symbols,track_B_unique,0,345,PASS,
+RQ4C,gene symbols,shared_A_and_B,0,3,PASS,SLC6A2;SLC6A3;SLC6A4
+RQ4D,gene symbols,jaccard_A_B,0,0.0085,PASS,
+DUP01,ClinPGx,db_records,0,247,PASS,
+DUP02,ClinPGx,unique_pmids,247,60,PASS,
+DUP03,ClinPGx,records_per_pmid,247,4.117,PASS,
+MISS01,assay_evidence,CONDITION_UNKNOWN,274,274,PASS,organism not supplied by the PubChem assaysummary endpoint
+MISS02,study_metadata,sample_size_not_in_abstract,1537,1328,PASS,not imputed

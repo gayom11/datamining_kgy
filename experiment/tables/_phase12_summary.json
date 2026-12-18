@@ -1,0 +1,37 @@
+{
+ "study_records": 111,
+ "ancestry_distribution": {
+  "European": 13,
+  "UNKNOWN": 43,
+  "NA": 52,
+  "East Asian": 3
+ },
+ "ancestry_unknown_or_na": 95,
+ "design_distribution": {
+  "case/control;clinical trial": 1,
+  "cohort": 61,
+  "cohort;meta-analysis;retrospective": 1,
+  "meta-analysis": 7,
+  "NOT_REPORTED_IN_SOURCE": 3,
+  "meta-analysis;GWAS": 32,
+  "clinical trial": 5,
+  "case/control;prospective": 1
+ },
+ "cohort_size_reported": 110,
+ "cohort_size_median": 164,
+ "cohort_size_min": 1,
+ "cohort_size_max": 879,
+ "base_conflict_rate": 0.833,
+ "base_evaluable_groups": 6,
+ "axis_mean_conflict_rates": {
+  "ancestry": 0.583,
+  "cohort_size": 0.933,
+  "study_design": 0.667,
+  "age_group": 1.0
+ },
+ "axes_reducing_conflict": {
+  "ancestry": 0.583,
+  "study_design": 0.667
+ },
+ "individual_prediction": "NOT_PERFORMED_STRUCTURALLY_IMPOSSIBLE"
+}

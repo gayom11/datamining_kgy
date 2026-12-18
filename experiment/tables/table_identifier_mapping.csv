@@ -1,0 +1,5 @@
+entity_type,matched,unmatched,match_rate
+gene,6,351,1.7
+pathway,8,13,38.1
+protein,3,0,100.0
+variant,37,3,92.5

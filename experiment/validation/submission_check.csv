@@ -1,0 +1,12 @@
+check_id,check,expected,actual,status,note
+S01,required files present,0,0,PASS,
+S02,no stub-sized required files,0,0,PASS,
+S03,every script named in README exists,0,0,PASS,17 distinct scripts referenced
+S04,no broken file references in documentation,0,0,PASS,
+S05,all registered figures exist,0,0,PASS,14 figures
+S06,no username or institution in tracked files,0,0,PASS,
+S07,no credentials in project-authored files,0,0,PASS,
+S08,redistribution-restricted inputs are git-ignored,0,0,PASS,
+S09,input manifest remains trackable,trackable,trackable,PASS,checksums and official URLs preserve the reproduction path
+S10,no GitHub remote configured without approval,none,none,PASS,creating a remote and pushing requires the user's approval
+S11,API response cache present for offline rerun,>0,138,PASS,Phase 6-13 rerun without network access

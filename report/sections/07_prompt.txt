@@ -1,0 +1,58 @@
+You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
+
+SECTION 7: Psychiatric Relevance and Interindividual Variability
+LENGTH: about 840 words (this section is budgeted at 2.0 pages). Write close to that length; a section far shorter than its budget loses required content.
+LANGUAGE: English. Plain declarative prose. No clinical recommendations.
+
+WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
+  report/sections/07_section.md
+Start the file with the heading:  ## 7. Psychiatric Relevance and Interindividual Variability
+Organise the body with numbered sub-headings in the form '### 7.1 <short title>'. Use one per distinct topic.
+Do not write any other file. Do not modify any existing file.
+
+=== VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
+- [C16] Of the genes studied pharmacogenomically for methylphenidate, few belong to the ADHD-associated gene set and only one is a drug target.
+    VALUE: 42 PGx genes, 3 in the ADHD gene set, targets among them: ['SLC6A2']
+    (qualify this in your own words, never copy this line's wording or any label: Being an ADHD medication is not itself treated as evidence.)
+- [C17] Study ancestry is unrecorded for most pharmacogenomic study records.
+    VALUE: 95 of 111 (86%)
+    (qualify this in your own words, never copy this line's wording or any label: This triggered the pre-declared >50% missingness gate, excluding the ancestry axis from the H5 verdict even though it showed the largest reduction in disagreement.)
+- [C18] Reported cohort sizes are small.
+    VALUE: n = 1-879, median 164, reported for 110 of 111 records
+- [C19] No individual-level risk prediction was performed or claimed.
+    VALUE: NOT_PERFORMED_STRUCTURALLY_IMPOSSIBLE
+    (qualify this in your own words, never copy this line's wording or any label: Patient-level genotype-plus-outcome data was not available, which is a structural limit, not an analytical choice.)
+
+=== TABLES TO PLACE IN THIS SECTION ===
+- Put {{table_h5_stratification}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Conflict rate by stratification axis
+The assembler replaces each {{table_name}} marker with the real table and a numbered caption. Introduce each table in one sentence; do not retype its contents as prose, and do not write the marker inside a sentence.
+
+=== FIGURES TO REFERENCE IN THE TEXT ===
+- Refer to it as [[fig_disease_association]] on its own line where it belongs. Caption: Psychiatric relevance from recorded relations, not from indication
+- Refer to it as [[fig_pgx_evidence_matrix]] on its own line where it belongs. Caption: Between-study heterogeneity and the H5 stratification test
+Write the [[figure_name]] marker on its own line. The assembler replaces it with the actual image and caption.
+
+=== ABSOLUTE RULES ===
+1. Use ONLY the values given above. If a number is not listed, do not write it. Never estimate, round differently, or infer a figure.
+2. State every caveat marked MUST STATE THIS CAVEAT.
+3. Forbidden phrasings:
+   - do not call 4.117 a duplication rate; it is records per unique publication within ClinPGx
+   - do not describe FAERS counts as incidence or frequency of occurrence
+   - do not describe Open Targets association scores as effect sizes
+   - do not describe pathway membership as a causal relationship
+   - do not state that H6 was supported
+   - do not state that R04 was satisfied
+   - do not claim the report's reproducibility was verified unless it was actually regenerated
+4. Never claim anything was done that was not done.
+5. No prompt text, instructions, placeholders or TODOs in the output.
+6. Do not use the words 'proves', 'demonstrates conclusively', 'clinically significant', 'safe' or 'unsafe'.
+7. Verdict words are exactly: SUPPORTED, PARTIALLY_SUPPORTED, NOT_SUPPORTED, NOT_EVALUABLE.
+8. Do not write any sentence about this report's own generation, its sections, or whether the report itself was regenerated. Write about the STUDY, not about the document.
+9. Q01-Q06 are PubMed literature queries. Q02 is a PubMed query about adverse effects; it has nothing to do with ClinPGx. Never attribute a query number to the wrong database.
+10. The conflict rate measures DISAGREEMENT between study results. Never call it an agreement rate or concordance rate.
+11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
+12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
+13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
+14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
+
+Write report/sections/07_section.md now.

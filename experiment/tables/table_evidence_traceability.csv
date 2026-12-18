@@ -1,0 +1,7 @@
+evidence_class,n_rows,traceable_to_primary_publication,n_traceable,source_schema_has_pmid_field,confound_warning
+pathway_membership,21,0.000,0,NO,rate is 0 because the source record type carries no PMID field; this is NOT evidence scarcity
+protein_interaction,260,0.000,0,NO,rate is 0 because the source record type carries no PMID field; this is NOT evidence scarcity
+in_vitro_assay,274,0.577,158,YES,none
+label_statement,66,0.000,0,YES,none
+faers_aggregate,58,0.000,0,NO,rate is 0 because the source record type carries no PMID field; this is NOT evidence scarcity
+pharmacogenomic_annotation,197,1.000,197,YES,none

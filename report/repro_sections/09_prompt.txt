@@ -1,0 +1,90 @@
+You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
+
+SECTION 9: Discussion and Limitations
+LENGTH: about 630 words (this section is budgeted at 1.5 pages). Write close to that length; a section far shorter than its budget loses required content.
+LANGUAGE: English. Plain declarative prose. No clinical recommendations.
+
+WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
+  report/sections/09_section.md
+Start the file with the heading:  ## 9. Discussion and Limitations
+Organise the body with numbered sub-headings in the form '### 9.1 <short title>'. Use one per distinct topic.
+Do not write any other file. Do not modify any existing file.
+
+=== VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
+- [C21] Validation status of the whole pipeline.
+    VALUE: 22/22 automated checks, 20/20 tests
+- [C22] Requirement R04 is not satisfied and is not treated as satisfied.
+    VALUE: REQUIRES_CLARIFICATION_NOT_SATISFIED
+    (qualify this in your own words, never copy this line's wording or any label: The safety scope excludes proposing or ranking combinations. The instructor's clarification is required.)
+- [C-H1] H1 verdict: Adverse-reaction pharmacogenomic evidence is scarcer and less validated than efficacy evidence.
+    VALUE: PARTIALLY_SUPPORTED — N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3
+    (qualify this in your own words, never copy this line's wording or any label: The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up.)
+- [C-H2] H2 verdict: Independent replication of methylphenidate adverse-reaction pharmacogenomic findings is limited.
+    VALUE: SUPPORTED — 41/45 pairs single-study = 91.1%
+    (qualify this in your own words, never copy this line's wording or any label: Denominator: 45 DISTINCT (gene symbol x phenotype category) pairs derived from the 111 ClinPGx study-parameter records - not 45 studies and not 45 records. Counting by cohort signature instead of publication gives 39/45 single-source pairs, so the verdict does not depend on which of the two units is used.)
+- [C-H3] H3 verdict: Some evidence recorded in different databases rests on the same primary publication or study cohort.
+    VALUE: PARTIALLY_SUPPORTED — records per publication = 247/60 = 4.117 (within ClinPGx); 52/60 publications back >=2 records; cross-database shared PMIDs = 0 (ClinPGx 60 vs PubChem 28)
+    (qualify this in your own words, never copy this line's wording or any label: The metric threshold is met and within-database multiplicity is strong, but a direct test found NO publication shared between ClinPGx and PubChem BioAssay. The ratio is therefore an average number of records per publication inside one database, not a verified cross-database duplication rate, so the verdict is not raised to SUPPORTED.)
+- [C-H4] H4 verdict: Some reported associations lack independent replication or clinical validation.
+    VALUE: SUPPORTED — p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)
+    (qualify this in your own words, never copy this line's wording or any label: Abstract-level detection only: a full text may report correction without saying so in the abstract, so this is a lower bound on reporting.)
+- [C-H5] H5 verdict: Differences in study population, design and outcome assessment are related to disagreement between results.
+    VALUE: SUPPORTED — base=0.833 over 6 groups; axes after missingness gate=['cohort_size', 'study_design', 'age_group']; reducing=['study_design']
+    (qualify this in your own words, never copy this line's wording or any label: Ancestry was excluded by its own pre-declared gate (86% missing) even though it showed the largest reduction. Only 6 groups are evaluable, so this verdict is fragile and should not be read as a robust effect.)
+- [C-H6] H6 verdict: Evidence level and interpretability differ between pathway-level biological evidence and existing clinical safety evidence.
+    VALUE: NOT_EVALUABLE — confirmatory metric not computable (directness is assigned from source type); exploratory post-hoc: mechanistic 28.5% (n=555) vs clinical-safety 0.0% (n=124), signed difference -28.5% - OPPOSITE to the direction the rule requires
+    (qualify this in your own words, never copy this line's wording or any label: NOT_EVALUABLE on two independent grounds. First, the pre-declared metric is circular: evidence_directness is derived from the source type being compared. Second, the post-hoc replacement is confounded by record schema - DailyMed, FAERS, Reactome and STRING records have no PMID field at all, so their 0% is a property of the format, not of the evidence. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn.)
+
+=== HYPOTHESIS VERDICTS (use these words exactly) ===
+THE TALLY IS: NOT_EVALUABLE = 1, PARTIALLY_SUPPORTED = 2, SUPPORTED = 3. If you state a count, use exactly these numbers.
+- H1: PARTIALLY_SUPPORTED | Adverse-reaction pharmacogenomic evidence is scarcer and less validated than efficacy evidence.
+    metric: N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3
+    note: The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up.
+- H2: SUPPORTED | Independent replication of methylphenidate adverse-reaction pharmacogenomic findings is limited.
+    metric: 41/45 pairs single-study = 91.1%
+    note: Denominator: 45 DISTINCT (gene symbol x phenotype category) pairs derived from the 111 ClinPGx study-parameter records - not 45 studies and not 45 records. Counting by cohort signature instead of publication gives 39/45 single-source pairs, so the verdict does not depend on which of the two units is used.
+- H3: PARTIALLY_SUPPORTED | Some evidence recorded in different databases rests on the same primary publication or study cohort.
+    metric: records per publication = 247/60 = 4.117 (within ClinPGx); 52/60 publications back >=2 records; cross-database shared PMIDs = 0 (ClinPGx 60 vs PubChem 28)
+    note: The metric threshold is met and within-database multiplicity is strong, but a direct test found NO publication shared between ClinPGx and PubChem BioAssay. The ratio is therefore an average number of records per publication inside one database, not a verified cross-database duplication rate, so the verdict is not raised to SUPPORTED.
+- H4: SUPPORTED | Some reported associations lack independent replication or clinical validation.
+    metric: p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)
+    note: Abstract-level detection only: a full text may report correction without saying so in the abstract, so this is a lower bound on reporting.
+- H5: SUPPORTED | Differences in study population, design and outcome assessment are related to disagreement between results.
+    metric: base=0.833 over 6 groups; axes after missingness gate=['cohort_size', 'study_design', 'age_group']; reducing=['study_design']
+    note: Ancestry was excluded by its own pre-declared gate (86% missing) even though it showed the largest reduction. Only 6 groups are evaluable, so this verdict is fragile and should not be read as a robust effect.
+- H6: NOT_EVALUABLE | Evidence level and interpretability differ between pathway-level biological evidence and existing clinical safety evidence.
+    metric: confirmatory metric not computable (directness is assigned from source type); exploratory post-hoc: mechanistic 28.5% (n=555) vs clinical-safety 0.0% (n=124), signed difference -28.5% - OPPOSITE to the direction the rule requires
+    note: NOT_EVALUABLE on two independent grounds. First, the pre-declared metric is circular: evidence_directness is derived from the source type being compared. Second, the post-hoc replacement is confounded by record schema - DailyMed, FAERS, Reactome and STRING records have no PMID field at all, so their 0% is a property of the format, not of the evidence. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn.
+
+Also read report/evidence/limitations.md and cover EVERY limitation listed there, especially section 4 (structural limits).
+
+=== TABLES TO PLACE IN THIS SECTION ===
+- Put {{table_generalizability_limits}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Generalisability limits of the PGx evidence
+- Put {{table_hypothesis_verdicts}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Six hypothesis verdicts with pre-declared rules
+- Put {{table_safety_limitations}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Recorded limitations and counterexamples
+The assembler replaces each {{table_name}} marker with the real table and a numbered caption. Introduce each table in one sentence; do not retype its contents as prose, and do not write the marker inside a sentence.
+
+=== ABSOLUTE RULES ===
+1. Use ONLY the values given above. If a number is not listed, do not write it. Never estimate, round differently, or infer a figure.
+2. State every caveat marked MUST STATE THIS CAVEAT.
+3. Forbidden phrasings:
+   - do not call 4.117 a duplication rate; it is records per unique publication within ClinPGx
+   - do not describe FAERS counts as incidence or frequency of occurrence
+   - do not describe Open Targets association scores as effect sizes
+   - do not describe pathway membership as a causal relationship
+   - do not state that H6 was supported
+   - do not state that R04 was satisfied
+   - do not claim the report's reproducibility was verified unless it was actually regenerated
+4. Never claim anything was done that was not done.
+5. No prompt text, instructions, placeholders or TODOs in the output.
+6. Do not use the words 'proves', 'demonstrates conclusively', 'clinically significant', 'safe' or 'unsafe'.
+7. Verdict words are exactly: SUPPORTED, PARTIALLY_SUPPORTED, NOT_SUPPORTED, NOT_EVALUABLE.
+8. Do not write any sentence about this report's own generation, its sections, or whether the report itself was regenerated. Write about the STUDY, not about the document.
+9. Q01-Q06 are PubMed literature queries. Q02 is a PubMed query about adverse effects; it has nothing to do with ClinPGx. Never attribute a query number to the wrong database.
+10. The conflict rate measures DISAGREEMENT between study results. Never call it an agreement rate or concordance rate.
+11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
+12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
+13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
+14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
+
+Write report/sections/09_section.md now.

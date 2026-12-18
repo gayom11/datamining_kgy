@@ -1,0 +1,5 @@
+metric,value,denominator,rate,note
+ClinPGx PMIDs (total),60,NA,NA,unique publications underlying all ClinPGx annotations
+PMIDs with abstract available offline,32,60,0.533,only these can be assessed; the rest are NOT_EVALUABLE
+Abstract mentions multiple-testing correction,4,32,0.125,abstract-level detection; absence in the abstract does not prove the full text omitted correction
+Abstract mentions replication / independent cohort,0,32,0.0,abstract-level detection only
