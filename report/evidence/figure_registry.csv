@@ -13,3 +13,6 @@ experiment/figures/fig_missingness.png,Field completeness by source; missing val
 experiment/figures/fig_network_degree.png,Most connected nodes; degree reflects evidence volume,experiment/tables/table_node_degree.csv,Section 4,OPTIONAL,74669,36cb51d2eb61a1d9,matplotlib
 experiment/figures/fig_pgx_evidence_matrix.png,Between-study heterogeneity and the H5 stratification test,experiment/tables/table_h5_stratification.csv,Section 7,RECOMMENDED,84823,a295bc3836323646,matplotlib
 experiment/figures/fig_publication_trend.png,Retrieved literature by year and research focus,experiment/tables/table_publication_trend.csv,Section 2,OPTIONAL,36688,8018d3ae83c357cb,matplotlib
+experiment/figures/r04_evidence_matrix.png,Where evidence was located for each interaction class the labels already state,experiment/tables/r04_source_comparison.csv,Section 6,RECOMMENDED,114612,3ecebd705813eb6a,matplotlib
+experiment/figures/r04_provenance_network.png,Provenance of the already-published interaction safety evidence (experiment folder only),experiment/tables/r04_source_comparison.csv,,OPTIONAL,271964,7e6d187586c7f22f,matplotlib
+experiment/figures/r04_robustness_comparison.png,Effect of correcting the topic-to-literature matching rule,experiment/tables/r04_matching_correction.csv,Section 9,RECOMMENDED,109802,39a4297a673f9714,matplotlib

@@ -1,0 +1,8 @@
+scenario,question,observed,denominator,interpretation
+all_evidence,label statements with any retrievable publication,7,9,baseline count before any restriction is applied
+primary_only,label statements with a PRIMARY publication,7,9,restricting to original research reduces the traceable set
+title_match_only,label statements traceable by title alone,7,9,"abstract-level matches were never counted as traceable, so this scenario equals the baseline by construction"
+word_start_matching,classes whose count changes under word-start vs substring matching,see r04_matching_correction.csv,9,substring matching inflated one Phase 9 topic from 47 to 324 publications; directness classifications were unaffected
+pgx_dedup_by_pmid,pgx annotation rows vs unique publications,40,111,71 rows share a publication with another row; counting rows as independent studies would overstate the evidence
+single_db_dependency,largest single database share of integrated evidence rows,Open Targets Platform=1460,3886,"37.6% of integrated rows come from one database, so the integrated view is not evenly sourced"
+mediator_coverage,label-named mediating genes absent from the integrated table,2,8,"missing: CES1;CYP2D6 - absence is a coverage gap in this project's collection, not evidence against the published mechanism"

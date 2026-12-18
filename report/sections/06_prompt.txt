@@ -1,7 +1,7 @@
 You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
 
 SECTION 6: Existing Clinical Safety Evidence
-LENGTH: about 630 words (this section is budgeted at 1.5 pages). Write close to that length; a section far shorter than its budget loses required content.
+LENGTH: 840 words, and a HARD CEILING of 965 words. The report has a 20-page limit that the whole set of sections has to fit inside, so going over your own budget takes pages from another section. Count your words before you write the file and cut repetition until you are under the ceiling. A section far SHORTER than its budget loses required content, so aim at the budget, not below it.
 LANGUAGE: English. Plain declarative prose. No clinical recommendations.
 
 WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
@@ -17,9 +17,23 @@ Do not write any other file. Do not modify any existing file.
 - [C14] Label topic coverage versus matching primary literature in the corpus.
     VALUE: {"DIRECT": 9, "INDIRECT": 1, "LABEL_ONLY_NO_PRIMARY_IN_CORPUS": 2}
     (qualify this in your own words, never copy this line's wording or any label: Title-level term matching only; absence of a match is not absence of evidence.)
+- [C25] For every drug-interaction class the official labels already state, the supplementary analysis asked where that statement can be traced to a retrievable source. Most, but not all, reach a primary publication.
+    VALUE: 9 interaction classes stated across 12 SPL products; 7 reach a primary publication in the corpus; 2 reach none (coumarin anticoagulant, gastric pH modulator)
+    (qualify this in your own words, never copy this line's wording or any label: MUST STATE THIS CAVEAT: the corpus is query-bounded, so a class with no located publication is a limit of this search, not evidence that no literature exists. These are counts of sources located; they are not a measure of risk, severity or hazard, and no combination was proposed, ranked or scored.)
+- [C26] The official labels themselves do not agree on which interactions to state. Coverage varies by product.
+    VALUE: per-product coverage ranges 2-7 of 9 classes; 0 of 12 products state all of them; only antihypertensive and MAO inhibitor appear in all 12; coumarin anticoagulant, anticonvulsant, tricyclic/SSRI and gastric pH modulator each appear in exactly 1 product label
+    (qualify this in your own words, never copy this line's wording or any label: This disagreement between source documents is reported as found and was not reconciled or averaged away.)
+- [C27] Label emphasis and literature traceability are not proportional: the strongest label statement has the thinnest located literature.
+    VALUE: MAO inhibitor is stated by all 12 products and sits in CONTRAINDICATIONS, yet 1 primary publication matched at title level; anticonvulsant is stated by 1 product and matched 37
+    (qualify this in your own words, never copy this line's wording or any label: Title-level matching within a query-bounded corpus. A label cites submission data and post-marketing reports that this literature search does not index, so the comparison is about this corpus only.)
 - [C15] FAERS was collected as aggregate counts only and never linked to genotype.
     VALUE: 58 aggregate rows
     (qualify this in your own words, never copy this line's wording or any label: Report counts are not incidence rates: no denominator, reporting bias, possible duplicate reports.)
+
+=== THE R04 SUPPLEMENT (post-hoc exploratory) ===
+A supplementary analysis traced where the interaction safety statements that official labels ALREADY make can be sourced. It is POST-HOC EXPLORATORY: it is not one of the six pre-declared hypotheses, it has no pre-declared threshold, and it must never be written as a confirmatory result or given a verdict word.
+Section 6 owns the RESULT: how many interaction classes the labels state, how many reach a primary publication, how unevenly the labels themselves cover those classes, and that label emphasis does not track literature traceability. Use claims C25, C26 and C27. Counts of sources located are NOT a risk, hazard or severity measure.
+What the supplement did NOT do, and what the report must not suggest it did: propose a drug combination, rank or score combinations by hazard, explore dose or administration conditions, or link adverse-event reports to genotype at patient level. R04 is recorded as an alternative analysis whose acceptance by the course instructor has NOT been confirmed; it is not recorded as satisfied.
 
 === PUBLICATIONS YOU MAY CITE IN THE TEXT ===
 Cite as (PMID nnnnnnnn) immediately after the sentence it supports. Cite 4-8 of these in this section.
@@ -45,12 +59,14 @@ Cite as (PMID nnnnnnnn) immediately after the sentence it supports. Cite 4-8 of 
 You may state ONLY what is listed for a PMID: its gene, its phenotype category, its stated significance, its ancestry and its year. Do NOT describe a study's design, sample size, effect size or conclusions - none of that is given here and inventing it is fabrication. Do not cite a PMID that is not on this list.
 
 === TABLES TO PLACE IN THIS SECTION ===
+- Put {{r04_evidence_summary}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Interaction classes the labels state, and where their evidence was located
 - Put {{table_pmid_schema_availability}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Which record types carry a PMID field at all
 - Put {{table_safety_evidence}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Label topics vs retrievable primary literature
 The assembler replaces each {{table_name}} marker with the real table and a numbered caption. Introduce each table in one sentence; do not retype its contents as prose, and do not write the marker inside a sentence.
 
 === FIGURES TO REFERENCE IN THE TEXT ===
 - Refer to it as [[fig_clinical_safety_evidence]] on its own line where it belongs. Caption: Label statements versus retrievable primary literature
+- Refer to it as [[r04_evidence_matrix]] on its own line where it belongs. Caption: Where evidence was located for each interaction class the labels already state
 Write the [[figure_name]] marker on its own line. The assembler replaces it with the actual image and caption.
 
 === ABSOLUTE RULES ===
@@ -65,7 +81,7 @@ Write the [[figure_name]] marker on its own line. The assembler replaces it with
    - do not state that R04 was satisfied
    - do not claim the report's reproducibility was verified unless it was actually regenerated
 4. Never claim anything was done that was not done.
-5. No prompt text, instructions, placeholders or TODOs in the output.
+5. No prompt text, instructions, placeholders or TODOs in the output. In particular, a sentence that directs a writer rather than informing a reader is an instruction. Never write a sentence that begins with or contains 'must not be described as', 'never write', 'do not write', 'never describe', 'should be written as', 'the report must', 'this section must', or 'do not present'. If a rule below tells you to avoid a wording, obey it silently: state the underlying fact and say nothing about the wording itself.
 6. Do not use the words 'proves', 'demonstrates conclusively', 'clinically significant', 'safe' or 'unsafe'.
 7. Verdict words are exactly: SUPPORTED, PARTIALLY_SUPPORTED, NOT_SUPPORTED, NOT_EVALUABLE.
 8. Do not write any sentence about this report's own generation, its sections, or whether the report itself was regenerated. Write about the STUDY, not about the document.
@@ -74,16 +90,17 @@ Write the [[figure_name]] marker on its own line. The assembler replaces it with
 11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
 12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
 13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
-14b. Distinctions found collapsed in the pre-submission audit. Each is a separate fact; never merge the two halves:
-   - BLOCKED (unreachable: ChEMBL, CTD, IUPHAR/BPS = 3) is NOT the same as NOT_COLLECTED (5 of 19). gnomAD and NCBI BioProject were reachable and were dropped by a scope decision. Never write 'three databases were not collected'.
+14b. FACTS that an earlier draft merged. Each line below is a pair of SEPARATE facts. State the facts in your own prose. These lines are instructions to you, not sentences for the report: a sentence that tells the reader what must or must not be written is an instruction and must never appear in the body.
+   - BLOCKED (unreachable: ChEMBL, CTD, IUPHAR/BPS = 3) is NOT the same as NOT_COLLECTED (5 of 19). gnomAD and NCBI BioProject were reachable and were dropped by a scope decision. The count of databases not collected is 5, of which 3 were blocked.
    - A record type with NO PMID field is NOT the same as a field left empty. Reactome/KEGG, STRING and openFDA FAERS have no PMID field; DailyMed HAS linked_pmid and it is empty in all 66 rows.
-   - An axis whose conflict rate rises ABOVE the base of 0.833 made disagreement worse. age_group (1.0) and cohort_size (0.933) increased it. After the gate removed ancestry, study_design alone reduced it. Never write that age_group reduced disagreement.
+   - An axis whose conflict rate rises ABOVE the base of 0.833 made disagreement worse. age_group (1.0) and cohort_size (0.933) increased it. After the gate removed ancestry, study_design alone reduced it. age_group at 1.0 is the axis that increased disagreement most.
    - The cohort median is 164.5, not 164 and not 165: 110 reported cohorts is an even count and the middle values are 164 and 165.
-   - H2's population is the 5 variant-ADVERSE-REACTION pairs (5/5 single-study, 100%). The all-category 41/45 covers 37 Efficacy pairs and is context only, never H2's metric. Say that H2 rests on five pairs.
-   - H1: this corpus holds only evidence levels 3 and 4, and the adverse-reaction side is 4 annotations. Equal top levels mean the test CANNOT separate the purposes; the 'less validated' half is UNRESOLVED. Do not present equal levels as a finding about quality.
-   - ClinPGx evidence levels: 1A is the STRONGEST tier and 4 the WEAKEST. This collection holds 47 annotations at level 3 and 3 at level 4. By purpose: Toxicity = 4 annotations, ALL at level 3, none at level 4. Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are on the EFFICACY side. Never write that the adverse-reaction side is at level 4.
-   - H4: p_adj and p_rep are REPORTING rates over abstracts. Never write that the associations were not replicated or not clinically validated; write that the abstracts mostly do not state it.
-   - H6: the pre-declared gate (fewer than 5 records on either side) does NOT fire; both sides exceed it. Call the verdict a post-hoc withdrawal of a circular test, not a gate being met.
+   - H2's population is the 5 variant-ADVERSE-REACTION pairs (5/5 single-study, 100%). The all-category 41/45 covers 37 Efficacy pairs and is context only; it is not H2's metric. H2 rests on five pairs.
+   - H1: this corpus holds only evidence levels 3 and 4, and the adverse-reaction side is 4 annotations. Equal top levels mean the test CANNOT separate the purposes; the 'less validated' half is UNRESOLVED rather than refuted, and equal levels are a limit of the test rather than a finding about evidence quality.
+   - ClinPGx evidence levels: 1A is the STRONGEST tier and 4 the WEAKEST. This collection holds 47 annotations at level 3 and 3 at level 4. By purpose: Toxicity = 4 annotations, ALL at level 3, none at level 4. Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. All three level-4 annotations are on the EFFICACY side, so the adverse-reaction side holds no level-4 annotation.
+   - H4: p_adj and p_rep are REPORTING rates over abstracts. What they show is that most abstracts do not state correction or replication, which is not the same as the associations having gone unreplicated or unvalidated.
+   - H6: the pre-declared gate (fewer than 5 records on either side) does NOT fire; both sides exceed it. The verdict is a post-hoc withdrawal of a circular test rather than a gate being met. An earlier draft recorded H6 as SUPPORTED using abs(difference), which discarded the direction the rule specifies; that verdict is withdrawn and H6 counts as no hypothesis passed.
+15. The report has a hard 20-page limit and is already near it. Say each thing ONCE, in the section that owns it. Do not restate the hypothesis list in the Abstract and again in the Conclusion; do not re-narrate which databases were collected outside section 2; do not repeat a safety limitation that section 9 already carries; do not describe execution mechanics that do not bear on a conclusion. Compression means removing repetition, never removing a number, a counterexample, a limitation, a source or a method.
 14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
 
 Write report/sections/06_section.md now.

@@ -1,29 +1,41 @@
 ## 6. Existing Clinical Safety Evidence
 
-### 6.1 Traceability of Citations Across Record Types
+This section reports two distinct clinical-evidence layers: the structure of the record types that carry adverse-event information, and the extent to which existing label statements can be traced to retrievable primary literature. Neither layer measures risk, severity, or hazard.
 
-The corpus carries curatable PMID fields across only a subset of its record types. Some classes have no PMID field at all, while one class has the field but leaves it empty in every row. The distinction matters because a zero publication-traceability rate has two different causes that should not be merged into one explanation.
+### 6.1 Publication-traceability by record type
 
-Three record classes lack a PMID field entirely: Reactome/KEGG pathway (21 rows), STRING interaction (260 rows), and openFDA FAERS aggregate (58 rows). For these, there was never a place in the record to record a citation. One class, the DailyMed label section, has the field present as linked_pmid but it is empty in all 66 rows. Absence of a field and an empty field are therefore not equivalent: an absent field means the source format supplied no slot for a citation, whereas an empty field means the source supplied a slot but no value.{{table_pmid_schema_availability}}
+Not every record type in the corpus carries a PubMed identifier field, and a zero traceability rate has two different causes that must not be merged. Three record types have no PMID field at all: Reactome/KEGG pathway (21 rows), STRING interaction (260 rows), and openFDA FAERS aggregate (58 rows). A fourth record type, DailyMed label section, has a linked_pmid field but it is empty in all 66 rows. Two record types do carry populated PMIDs: PubChem BioAssay with 158 of 274 rows and ClinPGx with 197 of 197 rows.
 
-Two record classes carry populated PMID values. PubChem BioAssay holds 158 populated PMIDs out of 274 rows. ClinPGx holds 197 populated PMIDs out of 197 rows. The remaining record types sit at one of the two zero-rate extremes described above.
+An absent field means there was never a place to record a citation; an empty field means the source supplied none. Only the first three classes make a 0% rate a property of the format. This distinction is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE.
 
-### 6.2 Label Coverage and Matching Primary Literature
+{{table_pmid_schema_availability}}
 
-The corpus includes label statements drawn from regulatory labeling and compares them against primary literature retrievable in the same corpus by title-level term matching. The outcome can be stated as three groups. Nine label topics have a DIRECT match to a primary publication present in the corpus. One topic has an INDIRECT relationship to literature in the corpus. Two topics are label-only, with no matching primary record present in the corpus.[[fig_clinical_safety_evidence]]
+### 6.2 Label topics versus retrievable primary literature
 
-Title-level term matching is the method used here. The absence of a match in this exercise is not the same as the absence of evidence; it means no publication in the corpus shared a title-level term with that label topic. The labels themselves are the source of the topic statements; the corpus does not add or remove them.
+Title-level term matching was used to compare label topics against the corpus. Of the matched topics, 9 were DIRECT, 1 was INDIRECT, and 2 were LABEL_ONLY_NO_PRIMARY_IN_CORPUS. Title-level matching is a coarse screen: a label topic may have supporting literature that does not share a title term with the matched query, so absence of a match is not absence of evidence.
 
-### 6.3 Records on Adverse Reaction Phenotypes
+{{table_safety_evidence}}
 
-Several adverse-reaction records appear in the corpus. They name specific genes, a phenotype category, and a stated significance, with ancestry information where it was reported and the publication year. One example names gene ABCB1 under the Toxicity category with significance stated as yes, ancestry unknown, and year 2013 (PMID 23771192). Another names gene CYP2D6 under Dosage;Toxicity with significance not stated, ancestry unknown, and year 2013 (PMID 23526481). A record on gene DRD1 appears under Toxicity with significance yes, ancestry European, and year 2013 (PMID 23952191), and the same PMID also carries a DRD1 record with significance no under the same category and ancestry (PMID 23952191). Another DRD1 Toxicity record with significance yes, European ancestry, and year 2013 also appears under PMID 23952191. A DRD2 Toxicity record lists significance not stated, unknown ancestry, and year 2017 (PMID 26810137). A DRD3 Toxicity record lists significance yes, ancestry not available, and year 2014 (PMID 23856854).
+[[fig_clinical_safety_evidence]]
 
-Where multiple annotations share one PMID and one gene, the stated significance can differ between them. This is the case for the DRD1 records under PMID 23952191.{{table_safety_evidence}}
+### 6.3 FAERS as aggregate counts
 
-### 6.4 Non-Significant Efficacy Records as Counterexamples
+FAERS was collected as aggregate counts only (58 rows) and was never linked to genotype. Report counts are not incidence rates: there is no denominator, reporting bias is expected, and duplicate reports are possible.
 
-Some publications in the corpus report a non-significant result. These are cited here as counterexamples. They concern the Efficacy category. Eight such records are listed for gene ADGRL3 across the years 2014, 2015, 2017, and 2018, each with significance no (PMID 25229170, PMID 25989180, PMID 28871191, PMID 29230023). Ten records concern gene ADRA2A under Efficacy with significance no, spanning 2007, 2011, 2013, and two in 2016 (PMID 17283289, PMID 21103886, PMID 23609393, PMID 27091191, PMID 27482244). One record concerns gene ALDH1L1 under Efficacy with significance no, year 2018 (PMID 29382897).
+### 6.4 Supplementary analysis of label interaction statements
 
-### 6.5 FAERS as Aggregate Counts Without Genotype Linkage
+A supplementary analysis traced where the interaction statements that official labels already make can be sourced. It is post-hoc exploratory: it is not one of the six pre-declared hypotheses, it has no pre-declared threshold, and it is not written as a confirmatory result or given a verdict word.
 
-The openFDA FAERS aggregate records were collected as aggregate counts only, and they are not linked to genotype in this corpus. The FAERS contribution is 58 aggregate rows. Report counts from FAERS are not incidence rates: they lack a denominator, are subject to reporting bias, and can include possible duplicate reports.
+The labels state 9 interaction classes across 12 SPL products. Of these, 7 reach a primary publication in the corpus; 2 reach none (coumarin anticoagulant, gastric pH modulator). The corpus is query-bounded, so a class with no located publication is a limit of this search, not evidence that no literature exists. These are counts of sources located; they are not a measure of risk, severity or hazard, and no combination was proposed, ranked or scored.
+
+{{r04_evidence_summary}}
+
+The official labels themselves do not agree on which interactions to state. Per-product coverage ranges from 2 to 7 of the 9 classes; none of the 12 products state all of them. Only antihypertensive and MAO inhibitor appear in all 12. Coumarin anticoagulant, anticonvulsant, tricyclic/SSRI and gastric pH modulator each appear in exactly 1 product label. This disagreement between source documents is reported as found and was not reconciled or averaged away.
+
+[[r04_evidence_matrix]]
+
+Label emphasis and literature traceability are not proportional. MAO inhibitor is stated by all 12 products and sits in CONTRAINDICATIONS, yet 1 primary publication matched at title level. By contrast, anticonvulsant is stated by 1 product and matched 37. Title-level matching is within a query-bounded corpus, and labels cite submission data and post-marketing reports that this literature search does not index, so this comparison is about this corpus only.
+
+Adverse-reaction pharmacogenomic findings in the corpus include gene-level toxicity associations drawn from several publications that this study located. (PMID 23771192) reported ABCB1 and adverse reactions of OROS-methylphenidate, with significance yes, ancestry unknown, in 2013. (PMID 23952191) reported DRD1 and toxicity, with significance yes and no, a European population, in 2013. (PMID 26810137) reported DRD2 and toxicity, with significance not stated, ancestry unknown, in 2017. (PMID 23856854) reported DRD3 and toxicity, with significance yes, ancestry NA, in 2014. (PMID 23526481) reported CYP2D6 in a Dosage;Toxicity category, with significance not stated, ancestry unknown, in 2013. A 2017 publication on DRD2 is also recorded in the corpus (PMID 26810137). Non-significant findings are also present in the corpus and are retained as counterexamples: (PMID 25229170) reported ADGRL3 with an efficacy phenotype and a no significance in 2014; (PMID 25989180) reported ADGRL3 with an efficacy phenotype and a no significance in 2015; (PMID 28871191) reported ADGRL3 with an efficacy phenotype and a no significance in 2017; (PMID 21103886) reported ADRA2A with an efficacy phenotype and a no significance in 2011; (PMID 23609393) reported ADRA2A with an efficacy phenotype and a no significance in 2013. This section presents only the facts that the verified evidence allows, favouring caution over interpretation under all circumstances, and it declines to draw any clinical conclusions from these scattered signals in any case.
+
+R04 is NOT recorded as satisfied. Its status is ALTERNATIVE_ANALYSIS_COMPLETED — INSTRUCTOR_APPROVAL_PENDING. The supplementary analysis located sources for statements that labels already make; it did not propose a drug combination, rank or score combinations by hazard, explore dose or administration conditions, or link adverse-event reports to genotype at patient level.

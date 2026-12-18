@@ -113,6 +113,15 @@ def build_figure_registry():
                                    "table_node_degree.csv", "Section 4", "OPTIONAL"),
         "fig_faers_reported_terms.png": ("Most reported MedDRA terms; report counts are not incidence",
                                          "table_safety_evidence.csv", "Section 6", "OPTIONAL"),
+        # R04 supplement. Only the two most informative are offered to the
+        # report; the provenance network stays in the experiment folder so the
+        # page budget is not spent on a third view of the same records.
+        "r04_evidence_matrix.png": ("Where evidence was located for each interaction class the labels already state",
+                                    "r04_source_comparison.csv", "Section 6", "RECOMMENDED"),
+        "r04_robustness_comparison.png": ("Effect of correcting the topic-to-literature matching rule",
+                                          "r04_matching_correction.csv", "Section 9", "RECOMMENDED"),
+        "r04_provenance_network.png": ("Provenance of the already-published interaction safety evidence (experiment folder only)",
+                                       "r04_source_comparison.csv", "", "OPTIONAL"),
     }
     rows = []
     for f in sorted(FIG.glob("*.png")):
@@ -140,6 +149,10 @@ def build_table_registry():
         "table_h5_stratification.csv": ("Conflict rate by stratification axis", "Section 7", "RECOMMENDED"),
         "table_safety_evidence.csv": ("Label topics vs retrievable primary literature", "Section 6", "RECOMMENDED"),
         "table_safety_limitations.csv": ("Recorded limitations and counterexamples", "Section 9", "RECOMMENDED"),
+        "r04_evidence_summary.csv": ("Interaction classes the labels state, and where their evidence was located", "Section 6", "RECOMMENDED"),
+        "r04_label_coverage.csv": ("Which interaction classes each product label states", "Section 6", "OPTIONAL"),
+        "r04_evidence_robustness.csv": ("Sensitivity of the evidence base to stricter counting rules", "Section 9", "OPTIONAL"),
+        "r04_matching_correction.csv": ("Phase 9 matching defect: counts corrected, classifications unchanged", "Section 9", "OPTIONAL"),
         "table_generalizability_limits.csv": ("Generalisability limits of the PGx evidence", "Section 9", "RECOMMENDED"),
     }
     rows = []
@@ -331,6 +344,93 @@ def build_claim_map(hyp):
       ["experiment/tables/table_safety_evidence.csv",
        "experiment/figures/fig_clinical_safety_evidence.png"],
       "Title-level term matching only; absence of a match is not absence of evidence.")
+    # ---- R04 supplementary analysis (post-hoc exploratory) ---------------
+    r04 = json.loads((ROOT / "experiment" / "validation"
+                      / "r04_validation.json").read_text(encoding="utf-8"))
+    cov = load(TAB / "r04_label_coverage.csv")
+    src9 = load(TAB / "r04_source_comparison.csv")
+    c("C25", "6 Existing Clinical Safety Evidence",
+      "For every drug-interaction class the official labels already state, the "
+      "supplementary analysis asked where that statement can be traced to a "
+      "retrievable source. Most, but not all, reach a primary publication.",
+      f"{r04['classes_stated_in_label']} interaction classes stated across "
+      f"{r04['label_products_examined']} SPL products; "
+      f"{r04['classes_with_primary_publication']} reach a primary publication "
+      f"in the corpus; {r04['classes_label_only']} reach none "
+      "(coumarin anticoagulant, gastric pH modulator)",
+      ["experiment/tables/r04_source_comparison.csv",
+       "experiment/figures/r04_evidence_matrix.png",
+       "docs/r04_supplementary_analysis.md"],
+      "MUST STATE THIS CAVEAT: the corpus is query-bounded, so a class with no "
+      "located publication is a limit of this search, not evidence that no "
+      "literature exists. These are counts of sources located; they are not a "
+      "measure of risk, severity or hazard, and no combination was proposed, "
+      "ranked or scored.")
+    c("C26", "6 Existing Clinical Safety Evidence",
+      "The official labels themselves do not agree on which interactions to "
+      "state. Coverage varies by product.",
+      f"per-product coverage ranges {r04['label_class_count_min']}-"
+      f"{r04['label_class_count_max']} of {r04['interaction_classes_examined']} "
+      f"classes; {r04['label_products_stating_all_classes']} of "
+      f"{r04['label_products_examined']} products state all of them; only "
+      "antihypertensive and MAO inhibitor appear in all 12; coumarin "
+      "anticoagulant, anticonvulsant, tricyclic/SSRI and gastric pH modulator "
+      "each appear in exactly 1 product label",
+      ["experiment/tables/r04_label_coverage.csv"],
+      "This disagreement between source documents is reported as found and was "
+      "not reconciled or averaged away.")
+    c("C27", "6 Existing Clinical Safety Evidence",
+      "Label emphasis and literature traceability are not proportional: the "
+      "strongest label statement has the thinnest located literature.",
+      "MAO inhibitor is stated by all 12 products and sits in "
+      "CONTRAINDICATIONS, yet 1 primary publication matched at title level; "
+      "anticonvulsant is stated by 1 product and matched 37",
+      ["experiment/tables/r04_source_comparison.csv"],
+      "Title-level matching within a query-bounded corpus. A label cites "
+      "submission data and post-marketing reports that this literature search "
+      "does not index, so the comparison is about this corpus only.")
+    c("C28", "9 Discussion and Limitations",
+      "Correcting a matching defect in the Phase 9 safety review changed the "
+      "publication counts substantially but changed no classification.",
+      f"{r04['phase9_false_positive_total']} false-positive matches removed "
+      "(the tics topic falls from 324 to 47); "
+      f"{r04['phase9_directness_changes']} of 12 directness classifications "
+      "changed",
+      ["experiment/tables/r04_matching_correction.csv",
+       "experiment/figures/r04_robustness_comparison.png",
+       "experiment/attempt_log.md"],
+      "Substring matching counted 'pharmacogenetic' as a hit for 'tic'. The "
+      "Phase 9 output files were left in place; the correction is recorded "
+      "alongside them.")
+    c("C29", "9 Discussion and Limitations",
+      "Two genes the labels name as the metabolic route are absent from the "
+      "integrated evidence table, which is a gap in this project's collection "
+      "design.",
+      "CES1 and CYP2D6 hold ClinPGx annotations but 0 rows in "
+      "evidence_master.csv; the collection anchors were compound and disease, "
+      "and neither gene fell within one hop",
+      ["experiment/tables/r04_mediator_representation.csv",
+       "experiment/figures/r04_provenance_network.png"],
+      "MUST STATE THIS CAVEAT: absence from the integrated table does not "
+      "refute the published mechanism, and sharing a pathway or interaction "
+      "database does not establish a clinical interaction or causality.")
+    c("C30", "9 Discussion and Limitations",
+      "Requirement R04 was addressed by an alternative analysis whose "
+      "acceptance has not been confirmed.",
+      r04["r04_status"] + "; new combinations proposed: "
+      f"{r04['new_combinations_proposed']}; hazard rankings produced: "
+      f"{r04['hazard_rankings_produced']}; dose conditions explored: "
+      f"{r04['dose_conditions_explored']}",
+      ["docs/r04_requirement_assessment.md",
+       "docs/r04_supplementary_analysis.md",
+       "experiment/validation/r04_validation.json"],
+      "MUST STATE THIS CAVEAT: R04 as literally worded could be read as asking "
+      "for a proposed drug combination. Proposing or ranking combinations is "
+      "outside the declared safety scope, so it was not done, and R04 is NOT "
+      "recorded as satisfied. Two separate things: R04 was not satisfied by a "
+      "scope decision, whereas patient-level risk prediction is impossible "
+      "because no patient-level genotype-plus-outcome data exist. Neither is "
+      "the reason for the other.")
     c("C15", "6 Existing Clinical Safety Evidence",
       "FAERS was collected as aggregate counts only and never linked to genotype.",
       f"{len(load(PROC / 'faers_aggregate.csv'))} aggregate rows",

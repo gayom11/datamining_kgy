@@ -36,18 +36,18 @@ CALL_TIMEOUT = 900
 
 SECTIONS = [
     (1, "Abstract and Introduction", "1 Abstract and Introduction", 1.2),
-    (2, "Database Collection", "2 Database Collection", 2.0),
+    (2, "Database Collection", "2 Database Collection", 1.6),
     (3, "Cross-Database Integration", "3 Cross-Database Integration", 1.5),
     (4, "Biological and Neurological Evidence",
      "4 Biological and Neurological Evidence", 1.5),
     (5, "Pharmacogenomic Evidence Analysis",
-     "5 Pharmacogenomic Evidence Analysis", 2.5),
+     "5 Pharmacogenomic Evidence Analysis", 2.2),
     (6, "Existing Clinical Safety Evidence",
-     "6 Existing Clinical Safety Evidence", 1.5),
+     "6 Existing Clinical Safety Evidence", 2.0),
     (7, "Psychiatric Relevance and Interindividual Variability",
-     "7 Psychiatric Relevance and Interindividual Variability", 2.0),
+     "7 Psychiatric Relevance and Interindividual Variability", 1.8),
     (8, "Attempts, Errors and Improvements",
-     "8 Attempts, Errors and Improvements", 1.0),
+     "8 Attempts, Errors and Improvements", 0.8),
     (9, "Discussion and Limitations", "9 Discussion and Limitations", 1.8),
     (10, "Conclusion", "10 Conclusion", 0.4),
     (11, "References", "11 References", 1.2),
@@ -92,9 +92,13 @@ def build_prompt(num, title, section_key, pages):
         "skill/evidence-report/SKILL.md first and follow it exactly.",
         "",
         f"SECTION {num}: {title}",
-        f"LENGTH: about {budget} words (this section is budgeted at {pages} "
-        f"pages). Write close to that length; a section far shorter than its "
-        f"budget loses required content.",
+        f"LENGTH: {budget} words, and a HARD CEILING of {int(budget*1.15)} "
+        f"words. The report has a 20-page limit that the whole set of "
+        f"sections has to fit inside, so going over your own budget takes "
+        f"pages from another section. Count your words before you write the "
+        f"file and cut repetition until you are under the ceiling. A section "
+        f"far SHORTER than its budget loses required content, so aim at the "
+        f"budget, not below it.",
         "LANGUAGE: English. Plain declarative prose. No clinical recommendations.",
         "",
         "WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:",
@@ -127,6 +131,38 @@ def build_prompt(num, title, section_key, pages):
             "metric values and NO per-hypothesis walkthrough. Writing the same "
             "six verdicts out in all three places is the single biggest source "
             "of wasted pages in this report; do not do it in your section.")
+    if num in (6, 9):
+        lines.append("")
+        lines.append("=== THE R04 SUPPLEMENT (post-hoc exploratory) ===")
+        lines.append(
+            "A supplementary analysis traced where the interaction safety "
+            "statements that official labels ALREADY make can be sourced. It "
+            "is POST-HOC EXPLORATORY: it is not one of the six pre-declared "
+            "hypotheses, it has no pre-declared threshold, and it must never "
+            "be written as a confirmatory result or given a verdict word.")
+        if num == 6:
+            lines.append(
+                "Section 6 owns the RESULT: how many interaction classes the "
+                "labels state, how many reach a primary publication, how "
+                "unevenly the labels themselves cover those classes, and that "
+                "label emphasis does not track literature traceability. Use "
+                "claims C25, C26 and C27. Counts of sources located are NOT a "
+                "risk, hazard or severity measure.")
+        else:
+            lines.append(
+                "Section 9 owns the CONSEQUENCES: the Phase 9 matching "
+                "correction (counts changed, no classification changed), the "
+                "two mediating genes missing from the integrated table, and "
+                "the status of requirement R04 itself. Use claims C28, C29 "
+                "and C30. Do not restate section 6's per-class counts.")
+        lines.append(
+            "What the supplement did NOT do, and what the report must not "
+            "suggest it did: propose a drug combination, rank or score "
+            "combinations by hazard, explore dose or administration "
+            "conditions, or link adverse-event reports to genotype at patient "
+            "level. R04 is recorded as an alternative analysis whose "
+            "acceptance by the course instructor has NOT been confirmed; it "
+            "is not recorded as satisfied.")
     if num in (9, 10):
         from collections import Counter as _C
         tally = _C(h["verdict"] for h in hyp)
@@ -270,7 +306,14 @@ def build_prompt(num, title, section_key, pages):
         lines.append(f"   - {f}")
     lines += [
         "4. Never claim anything was done that was not done.",
-        "5. No prompt text, instructions, placeholders or TODOs in the output.",
+        "5. No prompt text, instructions, placeholders or TODOs in the "
+        "output. In particular, a sentence that directs a writer rather than "
+        "informing a reader is an instruction. Never write a sentence that "
+        "begins with or contains 'must not be described as', 'never write', "
+        "'do not write', 'never describe', 'should be written as', 'the "
+        "report must', 'this section must', or 'do not present'. If a rule "
+        "below tells you to avoid a wording, obey it silently: state the "
+        "underlying fact and say nothing about the wording itself.",
         "6. Do not use the words 'proves', 'demonstrates conclusively', "
         "'clinically significant', 'safe' or 'unsafe'.",
         "7. Verdict words are exactly: SUPPORTED, PARTIALLY_SUPPORTED, "
@@ -292,41 +335,57 @@ def build_prompt(num, title, section_key, pages):
         "13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. "
         "Those identifiers are internal bookkeeping and must not appear in the "
         "report.",
-        "14b. Distinctions found collapsed in the pre-submission audit. Each "
-        "is a separate fact; never merge the two halves:",
+        "14b. FACTS that an earlier draft merged. Each line below is a pair of "
+        "SEPARATE facts. State the facts in your own prose. These lines are "
+        "instructions to you, not sentences for the report: a sentence that "
+        "tells the reader what must or must not be written is an instruction "
+        "and must never appear in the body.",
         "   - BLOCKED (unreachable: ChEMBL, CTD, IUPHAR/BPS = 3) is NOT the "
         "same as NOT_COLLECTED (5 of 19). gnomAD and NCBI BioProject were "
-        "reachable and were dropped by a scope decision. Never write 'three "
-        "databases were not collected'.",
+        "reachable and were dropped by a scope decision. The count of databases "
+        "not collected is 5, of which 3 were blocked.",
         "   - A record type with NO PMID field is NOT the same as a field left "
         "empty. Reactome/KEGG, STRING and openFDA FAERS have no PMID field; "
         "DailyMed HAS linked_pmid and it is empty in all 66 rows.",
         "   - An axis whose conflict rate rises ABOVE the base of 0.833 made "
         "disagreement worse. age_group (1.0) and cohort_size (0.933) increased "
         "it. After the gate removed ancestry, study_design alone reduced it. "
-        "Never write that age_group reduced disagreement.",
+        "age_group at 1.0 is the axis that increased disagreement most.",
         "   - The cohort median is 164.5, not 164 and not 165: 110 reported "
         "cohorts is an even count and the middle values are 164 and 165.",
         "   - H2's population is the 5 variant-ADVERSE-REACTION pairs "
         "(5/5 single-study, 100%). The all-category 41/45 covers 37 Efficacy "
-        "pairs and is context only, never H2's metric. Say that H2 rests on "
-        "five pairs.",
+        "pairs and is context only; it is not H2's metric. H2 rests on five "
+        "pairs.",
         "   - H1: this corpus holds only evidence levels 3 and 4, and the "
         "adverse-reaction side is 4 annotations. Equal top levels mean the "
         "test CANNOT separate the purposes; the 'less validated' half is "
-        "UNRESOLVED. Do not present equal levels as a finding about quality.",
+        "UNRESOLVED rather than refuted, and equal levels are a limit of the "
+        "test rather than a finding about evidence quality.",
         "   - ClinPGx evidence levels: 1A is the STRONGEST tier and 4 the "
         "WEAKEST. This collection holds 47 annotations at level 3 and 3 at "
         "level 4. By purpose: Toxicity = 4 annotations, ALL at level 3, none "
         "at level 4. Efficacy = 43 annotations, 40 at level 3 and 3 at level "
-        "4. The three level-4 annotations are on the EFFICACY side. Never "
-        "write that the adverse-reaction side is at level 4.",
-        "   - H4: p_adj and p_rep are REPORTING rates over abstracts. Never "
-        "write that the associations were not replicated or not clinically "
-        "validated; write that the abstracts mostly do not state it.",
+        "4. All three level-4 annotations are on the EFFICACY side, so the "
+        "adverse-reaction side holds no level-4 annotation.",
+        "   - H4: p_adj and p_rep are REPORTING rates over abstracts. What they "
+        "show is that most abstracts do not state correction or "
+        "replication, which is not the same as the associations having gone "
+        "unreplicated or unvalidated.",
         "   - H6: the pre-declared gate (fewer than 5 records on either side) "
-        "does NOT fire; both sides exceed it. Call the verdict a post-hoc "
-        "withdrawal of a circular test, not a gate being met.",
+        "does NOT fire; both sides exceed it. The verdict is a post-hoc "
+        "withdrawal of a circular test rather than a gate being met. An "
+        "earlier draft recorded H6 as SUPPORTED using abs(difference), "
+        "which discarded the direction the rule specifies; that verdict is "
+        "withdrawn and H6 counts as no hypothesis passed.",
+        "15. The report has a hard 20-page limit and is already near it. Say "
+        "each thing ONCE, in the section that owns it. Do not restate the "
+        "hypothesis list in the Abstract and again in the Conclusion; do not "
+        "re-narrate which databases were collected outside section 2; do not "
+        "repeat a safety limitation that section 9 already carries; do not "
+        "describe execution mechanics that do not bear on a conclusion. "
+        "Compression means removing repetition, never removing a number, a "
+        "counterexample, a limitation, a source or a method.",
         "14. A [[figure]] or {{table}} marker goes on its OWN line, with a "
         "blank line before it. The sentence that introduces it must be a "
         "complete sentence that ends in a full stop - never end a sentence "
@@ -469,8 +528,12 @@ def assemble():
     for num, _t, _k, _p in SECTIONS:
         f = SEC / f"{num:02d}_section.md"
         if f.exists():
-            for key in re.findall(r"\[\[([A-Za-z0-9_]+)\]\]",
-                                  f.read_text(encoding="utf-8")):
+            # Both bracket styles: a figure asked for with table braces still
+            # names a .png, and routing it by the file that exists keeps it in
+            # the report instead of dropping it unannounced.
+            txt = f.read_text(encoding="utf-8")
+            for key in (re.findall(r"\[\[([A-Za-z0-9_]+)\]\]", txt)
+                        + re.findall(r"\{\{([A-Za-z0-9_]+)\}\}", txt)):
                 if key not in order and (FIG / f"{key}.png").exists():
                     order.append(key)
     numbering = {k: i + 1 for i, k in enumerate(order)}
@@ -488,6 +551,13 @@ def assemble():
                 if key not in torder and key in tabmeta:
                     torder.append(key)
     tnumbering = {k: i + 1 for i, k in enumerate(torder)}
+    # Every key any section asked for, so a marker that matched nothing is
+    # reported instead of disappearing.
+    all_marker_keys = set()
+    for f in sorted(SEC.glob("*_section.md")):
+        _t = f.read_text(encoding="utf-8")
+        all_marker_keys |= set(re.findall(r"\{\{([A-Za-z0-9_]+)\}\}", _t))
+        all_marker_keys |= set(re.findall(r"\[\[([A-Za-z0-9_]+)\]\]", _t))
     tplaced = set()
     n_tab = 0
     # 12 silently dropped one of the 13 databases from the coverage table and
@@ -503,6 +573,27 @@ def assemble():
     # table, which is the one table a reader checks first. Word wraps the
     # cell, so the only cost of a higher limit is height.
     CELL_CHARS = 320
+    # The report body is English (AGENTS.md). db_name carries a Korean gloss
+    # in the stored data; the data keeps it for provenance, the rendered
+    # table shows the English name. Rendering-time only: no CSV is rewritten.
+    EN_TERMS = {
+        "ClinPGx (PharmGKB 계열 약물유전체 지식베이스)":
+            "ClinPGx (PharmGKB-lineage pharmacogenomics knowledge base)",
+    }
+
+    def _en(s):
+        for k, v in EN_TERMS.items():
+            s = s.replace(k, v)
+        return s
+
+    misrouted = []
+    # Figures that stay in experiment/figures/ and are NOT embedded. The
+    # report has a hard 20-page limit; R03 is a third view of records that
+    # Figure R01 and the body's own numbers already carry, so it is the one
+    # that gives way. Declared here so the omission is visible in the build
+    # log rather than being a marker that silently matched nothing.
+    EXPERIMENT_ONLY = {"r04_robustness_comparison"}
+    held_back = []
 
     def emit_table(key):
         nonlocal n_tab
@@ -550,7 +641,7 @@ def assemble():
         for r in body:
             cells = tb.add_row().cells
             for i, v in enumerate(r[:len(head)]):
-                cells[i].text = _clip(str(v), CELL_CHARS)
+                cells[i].text = _clip(_en(str(v)), CELL_CHARS)
                 for pr in cells[i].paragraphs:
                     pr.paragraph_format.space_after = Pt(0)
                     for rn in pr.runs:
@@ -564,6 +655,10 @@ def assemble():
 
     def emit_figure(key):
         nonlocal n_fig
+        if key in EXPERIMENT_ONLY:
+            if key not in held_back:
+                held_back.append(key)
+            return
         if key in placed or key not in numbering:
             return
         placed.add(key)
@@ -643,7 +738,16 @@ def assemble():
                     s = stem
             tkeys = re.findall(r"\{\{([A-Za-z0-9_]+)\}\}", s)
             if re.fullmatch(r"\s*\{\{[A-Za-z0-9_]+\}\}\s*", s):
-                emit_table(tkeys[0])
+                # A figure named with table braces used to vanish without a
+                # word: {{r04_robustness_comparison}} is a .png, matched no
+                # table, and the marker was dropped. Route it by what the key
+                # actually names rather than by the brackets around it.
+                k = tkeys[0]
+                if k not in tnumbering and k in numbering:
+                    misrouted.append(k)
+                    emit_figure(k)
+                else:
+                    emit_table(k)
                 continue
             if tkeys:
                 s = re.sub(r"\{\{([A-Za-z0-9_]+)\}\}",
@@ -686,14 +790,37 @@ def assemble():
             for k in tkeys:
                 emit_table(k)
             for tk, fk in trailing:
+                # Route by what the key actually names. A figure written with
+                # table braces reached emit_table only, which returned on the
+                # missing table and dropped the image without a word.
                 if tk:
-                    emit_table(tk)
+                    if tk not in tnumbering and tk in numbering:
+                        misrouted.append(tk)
+                        emit_figure(tk)
+                    else:
+                        emit_table(tk)
                 if fk:
-                    emit_figure(fk)
+                    if fk not in numbering and fk in tnumbering:
+                        misrouted.append(fk)
+                        emit_table(fk)
+                    else:
+                        emit_figure(fk)
     out = ROOT / "report" / "report.docx"
     doc.save(out)
     print(f"\n  -> report/report.docx  ({out.stat().st_size:,} bytes, "
           f"{n_fig} figures and {n_tab} tables embedded)")
+    if held_back:
+        print(f"  note: {len(held_back)} figure(s) kept in experiment/figures/ "
+              f"only, to stay inside the 20-page limit: "
+              f"{', '.join(held_back)}")
+    if misrouted:
+        print(f"  note: {len(misrouted)} figure marker(s) written with table "
+              f"braces were routed as figures: {', '.join(misrouted)}")
+    unresolved = sorted(all_marker_keys - tplaced - placed
+                        - EXPERIMENT_ONLY)
+    if unresolved:
+        print(f"  WARNING: {len(unresolved)} marker(s) named nothing that "
+              f"exists and were dropped: {', '.join(unresolved)}")
     return out, n_fig
 
 

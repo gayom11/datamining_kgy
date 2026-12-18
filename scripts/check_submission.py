@@ -35,6 +35,15 @@ REQUIRED = [
     "docs/validation_report.md", "docs/final_scientific_audit.md",
     "docs/feasibility_report.md", "docs/decision_log.md",
     "docs/requirements_traceability.csv", "tests/test_evidence_integrity.py",
+    # R04 supplementary analysis (alternative analysis, approval pending)
+    "docs/r04_supplementary_analysis.md", "docs/r04_requirement_assessment.md",
+    "experiment/analysis/r04_safety_evidence_analysis.py",
+    "experiment/validation/r04_validation.json",
+    "experiment/tables/r04_source_comparison.csv",
+    "experiment/tables/r04_label_coverage.csv",
+    "experiment/tables/r04_evidence_summary.csv",
+    "experiment/figures/r04_evidence_matrix.png",
+    "tests/test_r04_evidence.py",
 ]
 
 

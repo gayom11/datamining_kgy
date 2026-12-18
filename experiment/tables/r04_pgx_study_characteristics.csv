@@ -1,0 +1,6 @@
+phenotype_category,annotations,unique_pmids,unique_genes,cohort_size_reported,cohort_size_missing,cohort_size_median,ancestry_reported,ancestry_missing,significant_yes,significant_no,significance_unstated,note
+Dosage;Metabolism/PK,1,1,1,1,0,90,1,0,1,0,0,"counts are annotation rows, not independent studies; one paper can contribute several rows"
+Dosage;Toxicity,1,1,1,1,0,1,1,0,0,0,1,"counts are annotation rows, not independent studies; one paper can contribute several rows"
+Efficacy,101,34,37,100,1,172.0,50,51,23,63,15,"counts are annotation rows, not independent studies; one paper can contribute several rows"
+Metabolism/PK,2,2,2,2,0,11.5,2,0,1,0,1,"counts are annotation rows, not independent studies; one paper can contribute several rows"
+Toxicity,6,4,4,6,0,90.0,5,1,4,1,1,"counts are annotation rows, not independent studies; one paper can contribute several rows"

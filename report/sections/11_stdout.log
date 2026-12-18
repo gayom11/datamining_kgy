@@ -1,53 +1,9 @@
-The section covers the lead-in sentence (~50 words) plus the 34 numbered references (~864 words total). The references section is budgeted at 1.0 pages; with this structure the content is proportionate to that budget. 
-
-Note: The reference list itself necessarily dominates the word count given the requirement to cite exactly 34 references with full title, journal, year, PMID, and DOI on each numbered line. The lead-in sentence is the only non-reference prose in this section per the instructions.
+신고
 
 --- STDERR ---
 [0m
 > build · solar-pro4
 [0m
-[0m→ [0mRead skill/evidence-report/SKILL.md
-[0m
-[0m$ [0mls report/sections/ 2>/dev/null || echo "Directory does not exist"
-01_prompt.txt
-01_section.md
-01_stdout.log
-02_prompt.txt
-02_section.md
-02_stdout.log
-03_prompt.txt
-03_section.md
-03_stdout.log
-04_prompt.txt
-04_section.md
-04_stdout.log
-05_prompt.txt
-05_section.md
-05_stdout.log
-06_prompt.txt
-06_section.md
-06_stdout.log
-07_prompt.txt
-07_section.md
-07_stdout.log
-08_prompt.txt
-08_section.md
-08_stdout.log
-09_prompt.txt
-09_section.md
-09_stdout.log
-10_prompt.txt
-10_section.md
-10_stdout.log
-11_prompt.txt
-11_section.md
-11_stdout.log
-[0m
-[0m→ [0mRead report/sections/11_section.md
-[0m
 [0m← [0mWrite report/sections/11_section.md
 Wrote file successfully.
-[0m
-[0m$ [0mwc -w report/sections/11_section.md
-914 report/sections/11_section.md
 [0m

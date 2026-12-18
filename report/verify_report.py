@@ -334,6 +334,49 @@ def main():
     chk("R28", "table headers repeat across page breaks", len(_doc.tables),
         hdr, hdr == len(_doc.tables))
 
+    # R29: a sentence that directs a writer is prompt text, not report prose.
+    # The pre-submission draft shipped "Age_group must not be described as
+    # reducing disagreement" in section 9 - a generation rule copied verbatim
+    # into the body. Phrasing-level check, because the leak is a phrasing.
+    leak_pat = re.compile(
+        r"(must not be (?:described|written|presented)"
+        r"|never write|do not write|never describe|do not describe"
+        r"|should be written as|do not present|this section must"
+        r"|the report must|write that the)", re.I)
+    leaks = []
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        if leak_pat.search(sent):
+            leaks.append(sent.strip()[:90])
+    chk("R29", "no generation instruction leaked into the body", 0, len(leaks),
+        not leaks, "; ".join(leaks[:3]))
+
+    # R30: the PMID-field distinction must be stated one way throughout.
+    # Three classes have NO field; DailyMed HAS linked_pmid, empty in 66 rows.
+    # Only the CLAUSE attached to the claim counts. "Reactome, STRING and
+    # FAERS have no PMID field; DailyMed does have linked_pmid" is correct
+    # prose and must not be flagged, so the scan stops at the clause break.
+    wrong = []
+    low_all = text.lower()
+    for m in re.finditer(r"(?:no pmid field|carry no pmid|lack a pmid field)",
+                         low_all):
+        after = low_all[m.end():m.end() + 200]
+        after = re.split(r"[;.]", after)[0]
+        before = low_all[max(0, m.start() - 200):m.start()]
+        before = re.split(r"[;.]", before)[-1]
+        if "dailymed" in after or "dailymed" in before:
+            wrong.append(text[max(0, m.start() - 70):m.end() + 90]
+                         .replace("\n", " ").strip())
+    chk("R30", "DailyMed is never listed as lacking a PMID field", 0,
+        len(wrong), not wrong, "; ".join(wrong[:2]))
+
+    # R31: the R04 supplement must be reported with its approval still pending.
+    r04 = [s_ for s_ in re.split(r"(?<=[.!?])\s+", text) if "R04" in s_]
+    r04_ok = any("pending" in s_.lower() or "not been confirmed" in s_.lower()
+                 or "approval" in s_.lower() for s_ in r04) if r04 else False
+    chk("R31", "R04 is reported as awaiting instructor confirmation",
+        "stated", "stated" if r04_ok else "absent", r04_ok,
+        f"{len(r04)} sentence(s) mention R04")
+
     # 11. output -------------------------------------------------------------
     out = ROOT / "experiment" / "validation" / "report_verification.csv"
     with out.open("w", newline="", encoding="utf-8") as f:

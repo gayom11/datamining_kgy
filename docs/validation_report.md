@@ -1,5 +1,21 @@
 # Validation Report — Phase 13
 
+> ## ⚠ 이 문서의 H2·H3·H6 기록은 이후 갱신·철회되었다
+>
+> 아래 본문은 **Phase 13 시점의 기록**이며 H6을 SUPPORTED로 적는다.
+> 이 판정은 사전 선언 규칙이 요구한 **방향성을 `abs()`로 버린** 계산에
+> 근거한 것으로, 이후 감사에서 **철회**되었다.
+>
+> **현재 확정 판정은 H6 = `NOT_EVALUABLE`이며, 통과 가설로 계산하지 않는다.**
+> H3도 `SUPPORTED` → **`PARTIALLY_SUPPORTED`**로 하향되었다(4.117은 ClinPGx
+> 내부의 레코드/논문 비이며 DB 간 중복률이 아니다).
+> H2는 판정은 `SUPPORTED`로 유지되나 **모집단이 45쌍 → 5쌍**으로 좁혀졌다
+> (이상반응 쌍만 해당, 5/5 = 100%).
+> 근거: `experiment/tables/table_hypothesis_verdicts.csv`,
+> `docs/final_scientific_audit.md`.
+> 아래 기록은 판정 변경의 경위를 남기기 위해 수정하지 않고 보존한다.
+
+
 실행일: 2026-12-18
 스크립트: `experiment/analysis/phase13_validate.py`, `tests/test_evidence_integrity.py`
 결과: `experiment/validation/validation_checks.csv`, `experiment/tables/table_hypothesis_verdicts.csv`
@@ -68,11 +84,11 @@
 | 가설 | 판정 | 실측값 |
 |---|---|---|
 | H1 | **PARTIALLY_SUPPORTED** | N_ae/N_eff = 5/34 = 0.147 (<0.5 충족) 이나 근거등급 L_ae=3 = L_eff=3 (더 낮음 조건 **미충족**) |
-| H2 | **SUPPORTED** | 45쌍 중 41쌍(91.1%)이 단일 논문 기반 (≥70%) |
-| H3 | **SUPPORTED** | R_dup = 247/60 = **4.117** (>1.2) |
+| H2 | **SUPPORTED** (모집단 정정) | 당시 기록: 45쌍 중 41쌍(91.1%). 현재 모집단은 **이상반응 쌍 5건, 5/5 = 100%**. 41/45는 Efficacy 37쌍을 포함한 맥락 수치일 뿐 H2의 지표가 아니다 |
+| H3 | ~~SUPPORTED~~ → **PARTIALLY_SUPPORTED** (하향) | 4.117은 **ClinPGx 내부**의 레코드/논문 비다. ClinPGx와 PubChem BioAssay 간 공유 PMID는 **0건**이므로 DB 간 중복률은 확인되지 않았다 |
 | H4 | **SUPPORTED** | p_rep=0.000, p_adj=0.150 (둘 다 <0.5), 판정 가능 초록 20건 |
 | H5 | **SUPPORTED** | 기준 불일치율 0.833 → study_design 0.667로 감소 |
-| H6 | **SUPPORTED** | 논문 추적가능 비율 기전 28.5% vs 임상안전성 0.0%, 차이 28.5%p (≥20%p) |
+| H6 | ~~SUPPORTED~~ → **NOT_EVALUABLE** (철회됨) | 당시 기록: 기전 28.5% vs 임상안전성 0.0%, 차이 28.5%p. 그러나 사전 규칙은 **기전이 더 낮을 것**을 요구했고 실제 부호는 반대(-28.5%p)였다. `abs()`가 이 방향을 버렸다 |
 
 ### 3.1. H1을 SUPPORTED로 올리지 않은 이유
 
@@ -109,7 +125,7 @@ SUPPORTED가 되었다.
 | FAERS 집계 | 58 | 0.0% |
 | 약물유전체 주석 (ClinPGx) | 197 | **100.0%** |
 
-H6은 "차이가 존재한다"는 방향 무관 가설이므로 SUPPORTED이지만,
+**(철회된 당시 서술)** H6은 "차이가 존재한다"는 방향 무관 가설이므로 SUPPORTED이지만,
 **차이의 방향은 직관과 반대**다. 기전 근거(28.5%)가 임상 안전성 근거(0.0%)보다
 오히려 더 추적 가능했다. 라벨과 FAERS 레코드는 레코드 수준에서 원저 PMID를
 전혀 보유하지 않기 때문이다. 이는 "라벨에 근거가 없다"는 뜻이 **아니라**,

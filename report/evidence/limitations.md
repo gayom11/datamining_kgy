@@ -20,7 +20,7 @@
 
 | Limitation | Evidence | Consequence |
 |---|---|---|
-| **Four of six evidence classes carry no PMID field in their source schema** (Reactome/KEGG, STRING, DailyMed, FAERS) | `experiment/tables/table_pmid_schema_availability.csv` | A 0% publication-traceability rate for these classes measures record format, **not** absence of literature support. Labels are summaries of evidence and do not carry primary citations in the record. |
+| **Three of six evidence classes carry no PMID field at all** (Reactome/KEGG, STRING, FAERS); **a fourth, DailyMed, has `linked_pmid` but it is empty in all 66 rows** | `experiment/tables/table_pmid_schema_availability.csv` | A 0% publication-traceability rate measures record format for the first three, where there was never a slot for a citation. DailyMed is different: the slot exists and the source supplied no value. Neither case is absence of literature support; labels summarise evidence and do not carry primary citations in the record. |
 | **Cross-database publication sharing was not observed** (0 PMIDs shared between ClinPGx and PubChem BioAssay) | `experiment/tables/table_cross_database_sharing.csv` | The 4.117 figure is **records per unique publication within ClinPGx**, not a verified cross-database duplication rate. |
 | **Cohort identity is inferred, not confirmed** | `experiment/tables/table_cohort_independence.csv` | `cohort_key` is a signature built from description + ancestry + reported n. Two reuse candidates were found; neither is asserted as the same cohort. |
 | **Track A gene set is small (12) relative to Track B (345)** | `data/integrated/_phase6_counts.json` | The low Jaccard overlap (0.0085) is partly a consequence of this asymmetry, not purely a biological finding. |

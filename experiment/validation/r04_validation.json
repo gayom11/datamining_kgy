@@ -1,0 +1,42 @@
+{
+  "analysis": "r04_safety_evidence_analysis",
+  "requirement": "R04",
+  "r04_status": "ALTERNATIVE_ANALYSIS_COMPLETED - INSTRUCTOR_APPROVAL_PENDING",
+  "r04_note": "Proposing or ranking drug combinations is outside the declared safety scope, so it was not done. What was done is a provenance audit of interaction safety statements that official labelling already makes.",
+  "analysis_type": "post-hoc exploratory; not a pre-declared hypothesis",
+  "interaction_classes_examined": 9,
+  "classes_stated_in_label": 9,
+  "classes_with_primary_publication": 7,
+  "classes_label_only": 2,
+  "phase9_false_positive_total": 283,
+  "phase9_directness_changes": 0,
+  "mediators_absent_from_integrated_table": [
+    "CES1",
+    "CYP2D6"
+  ],
+  "hypothesis_verdicts_modified": false,
+  "new_combinations_proposed": 0,
+  "hazard_rankings_produced": 0,
+  "dose_conditions_explored": 0,
+  "patient_level_linkage_performed": false,
+  "label_products_examined": 12,
+  "label_products_stating_all_classes": 0,
+  "label_class_count_min": 2,
+  "label_class_count_max": 7,
+  "robustness_scenarios": 7,
+  "pgx_categories": 5,
+  "tables": [
+    "r04_source_comparison.csv",
+    "r04_label_coverage.csv",
+    "r04_mediator_representation.csv",
+    "r04_pgx_study_characteristics.csv",
+    "r04_matching_correction.csv",
+    "r04_evidence_robustness.csv",
+    "r04_evidence_summary.csv"
+  ],
+  "figures": [
+    "r04_evidence_matrix.png",
+    "r04_provenance_network.png",
+    "r04_robustness_comparison.png"
+  ]
+}

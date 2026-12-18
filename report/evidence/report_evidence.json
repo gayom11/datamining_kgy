@@ -24,8 +24,8 @@
   ],
   "processed_rows": 5667,
   "evidence_master_rows": 3886,
-  "figures": 14,
-  "tables": 27,
+  "figures": 17,
+  "tables": 34,
   "references": 1046
  },
  "integration": {
@@ -179,7 +179,7 @@
   "passed": 21,
   "failed": 0,
   "informational": 1,
-  "figures": 14,
+  "figures": 17,
   "verdicts": {
    "H1": "PARTIALLY_SUPPORTED",
    "H2": "SUPPORTED",
@@ -365,6 +365,54 @@
    "caveat": "Title-level term matching only; absence of a match is not absence of evidence."
   },
   {
+   "claim_id": "C25",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "For every drug-interaction class the official labels already state, the supplementary analysis asked where that statement can be traced to a retrievable source. Most, but not all, reach a primary publication.",
+   "value": "9 interaction classes stated across 12 SPL products; 7 reach a primary publication in the corpus; 2 reach none (coumarin anticoagulant, gastric pH modulator)",
+   "evidence_files": "experiment/tables/r04_source_comparison.csv;experiment/figures/r04_evidence_matrix.png;docs/r04_supplementary_analysis.md",
+   "caveat": "MUST STATE THIS CAVEAT: the corpus is query-bounded, so a class with no located publication is a limit of this search, not evidence that no literature exists. These are counts of sources located; they are not a measure of risk, severity or hazard, and no combination was proposed, ranked or scored."
+  },
+  {
+   "claim_id": "C26",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "The official labels themselves do not agree on which interactions to state. Coverage varies by product.",
+   "value": "per-product coverage ranges 2-7 of 9 classes; 0 of 12 products state all of them; only antihypertensive and MAO inhibitor appear in all 12; coumarin anticoagulant, anticonvulsant, tricyclic/SSRI and gastric pH modulator each appear in exactly 1 product label",
+   "evidence_files": "experiment/tables/r04_label_coverage.csv",
+   "caveat": "This disagreement between source documents is reported as found and was not reconciled or averaged away."
+  },
+  {
+   "claim_id": "C27",
+   "section": "6 Existing Clinical Safety Evidence",
+   "claim": "Label emphasis and literature traceability are not proportional: the strongest label statement has the thinnest located literature.",
+   "value": "MAO inhibitor is stated by all 12 products and sits in CONTRAINDICATIONS, yet 1 primary publication matched at title level; anticonvulsant is stated by 1 product and matched 37",
+   "evidence_files": "experiment/tables/r04_source_comparison.csv",
+   "caveat": "Title-level matching within a query-bounded corpus. A label cites submission data and post-marketing reports that this literature search does not index, so the comparison is about this corpus only."
+  },
+  {
+   "claim_id": "C28",
+   "section": "9 Discussion and Limitations",
+   "claim": "Correcting a matching defect in the Phase 9 safety review changed the publication counts substantially but changed no classification.",
+   "value": "283 false-positive matches removed (the tics topic falls from 324 to 47); 0 of 12 directness classifications changed",
+   "evidence_files": "experiment/tables/r04_matching_correction.csv;experiment/figures/r04_robustness_comparison.png;experiment/attempt_log.md",
+   "caveat": "Substring matching counted 'pharmacogenetic' as a hit for 'tic'. The Phase 9 output files were left in place; the correction is recorded alongside them."
+  },
+  {
+   "claim_id": "C29",
+   "section": "9 Discussion and Limitations",
+   "claim": "Two genes the labels name as the metabolic route are absent from the integrated evidence table, which is a gap in this project's collection design.",
+   "value": "CES1 and CYP2D6 hold ClinPGx annotations but 0 rows in evidence_master.csv; the collection anchors were compound and disease, and neither gene fell within one hop",
+   "evidence_files": "experiment/tables/r04_mediator_representation.csv;experiment/figures/r04_provenance_network.png",
+   "caveat": "MUST STATE THIS CAVEAT: absence from the integrated table does not refute the published mechanism, and sharing a pathway or interaction database does not establish a clinical interaction or causality."
+  },
+  {
+   "claim_id": "C30",
+   "section": "9 Discussion and Limitations",
+   "claim": "Requirement R04 was addressed by an alternative analysis whose acceptance has not been confirmed.",
+   "value": "ALTERNATIVE_ANALYSIS_COMPLETED - INSTRUCTOR_APPROVAL_PENDING; new combinations proposed: 0; hazard rankings produced: 0; dose conditions explored: 0",
+   "evidence_files": "docs/r04_requirement_assessment.md;docs/r04_supplementary_analysis.md;experiment/validation/r04_validation.json",
+   "caveat": "MUST STATE THIS CAVEAT: R04 as literally worded could be read as asking for a proposed drug combination. Proposing or ranking combinations is outside the declared safety scope, so it was not done, and R04 is NOT recorded as satisfied. Two separate things: R04 was not satisfied by a scope decision, whereas patient-level risk prediction is impossible because no patient-level genotype-plus-outcome data exist. Neither is the reason for the other."
+  },
+  {
    "claim_id": "C15",
    "section": "6 Existing Clinical Safety Evidence",
    "claim": "FAERS was collected as aggregate counts only and never linked to genotype.",
@@ -416,7 +464,7 @@
    "claim_id": "C20",
    "section": "8 Attempts, Errors and Improvements",
    "claim": "Errors found and corrected during the study, including two that changed a hypothesis verdict.",
-   "value": "47 logged attempts; H3 and H6 verdicts lowered in the final audit",
+   "value": "51 logged attempts; H3 and H6 verdicts lowered in the final audit",
    "evidence_files": "experiment/attempt_log.md;docs/final_scientific_audit.md;docs/decision_log.md",
    "caveat": ""
   },

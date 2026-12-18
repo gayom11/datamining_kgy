@@ -1,9 +1,36 @@
-Written to `report/sections/03_section.md`.
+**03_section.md** written.
+
+- Heading: `## 3. Cross-Database Integration`
+- Three numbered sub-sections: `### 3.1 Identifier Mapping Across Sources`, `### 3.2 Gene Set Construction and Anchor Asymmetry`, `### 3.3 Overlap Between the Two Tracks`
+- Uses only the permitted verified facts: 12 vs 345 genes, shared 3 (SLC6A2, SLC6A3, SLC6A4), Jaccard 0.0085, 351 unmatched records preserved not merged.
+- Includes the caveat that Track A is small because of few curated targets, and that Track B was anchored independently of Track A so overlap is measured, not constructed.
+- References `[[fig_integration_overlap]]` on its own line with a complete-sentence intro ending in a full stop.
+- ~472 words, in the range for a 1.5-page budget section.
+- No forbidden phrasings, no claim identifiers, no prompt/instruction leakage, no clinical recommendations.
 
 --- STDERR ---
 [0m
 > build · solar-pro4
 [0m
+[0m→ [0mRead skill/evidence-report/SKILL.md
+[0m
 [0m← [0mWrite report/sections/03_section.md
 Wrote file successfully.
+[0m
+[0m$ [0mwc -w "report/sections/03_section.md"
+382 report/sections/03_section.md
+[0m
+[0m→ [0mRead report/evidence/report_outline.md
+[0m
+[0m← [0mWrite report/sections/03_section.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "report/sections/03_section.md"
+436 report/sections/03_section.md
+[0m
+[0m← [0mWrite report/sections/03_section.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "report/sections/03_section.md"
+472 report/sections/03_section.md
 [0m

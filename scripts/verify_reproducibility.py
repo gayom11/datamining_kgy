@@ -31,6 +31,8 @@ OFFLINE = [
     "experiment/analysis/phase11_psychiatric_relevance.py",
     "experiment/analysis/phase12_interindividual_variability.py",
     "experiment/analysis/phase13_validate.py",
+    # R04 supplement runs offline too: its inputs are the stored extracts.
+    "experiment/analysis/r04_safety_evidence_analysis.py",
     "scripts/phase14_build_evidence_package.py",
 ]
 
@@ -40,6 +42,12 @@ KEY_VALUES = [
     ("entity_mapping rows", "data/integrated/entity_mapping.csv", "rows"),
     ("unmatched_records rows", "data/integrated/unmatched_records.csv", "rows"),
     ("evidence_master databases", "data/integrated/evidence_master.csv", "db"),
+    ("r04 source comparison rows",
+     "experiment/tables/r04_source_comparison.csv", "rows"),
+    ("r04 label coverage rows",
+     "experiment/tables/r04_label_coverage.csv", "rows"),
+    ("r04 matching correction rows",
+     "experiment/tables/r04_matching_correction.csv", "rows"),
 ]
 rows = []
 

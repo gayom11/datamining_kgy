@@ -70,11 +70,15 @@ The core quantitative section.
 - Include `table_analysis_populations` so the reader can see every denominator.
 
 ### 6. Existing Clinical Safety Evidence — claims C13–C15
-Label topics versus retrievable primary literature. The key point: four of six
-evidence classes have **no PMID field in their source schema**, so zero
-traceability is a format property. Do not present it as missing evidence.
+Label topics versus retrievable primary literature. The key point: **three** of
+six evidence classes have **no PMID field at all** (Reactome/KEGG, STRING,
+FAERS), so zero traceability is a format property there. DailyMed is the
+separate fourth case: it HAS `linked_pmid` and the field is empty in all 66
+rows. Zero traceability is a property of the record, not missing evidence.
 FAERS: aggregate counts only, never incidence, never genotype-linked.
-State that R04 is not satisfied (claim C22).
+R04 is not satisfied; its status is
+ALTERNATIVE_ANALYSIS_COMPLETED - INSTRUCTOR_APPROVAL_PENDING (claims C25-C27,
+C30).
 
 ### 7. Psychiatric Relevance and Interindividual Variability — claims C16–C19
 B01: relations that databases record, not the drug's indication. Of 42

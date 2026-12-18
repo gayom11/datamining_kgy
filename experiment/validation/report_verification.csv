@@ -1,9 +1,9 @@
 check_id,check,expected,actual,status,note
-R01,page count <= 20 (measured),<=20,19,PASS,measured with Microsoft Word; PDF also exported
+R01,page count <= 20 (measured),<=20,20,PASS,measured with Microsoft Word; PDF also exported
 R22,body font size is 11 pt,11 pt,11 pt,PASS,captions and table cells are intentionally one to three points below
 R23,no body run is larger than the required size,0,0,PASS,the title block is exempt by design
 R02,report body is English,0,0 Hangul characters,PASS,
-R03,figures embedded,>=8,9,PASS,all figures come from experiment/figures/ (matplotlib)
+R03,figures embedded,>=8,10,PASS,all figures come from experiment/figures/ (matplotlib)
 R04,all 11 sections present,0,missing [],PASS,
 R05,asserted hypothesis verdicts match the evidence package,0,0,PASS,only assertions are checked; negated mentions are legitimate prose
 R06,verdict tally is correct,0,0,PASS,
@@ -26,4 +26,7 @@ R21,the two 'conflicting' counts name their axis,True,True,PASS,4 (replication_s
 R19,individual risk prediction disclaimed,True,True,PASS,
 R26,no table cell is truncated,0,0,PASS,verbose prose columns are omitted with a caption note instead
 R27,every rendered table keeps all its rows,0,0,PASS,
-R28,table headers repeat across page breaks,11,11,PASS,
+R28,table headers repeat across page breaks,12,12,PASS,
+R29,no generation instruction leaked into the body,0,0,PASS,
+R30,DailyMed is never listed as lacking a PMID field,0,0,PASS,
+R31,R04 is reported as awaiting instructor confirmation,stated,stated,PASS,3 sentence(s) mention R04

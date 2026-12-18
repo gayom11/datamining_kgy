@@ -1,0 +1,13 @@
+topic,substring_matches,word_start_matches,false_positives,corrected_primary,corrected_review,phase9_directness,corrected_directness,directness_changed
+tics,324,47,277,34,12,DIRECT,DIRECT,NO
+psychiatric,56,51,5,34,14,DIRECT,DIRECT,NO
+cyp_interaction,4,3,1,2,0,DIRECT,DIRECT,NO
+abuse_dependence,30,30,0,18,12,DIRECT,DIRECT,NO
+growth_suppression,9,9,0,8,1,DIRECT,DIRECT,NO
+cardiovascular,11,11,0,7,4,DIRECT,DIRECT,NO
+peripheral_vasculopathy,1,1,0,1,0,DIRECT,DIRECT,NO
+priapism,1,1,0,1,0,DIRECT,DIRECT,NO
+maoi_interaction,2,2,0,0,1,INDIRECT,INDIRECT,NO
+seizure,59,59,0,41,16,DIRECT,DIRECT,NO
+anticoagulant_interaction,0,0,0,0,0,LABEL_ONLY_NO_PRIMARY_IN_CORPUS,LABEL_ONLY_NO_PRIMARY_IN_CORPUS,NO
+anticonvulsant_interaction,0,0,0,0,0,LABEL_ONLY_NO_PRIMARY_IN_CORPUS,LABEL_ONLY_NO_PRIMARY_IN_CORPUS,NO

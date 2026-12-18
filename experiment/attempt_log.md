@@ -416,3 +416,103 @@
   차이는 ZIP 내부 타임스탬프이며 내용 차이가 아니다.
   (해시 불일치만 보고 재현 실패로 보고하지 않도록 내부까지 비교했다.)
 - **상태**: PASS
+
+---
+
+## A-048. Phase 9 토픽-문헌 매칭의 부분문자열 오탐
+
+- **Phase**: R04 보완
+- **일시**: 2026-12-18
+- **문제**: `phase9_safety_evidence_review.py`가 토픽 검색어를 제목에
+  **부분문자열**로 대조했다(`if any(t in title for t in terms)`).
+  이 때문에 `tic`이 "pharmacogene**tic**", "Pharmacokine**tic**",
+  "antipsycho**tic**"에, `cyp`가 "tranyl**cyp**romine"에 일치했다.
+- **규모**: `tics` 토픽이 324건으로 집계되었으나 실제는 **47건**이다(오탐 277건).
+  `psychiatric` 56→51, `cyp_interaction` 4→3. 전체 오탐 283건.
+- **수정**: 어두(word-start) 고정 정규식 `(?<![a-z])term`으로 교체했다.
+  접미사는 허용하므로 `epilep`→"epilepsy" 같은 정당한 어간 일치는 유지된다.
+  단순 단어경계(`\b...\b`)로 바꾸면 이런 어간 일치까지 사라져
+  `seizure`가 59→8로 **과교정**되는 것을 확인하고 채택하지 않았다.
+- **판정 영향**: **없다.** 12개 토픽의 근거 직접성 등급(DIRECT 9 / INDIRECT 1 /
+  LABEL_ONLY 2)이 수정 전후 **모두 동일**하다. 건수만 과대 집계되었다.
+  Phase 9 산출물은 덮어쓰지 않고, 수정 결과를
+  `experiment/tables/r04_matching_correction.csv`에 별도 기록했다.
+- **교훈**: 짧은 검색어를 부분문자열로 대조하면 의학 용어에서 오탐이 급증한다.
+  검색어 길이와 무관하게 경계 조건을 명시한다.
+- **상태**: FIXED (R04 분석 경로에 적용, Phase 9 원본 보존)
+
+---
+
+## A-049. DailyMed 라벨 탐지가 1200자 절단본에 막힘
+
+- **Phase**: R04 보완
+- **일시**: 2026-12-18
+- **문제**: R04 분석의 1차 실행에서 alcohol과 risperidone이
+  "라벨에 기재되지 않음(NOT_IN_LABEL)"으로 집계되었다. 그러나 두 항목은
+  실제 라벨의 DRUG INTERACTIONS 표에 기재되어 있다.
+  원인은 `data/processed/clinical_safety_evidence.csv`의 `text_excerpt`가
+  Phase 5에서 **1200자로 절단**되어 상호작용 표 대부분이 잘려 있었기 때문이다.
+- **수정**: 이미 수집해 둔 원본 SPL XML
+  (`data/raw/clinical_safety/dailymed_*.xml`, 12건·총 245만자)의
+  상호작용 관련 섹션(LOINC 34073-7, 34070-3, 34071-1, 43685-7, 34066-1)
+  전문을 읽도록 변경했다. **신규 네트워크 호출은 없다.**
+- **결과**: 라벨 기재 확인이 7/9 → **9/9**로 바뀌었다.
+- **부수 소견**: 전문 기준으로 보니 라벨 간 기재 범위가 고르지 않다.
+  9개 상호작용 분류 중 제품별 기재 수는 **2~7개**이며,
+  12개 제품 전부가 기재한 것은 antihypertensive와 MAO inhibitor **2개뿐**이다.
+  coumarin·anticonvulsant·tricyclic은 **1개 제품만**, gastric pH modulator도
+  **1개 제품만** 기재한다. 이는 숨기지 않고
+  `experiment/tables/r04_label_coverage.csv`에 제품별로 기록했다.
+- **교훈**: 정제 단계에서 절단한 필드를 탐지에 쓰면 **없음**과
+  **잘려서 안 보임**을 구분할 수 없다. 원본이 보존되어 있으면 원본을 읽는다.
+- **상태**: FIXED
+
+---
+
+## A-050. 근거 파일의 오류가 본문으로 그대로 전사됨
+
+- **Phase**: R04 보완 / 보고서 재생성
+- **일시**: 2026-12-18
+- **문제**: 보고서 9절에 "Four of six evidence classes carry no PMID field in
+  their source schema (Reactome/KEGG, STRING, **DailyMed**, FAERS)"가 인쇄되었다.
+  DailyMed는 `linked_pmid` 필드를 **보유**하며 66행 전부가 비어 있을 뿐이므로
+  "필드 없음" 쪽에 넣으면 안 된다. 같은 절 다음 문장이 이를 스스로 반박했다.
+- **원인**: 본문이 아니라 **근거 파일**에 오류가 있었다.
+  `report/evidence/limitations.md`와 `report_outline.md`가 "four of six ...
+  (…, DailyMed, …)"로 적고 있었고, Solar Pro4는 이를 충실히 옮겼다.
+- **수정**: 두 근거 파일을 고쳤다("three of six have no field at all;
+  DailyMed has the field and it is empty in all 66 rows"). 본문은 손대지 않고
+  6·9절을 **재생성**했다.
+- **검증**: 새 검사 **R30**을 추가했다. 1차 구현은 "no PMID field"와
+  "DailyMed"가 같은 문장에 있기만 하면 잡아 **정상 문장 2건을 오탐**했다
+  ("…FAERS have no PMID field; DailyMed does have linked_pmid…").
+  절 경계(`;`, `.`)까지만 보도록 좁혀 진짜 오류 1건만 남겼다.
+- **교훈**: 본문 오류를 보면 본문부터 의심하지 말고 **입력 근거 파일**을 본다.
+  모델이 지어낸 것이 아니라 우리가 준 것을 옮긴 경우가 있다.
+- **상태**: FIXED (R30 PASS)
+
+---
+
+## A-051. 그림 마커가 표 괄호로 쓰여 그림이 조용히 사라짐
+
+- **Phase**: 보고서 조립
+- **일시**: 2026-12-18
+- **문제**: Solar Pro4가 9절에 `{{r04_robustness_comparison}}`을 썼다.
+  이는 **그림**인데 표 괄호(`{{ }}`)로 표기되었다. 조립기는 중괄호 키를
+  무조건 `emit_table()`로 보냈고, 해당 이름의 CSV가 없으므로 함수가
+  **조용히 return**했다. 그림이 **아무 경고 없이 빠졌다**
+  (그림 11개 → 10개). 검증 31개 중 어느 것도 이를 잡지 못했다.
+- **수정 3가지**
+  1. 괄호 모양이 아니라 **실제 존재하는 파일**로 라우팅한다. `{{key}}`가
+     표에 없고 `key.png`가 있으면 그림으로 배치한다(역방향도 동일).
+  2. 본문이 요청한 모든 마커를 모아 배치되지 않은 것을 **빌드 로그에 경고**한다.
+  3. 페이지 상한 때문에 의도적으로 빼는 그림은
+     `EXPERIMENT_ONLY` 집합에 **명시 선언**하고 로그에 출력한다.
+     버그로 빠지는 것과 결정으로 빼는 것을 구분하기 위함이다.
+- **결정**: 그림 R03(강건성 비교)은 `experiment/figures/`에만 둔다.
+  11개 그림이면 **21쪽**으로 상한 20쪽을 넘고, R03이 전달하는 내용은
+  그림 R01과 본문 수치(오탐 283건, 등급 변화 0건)가 이미 담고 있다.
+  사용자 지시 §8("가장 정보량이 큰 1~2개만 보고서에 포함")에 부합한다.
+- **교훈**: 조용히 `return`하는 분기는 데이터를 잃는다.
+  찾지 못한 키는 **경고하거나 다른 해석을 시도**해야 한다.
+- **상태**: FIXED (그림 10개, 20쪽, 31/31)

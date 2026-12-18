@@ -11,10 +11,10 @@
 | **Phase 0~15** | **실행 완료** |
 | Phase 14 (SKILL + Solar Pro4 보고서) | **완료** — 본문 전량 Solar Pro4 생성 |
 | Phase 15 (재현성 + 제출 점검) | **완료** |
-| 최종 보고서 | `report/report.docx` · `report/report.pdf` — **19쪽**, 그림 9 / 표 11 |
+| 최종 보고서 | `report/report.docx` · `report/report.pdf` — **20쪽**(상한 20), 그림 10 / 표 12 |
 | `skill/evidence-report/SKILL.md` | **완료** (13개 절) |
 | GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` — **push 완료**, 원격 = 로컬 |
-| 원격 클론 재현 검증 | **통과** — 스크립트 8/8 · 테스트 30 · 보고서 28/28 · 판정 6/6 일치 |
+| 원격 클론 재현 검증 | **통과** — 스크립트 8/8 · 판정 6/6 일치 (R04 보완 후 재검증 예정) |
 | 최종 제출 판정 | **GO** — `docs/final_submission_report.md` |
 
 > **최종 보고서 본문은 Solar Pro4(`upstage/solar-pro4`)가 작성했다.**
@@ -31,7 +31,7 @@
 | 제출 점검 | **13 / 13 PASS** | `experiment/validation/submission_check.csv` |
 | 파이프라인 재현성 | **29 / 29 값 일치** | `experiment/validation/reproducibility_check.csv` |
 | 보고서 재현성 | 9·10절 재생성, 판정 100% 일치 | `experiment/validation/report_reproducibility.csv` |
-| 회귀 테스트 | **30 passed** | `tests/test_evidence_integrity.py` |
+| 회귀 테스트 | **56 passed** | `tests/test_evidence_integrity.py`, `tests/test_r04_evidence.py` |
 
 INFO 1건은 D13 — 외부에서 내려받은 PubMed 초록 본문에 들어 있는 자격증명 형태
 문자열을 보고하는 정보성 검사다. PASS로 집계하지 않는다.
@@ -106,7 +106,7 @@ H6은 **가설이 예상한 방향과 반대**의 실측 결과다. 근거는 `d
 
 ```
 python experiment/analysis/phase13_validate.py   # 21 PASS / 1 INFO / 0 FAIL
-pytest tests/ -v                                  # 16/16 passed
+pytest tests/ -v                                  # 56 passed
 ```
 
 ---
@@ -132,8 +132,17 @@ python experiment/analysis/phase10_evidence_independence.py
 python experiment/analysis/phase11_psychiatric_relevance.py
 python experiment/analysis/phase12_interindividual_variability.py
 python experiment/analysis/phase13_validate.py
+
+# R04 보완: 이미 공표된 상호작용의 근거 출처 추적 (사후 탐색적, 네트워크 불필요)
+python experiment/analysis/r04_safety_evidence_analysis.py
+
 python scripts/phase14_build_evidence_package.py
 ```
+
+`r04_safety_evidence_analysis.py`는 **공식 라벨이 이미 기재한** 상호작용
+9종에 대해 근거를 어느 출처까지 추적할 수 있는지만 측정한다.
+새 조합을 제안하거나 위해성을 순위화하지 않으며,
+`tests/test_r04_evidence.py`가 이를 검사한다.
 
 ### 3. 최종 보고서 생성 및 검증 (Phase 14)
 
@@ -144,16 +153,16 @@ python scripts/phase14_build_evidence_package.py
 python report/build_report.py            # 11개 절을 Solar Pro4로 생성 + DOCX 조립
 python report/build_report.py 5 9        # 특정 절만 재생성
 python report/build_report.py --assemble # 생성 없이 DOCX만 재조립
-python report/verify_report.py           # 28개 검증 (쪽수·본문 11pt 실측)
+python report/verify_report.py           # 31개 검증 (쪽수·본문 11pt 실측)
 ```
 
 ### 4. 재현성 및 제출 점검 (Phase 15)
 
 ```bash
-python scripts/verify_reproducibility.py  # 파이프라인 재실행 후 29개 값 대조
+python scripts/verify_reproducibility.py  # 파이프라인 재실행 후 32개 값 대조
 python scripts/sanitize_paths.py          # 문서의 로컬 절대경로 치환
-python scripts/check_submission.py        # 제출 점검 12개
-pytest tests/ -q                          # 20 passed
+python scripts/check_submission.py        # 제출 점검 13개
+pytest tests/ -q                          # 56 passed
 ```
 
 수집과 분석이 분리되어 있어 Phase 6~13은 오프라인에서 재실행된다.
@@ -197,10 +206,14 @@ FAERS 보고 건수는 **발생률이 아니다**. Open Targets의 association s
 
 | ID | 내용 | 확인 필요 대상 |
 |---|---|---|
-| BL-01 | **R04**("최종 조합과 상호작용이 높다고 본 이유") 해석 — 안전 범위와 충돌. Phase 9에서 대안 분석을 수행했으나 **충족 처리하지 않음** | **교수님** |
-| BL-02 | **Solar Pro4 접근성** 미확인 (G04 20점의 전제) | **사용자** |
-| BL-05 | GitHub 원격 저장소 생성 및 push | **사용자** |
-| BL-08 | 일부 DB 라이선스 (KEGG 재배포 제한, ClinPGx 비상업 조건) | Phase 15 |
+| BL-01 | **R04**("최종 조합과 상호작용이 높다고 본 이유") 해석 — 안전 범위와 충돌. 이미 공표된 상호작용의 **근거 출처 추적**으로 대안 분석을 수행했다(`docs/r04_requirement_assessment.md`). 상태는 `ALTERNATIVE_ANALYSIS_COMPLETED — INSTRUCTOR_APPROVAL_PENDING`이며 **충족 처리하지 않았다** | **교수님** |
+| BL-08 | 일부 DB 라이선스 (KEGG 재배포 제한, ClinPGx 비상업 조건) | 기록 완료, 공개 범위 준수 중 |
+| ~~BL-02~~ | ~~Solar Pro4 접근성~~ → **해소**: `upstage/solar-pro4`로 본문 전량 생성, 실행 기록 `docs/report_generation_runs.csv` | — |
+| ~~BL-05~~ | ~~GitHub 원격 저장소 생성 및 push~~ → **해소**: `github.com/gayom11/datamining_kgy`에 push 완료 | — |
+
+**BL-01은 자동으로 해소할 수 없다.** 안전 범위상 새 약물 조합의 제안·탐색·
+순위화를 수행하지 않기 때문이며, 이는 교수님 안내문의 안전 조건과도 일치한다.
+대안 해석이 R04 충족으로 인정되는지는 교수님 확인이 필요하다.
 
 ---
 

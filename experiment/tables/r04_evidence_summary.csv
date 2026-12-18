@@ -1,0 +1,10 @@
+interaction_class,label_products,primary_pubs,review_or_guideline,highest_traceable_tier
+anticonvulsant,1,37,15,PRIMARY_PUBLICATION
+tricyclic / SSRI,1,16,1,PRIMARY_PUBLICATION
+alcohol,2,12,3,PRIMARY_PUBLICATION
+risperidone,10,10,1,PRIMARY_PUBLICATION
+antihypertensive,12,3,2,PRIMARY_PUBLICATION
+halogenated anaesthetic,10,2,0,PRIMARY_PUBLICATION
+MAO inhibitor,12,1,2,PRIMARY_PUBLICATION
+coumarin anticoagulant,1,0,0,DATABASE_ASSOCIATION
+gastric pH modulator,1,0,0,NOT_EVALUABLE

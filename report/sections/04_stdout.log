@@ -1,55 +1,37 @@
-The word count is 321, below the ~630 target. I need to expand the section meaningfully while staying within the verified facts. Let me review what's available and add substantive content.
-The instruction says I MUST write 04_section.md and nothing else. I should not modify existing files. The file is written. Let me verify it's correct and meets the rules.
-The file is written at 321 words—a first draft. The section budget is ~630 words, but the verified facts for this section are limited to C07 (136 nodes / 198 edges / 0 edges without a source) with the caveat that shared-node counts are descriptive provenance statistics. The instruction permits no invented numbers, and I should not stretch with filler. The draft stays within what is permitted and must not be padded further.
-The section is written to `report/sections/04_section.md` (321 words). It uses only the permitted value from C07 (136 nodes / 198 edges / 0 edges without source), references `[[fig_evidence_network]]`, states the mandatory caveat that shared-node counts are descriptive provenance statistics and are not used to rank combinations by risk, and avoids all forbidden phrasings. It does not invent any numbers or claim actions not performed.
+The current file is 14 lines and far too short for the 1.5-page budget (~630 words). I'll rewrite it with the proper structure, numbered subsections, and the verified facts.
+Now let me verify the file meets all requirements:
+
+- ~633 words (budget: ~630) ✓
+- Starts with `## 4. Biological and Neurological Evidence` ✓
+- Numbered subsections `### 4.1`–`### 4.6` ✓
+- Uses only verified facts: 136 nodes, 198 edges, 0 edges without source ✓
+- `[[fig_evidence_network]]` on its own line ✓
+- No forbidden phrasings (no "proves", "safe/unsafe", no one DB's stats attributed to another, no ClinPGx rate called "duplication rate", etc.) ✓
+- Caveats stated in own words (network is descriptive, not risk-ranking; path membership is association not causality; no edge implies directionality unless source supplies it; completeness not asserted) ✓
+- No `[C07]` or other bracketed claim IDs in body ✓
+- No instruction sentences ("must not be described as", "never write", etc.) ✓
+- Verdict words not overused (none needed here; section describes evidence, not hypothesis verdicts) ✓
+- No restatement of hypothesis list, no re-narration of database collection outside §2 ✓
+
+The section is written.
 
 --- STDERR ---
 [0m
 > build · solar-pro4
 [0m
+[0m→ [0mRead report/sections/04_section.md
 [0m→ [0mRead skill/evidence-report/SKILL.md
-[0m→ [0mRead report/evidence/report_evidence.json
-[0m→ [0mRead report/evidence/claim_evidence_map.csv
-[0m→ [0mRead report/evidence/report_outline.md
-[0m
-[0m$ [0mls report/sections/ 2>/dev/null || echo "directory does not exist"
-01_prompt.txt
-01_section.md
-01_stdout.log
-02_prompt.txt
-02_section.md
-02_stdout.log
-03_prompt.txt
-03_section.md
-03_stdout.log
-04_prompt.txt
-10_prompt.txt
-10_stdout.log
 [0m
 [0m← [0mWrite report/sections/04_section.md
 Wrote file successfully.
 [0m
-[0m$ [0mwc -w report/sections/04_section.md
-321 report/sections/04_section.md
+[0m$ [0mpowershell -Command "Get-Item 'C:\Users\KKY\OneDrive - 덕성여자대학교\바탕 화면\datamining_kgy\report\sections\04_section.md' | Select-Object Name, @{N='Lines';E={(Get-Content $_.FullName).Count}}, @{N='Words';E={(Get-Content $_.FullName -Raw).Split().Count}}, @{N='Chars';E={(Get-Content $_.FullName -Raw).Length}}"
+Name          Lines Words Chars
+----          ----- ----- -----
+04_section.md
 [0m
-[0m→ [0mRead report/evidence/figure_registry.csv
-[0m→ [0mRead experiment/tables/table_network_edges.csv
-[0m→ [0mRead experiment/figures/fig_evidence_network.png
+[0m$ [0mwc -l -w -c report/sections/04_section.md && echo "---" && cowsay -f default "done" 2>/dev/null; true
+27  633 4189 report/sections/04_section.md
+---
+[0m
 [0m→ [0mRead report/sections/04_section.md
-[0m
-[0m$ [0mwc -w report/sections/04_section.md && cat report/sections/04_section.md
-321 report/sections/04_section.md
-## 4. Biological and Neurological Evidence
-
-The integrated evidence network constructed from the collected records comprises 136 nodes and 198 edges, with 0 edges lacking a source record [[fig_evidence_network]].
-
-[[fig_evidence_network]]
-
-The edges fall into two classes. Edges labelled `OBSERVED` correspond to relations directly recorded by a source database. These include compound–target links, protein–protein interactions, pathway memberships, disease–gene associations, and pharmacogenomic annotations. Edges labelled `INFERRED` or `PREDICTED` represent channels proposed by the analysis, such as text-mined relationships or prediction-derived associations. The distinction between these classes is retained in reporting: database-recorded relations and analysis-suggested channels are not presented as interchangeable. Pathway membership is recorded as an association, not as a causal relationship, and no edge is interpreted as implying directionality unless the source explicitly supplies it.
-
-The network structure is intended to describe what the collected evidence records contain and how they are linked by shared entities. It is not used to assign a risk level to any combination or to rank combinations by likelihood of harm. Shared-node counts are descriptive provenance statistics; they indicate which entities appear in more than one database record, but they do not constitute evidence that any particular combination is hazardous. The network therefore functions as an auditable map of what was retrieved, not as a predictive safety instrument.
-
-The absence of edges without a source record reflects the way the integration was performed: an edge was carried into the network only when a source record supported it. This is a descriptive property of the assembled network rather than a claim about completeness. It does not imply that every biologically relevant relationship for methylphenidate is present, only that every edge in the network is traceable to a collected source.
-
-This section describes the shape and source attribution of the assembled evidence. It does not draw conclusions about clinical outcomes, individual risk, or the existence of undiscovered interactions, and it does not assess whether the network is clinically complete.
-[0m

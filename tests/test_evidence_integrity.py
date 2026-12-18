@@ -351,3 +351,38 @@ def test_blocked_submission_checks_are_not_reported_as_passed():
             if n.isdigit() and int(n) > 0:
                 assert r["status"] == "BLOCKED", (
                     "an unpushed commit cannot be a PASS")
+
+
+def test_prompt_rules_are_declarative_not_imperative():
+    """A rule written as an order to the writer gets copied into the body.
+
+    The pre-submission draft shipped "Age_group must not be described as
+    reducing disagreement" in section 9, which is prompt text, not prose.
+    The fix was to state the facts; this keeps the imperatives from coming
+    back into the parts of the prompt the model paraphrases most closely.
+    """
+    import re
+    src = (ROOT / "report" / "build_report.py").read_text(encoding="utf-8")
+    block = src[src.index('"14b.'):src.index('"15.')]
+    banned = re.compile(r"Never write|Do not write|must not be described"
+                        r"|Do not present|never H2", re.I)
+    hits = banned.findall(block)
+    assert not hits, f"imperative phrasing left in prompt rule 14b: {hits}"
+
+
+def test_report_verifier_checks_for_instruction_leaks():
+    src = (ROOT / "report" / "verify_report.py").read_text(encoding="utf-8")
+    for cid in ("R29", "R30", "R31"):
+        assert f'"{cid}"' in src, f"{cid} missing from the report verifier"
+
+
+def test_r04_is_never_recorded_as_satisfied():
+    """R04 must not drift to SATISFIED anywhere that records requirements."""
+    import csv as _csv
+    with (ROOT / "docs" / "requirements_traceability.csv").open(
+            encoding="utf-8") as f:
+        row = next(r for r in _csv.DictReader(f)
+                   if r["requirement_id"] == "R04")
+    st = row["current_status"]
+    assert "PENDING" in st, f"R04 status lost its pending marker: {st}"
+    assert not st.startswith("SATISFIED"), f"R04 marked satisfied: {st}"

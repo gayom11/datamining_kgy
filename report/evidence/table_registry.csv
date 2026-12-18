@@ -1,4 +1,11 @@
 table_file,purpose,suggested_section,priority,n_rows,sha256_16
+experiment/tables/r04_evidence_robustness.csv,Sensitivity of the evidence base to stricter counting rules,Section 9,OPTIONAL,7,ae3ded57d697ddaa
+experiment/tables/r04_evidence_summary.csv,"Interaction classes the labels state, and where their evidence was located",Section 6,RECOMMENDED,9,a9a1b51ddf5d2935
+experiment/tables/r04_label_coverage.csv,Which interaction classes each product label states,Section 6,OPTIONAL,12,3fbc9624c111806c
+experiment/tables/r04_matching_correction.csv,"Phase 9 matching defect: counts corrected, classifications unchanged",Section 9,OPTIONAL,12,d80ef68d393be218
+experiment/tables/r04_mediator_representation.csv,supporting detail,,OPTIONAL,8,d7c3704fb9c683bf
+experiment/tables/r04_pgx_study_characteristics.csv,supporting detail,,OPTIONAL,5,1b2a302bf0057fbf
+experiment/tables/r04_source_comparison.csv,supporting detail,,OPTIONAL,9,cb89c8f10bf54924
 experiment/tables/table_adhd_pgx_genes.csv,supporting detail,,OPTIONAL,42,f57eff07135f80ef
 experiment/tables/table_analysis_populations.csv,Denominators for every headline number,Section 5,RECOMMENDED,5,4e9f6b0826a38f8a
 experiment/tables/table_cohort_independence.csv,Publication-level vs cohort-level independence,Section 5,RECOMMENDED,8,b03d88e96835f46b

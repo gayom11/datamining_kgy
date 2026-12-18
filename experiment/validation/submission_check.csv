@@ -1,9 +1,9 @@
 check_id,check,expected,actual,status,note
 S01,required files present,0,0,PASS,
 S02,no stub-sized required files,0,0,PASS,
-S03,every script named in README exists,0,0,PASS,17 distinct scripts referenced
+S03,every script named in README exists,0,0,PASS,18 distinct scripts referenced
 S04,no broken file references in documentation,0,0,PASS,
-S05,all registered figures exist,0,0,PASS,14 figures
+S05,all registered figures exist,0,0,PASS,17 figures
 S06,no username or institution in tracked files,0,0,PASS,
 S07,no credentials in project-authored files,0,0,PASS,
 S08,redistribution-restricted inputs are git-ignored,0,0,PASS,
