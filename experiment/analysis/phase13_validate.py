@@ -404,20 +404,51 @@ def verdicts():
       "SUPPORTED iff ratio<0.5 AND L_ae strictly lower than L_eff",
       "The quantity condition is met but the evidence-level condition is not: "
       "both purposes top out at level 3, so the declared conjunction fails and "
-      "the verdict stays PARTIALLY_SUPPORTED rather than being rounded up.")
+      "the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. "
+      "The level comparison carries almost no resolving power. In ClinPGx, "
+      "level 1A is the strongest tier and level 4 the weakest; this whole "
+      "collection sits in the two weakest, with 47 annotations at level 3 and "
+      "3 at level 4. The EXACT split by purpose is: Toxicity = 4 annotations, "
+      "ALL at level 3 (none at level 4); Efficacy = 43 annotations, 40 at "
+      "level 3 and 3 at level 4. The three level-4 annotations are therefore "
+      "on the EFFICACY side, not the adverse-reaction side. Equal top levels "
+      "(both 3) therefore show that this "
+      "corpus cannot separate the two purposes by evidence level - NOT that "
+      "the two bodies of evidence are equally validated. The 'less validated' "
+      "half of the hypothesis is UNRESOLVED, not refuted.")
 
     # --- H2 -----------------------------------------------------------------
-    frac, pairs = p10["frac_single_study"], p10["pairs"]
-    h2 = ("NOT_EVALUABLE" if pairs < 3 else
-          "SUPPORTED" if frac >= 0.70 else
-          "NOT_SUPPORTED" if (1 - frac) >= 0.50 else "PARTIALLY_SUPPORTED")
-    v("H2", h2, f"{p10['single_study_pairs']}/{pairs} pairs single-study = {frac:.1%}",
-      "SUPPORTED iff >=70% of pairs rest on <=1 unique publication",
-      "Denominator: 45 DISTINCT (gene symbol x phenotype category) pairs derived "
-      "from the 111 ClinPGx study-parameter records - not 45 studies and not 45 "
-      "records. Counting by cohort signature instead of publication gives "
-      f"{AUDIT['cohort'][3]}/{AUDIT['cohort'][4]} single-source pairs, so the "
-      "verdict does not depend on which of the two units is used.")
+    # The pre-declared metric is "변이-이상반응 쌍별 n_independent_cohorts":
+    # variant-ADVERSE-REACTION pairs, with a NOT_EVALUABLE gate below 3 pairs.
+    # The first implementation used all 45 gene x phenotype pairs, of which
+    # only 5 carry a Toxicity category and 37 are Efficacy, so it answered a
+    # question about efficacy evidence while the hypothesis is about adverse
+    # reactions. The verdict is now taken on the declared population; the
+    # all-category figure is kept as context, never as H2's metric.
+    ae_pairs = p10["ae_pairs"]
+    frac_ae = p10["frac_single_study_ae"]
+    frac_all, pairs_all = p10["frac_single_study"], p10["pairs"]
+    h2 = ("NOT_EVALUABLE" if ae_pairs < 3 or frac_ae is None else
+          "SUPPORTED" if frac_ae >= 0.70 else
+          "NOT_SUPPORTED" if (1 - frac_ae) >= 0.50 else "PARTIALLY_SUPPORTED")
+    v("H2", h2,
+      (f"{p10['ae_single_study_pairs']}/{ae_pairs} adverse-reaction pairs "
+       f"single-study = {frac_ae:.1%}" if frac_ae is not None
+       else f"{ae_pairs} adverse-reaction pairs (<3, gate)"),
+      "SUPPORTED iff >=70% of variant-ADVERSE-REACTION pairs rest on <=1 "
+      "unique publication; NOT_EVALUABLE below 3 such pairs",
+      "Denominator: the "
+      f"{ae_pairs} DISTINCT (gene symbol x phenotype category) pairs whose "
+      "category includes Toxicity, derived from the 111 ClinPGx "
+      "study-parameter records - not studies and not records. The "
+      f"all-category figure is {p10['single_study_pairs']}/{pairs_all} "
+      f"({frac_all:.1%}), but {pairs_all - ae_pairs} of those pairs are "
+      "Efficacy, Metabolism/PK or Dosage and are NOT adverse-reaction "
+      "evidence, so that figure is context and not this hypothesis's metric. "
+      f"The declared gate (>=3 pairs) is met at {ae_pairs}, but {ae_pairs} is "
+      "a very small basis and the verdict must be read accordingly. Counting "
+      "by cohort signature across all categories gives "
+      f"{AUDIT['cohort'][3]}/{AUDIT['cohort'][4]} single-source pairs.")
 
     # --- H3 -----------------------------------------------------------------
     # The pre-declared metric counts records per publication. The hypothesis
@@ -465,8 +496,15 @@ def verdicts():
     v("H4", h4, f"p_rep={p_rep}, p_adj={p_adj} over {n_cov} assessable abstracts "
                 f"({cov:.0%} coverage)",
       "SUPPORTED iff p_rep<0.5 OR p_adj<0.5; NOT_EVALUABLE if <5 assessable",
-      "Abstract-level detection only: a full text may report correction without "
-      "saying so in the abstract, so this is a lower bound on reporting.")
+      "p_adj and p_rep are REPORTING rates, as the pre-declared metric names "
+      "them: the share of abstracts that MENTION multiple-testing correction "
+      "or replication. They measure what abstracts say, not what the studies "
+      "did. A full text may report correction without saying so in the "
+      "abstract, so these are lower bounds on reporting. Absence of a mention "
+      "is NOT evidence that replication or clinical validation did not occur, "
+      "and this verdict must never be written as 'these associations were not "
+      "replicated'. What it supports is narrower: the assembled abstracts "
+      "mostly do not state that correction or replication was done.")
 
     # --- H5: apply the >50% missingness gate per axis ------------------------
     axis_means = p12["axis_mean_conflict_rates"]
@@ -583,13 +621,21 @@ def verdicts():
       f"{signed:+.1%} - OPPOSITE to the direction the rule requires",
       "SUPPORTED iff the mechanistic DIRECT share is >=20 percentage points "
       "LOWER than the clinical-safety share (directional)",
-      "NOT_EVALUABLE on two independent grounds. First, the pre-declared "
-      "metric is circular: evidence_directness is derived from the source type "
-      "being compared. Second, the post-hoc replacement is confounded by record "
-      "schema - DailyMed, FAERS, Reactome and STRING records have no PMID field "
-      "at all, so their 0% is a property of the format, not of the evidence. "
-      "The earlier SUPPORTED verdict was reached with abs(difference), which "
-      "discarded the direction the rule specifies, and is withdrawn.")
+      "NOT_EVALUABLE on two independent grounds, NEITHER of which is the "
+      "pre-declared gate. The declared NOT_EVALUABLE condition was 'fewer "
+      f"than 5 records on either side'; both sides exceed it (mechanistic "
+      f"n={mech_n}, clinical-safety n={clin_n}), so that gate does NOT fire. "
+      "This verdict is a POST-HOC WITHDRAWAL of the test, recorded as such, "
+      "not a rule-satisfied outcome. First ground: the pre-declared metric is "
+      "circular, because evidence_directness is derived from the source type "
+      "being compared, so the comparison restates its own definition. Second "
+      "ground: the post-hoc replacement metric is confounded by record schema. "
+      "Reactome/KEGG pathway, STRING interaction and openFDA FAERS records "
+      "have NO PMID field at all; DailyMed label sections DO have linked_pmid "
+      "but it is empty in all 66 rows. Only the first three make a 0% rate a "
+      "property of the format. The earlier SUPPORTED verdict was reached with "
+      "abs(difference), which discarded the direction the rule specifies, and "
+      "is withdrawn. H6 is not counted as a passed hypothesis.")
 
     wtab("table_hypothesis_verdicts.csv", rows,
          ["hypothesis", "verdict", "metric_value", "pre_declared_rule", "note"])

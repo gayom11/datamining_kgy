@@ -136,17 +136,24 @@ def main():
     chk("R04", "all 11 sections present", 0, f"missing {missing}", not missing)
 
     # 5. hypothesis verdicts -------------------------------------------------
+    # Only an ASSERTION of the verdict counts. Mere co-occurrence flagged
+    # correct prose such as "prevented H1 from rising to SUPPORTED" and
+    # "H6 did not yield a SUPPORTED verdict".
     bad = []
+    VERDICT_WORDS = r"(NOT_EVALUABLE|PARTIALLY_SUPPORTED|NOT_SUPPORTED|SUPPORTED)"
     for h in hyp:
         hid, verdict = h["hypothesis"], h["verdict"]
-        for m in re.finditer(rf"\b{hid}\b[^.]{{0,160}}", text):
-            seg = m.group(0)
-            found = [v for v in ("NOT_EVALUABLE", "PARTIALLY_SUPPORTED",
-                                 "NOT_SUPPORTED", "SUPPORTED") if v in seg]
-            if found and found[0] != verdict:
-                bad.append(f"{hid}: body says {found[0]}, truth {verdict}")
-    chk("R05", "hypothesis verdicts match the evidence package", 0,
-        "; ".join(bad) or 0, not bad)
+        for pat in (rf"\b{hid}\b\s*(?:is|was|remains|stays|stood at)\s+{VERDICT_WORDS}",
+                    rf"\b{hid}\b\s*[:=]\s*{VERDICT_WORDS}",
+                    rf"verdict\s+(?:for|of)\s+{hid}\b[^.]{{0,24}}?\b(?:is|was)\s+{VERDICT_WORDS}",
+                    rf"{VERDICT_WORDS}\s+(?:verdict\s+)?for\s+(?:hypothesis\s+)?{hid}\b"):
+            for m in re.finditer(pat, text):
+                got = m.group(1)
+                if got != verdict:
+                    bad.append(f"{hid}: body asserts {got}, truth {verdict}")
+    chk("R05", "asserted hypothesis verdicts match the evidence package", 0,
+        "; ".join(sorted(set(bad))) or 0, not bad,
+        "only assertions are checked; negated mentions are legitimate prose")
 
     tally = Counter(h["verdict"] for h in hyp)
     wrong_tally = []
@@ -169,13 +176,19 @@ def main():
     def affirmative(term):
         hits = []
         for m in re.finditer(re.escape(term), low):
-            lead = low[max(0, m.start() - 70):m.start()]
+            # Look back to the start of the sentence, not a fixed window. A
+            # list form such as "does not claim A, that B exists, or that C"
+            # puts the negation well beyond any fixed number of characters.
+            start = max(low.rfind(". ", 0, m.start()),
+                        low.rfind("\n", 0, m.start())) + 1
+            lead = low[start:m.start()]
             # "cannot" is one word, so \bnot\b does not see it; omitting it
             # reported the correct sentence "the ratio cannot be described as
             # a duplication rate" as a violation.
             if not re.search(r"(?:\bnot\b|\bnever\b|\bcannot\b|\bno\b|"
                              r"\bnor\b|\brather than\b|\binstead of\b|"
-                             r"\bisn't\b|\bdoes not\b)[^.]{0,70}$", lead):
+                             r"\bisn't\b|\bdoes not\b|\bdo not\b|"
+                             r"\bwithout\b|\bneither\b|\bnone of\b)", lead):
                 hits.append(low[max(0, m.start() - 60):m.end() + 20])
         return hits
     dup = affirmative("duplication rate") + affirmative("중복률")
@@ -217,6 +230,21 @@ def main():
         bad_pmid[:5] or 0, not bad_pmid, f"{len(cited_pmid)} PMIDs cited")
     chk("R13", "every cited DOI exists in references.csv", 0, bad_doi[:5] or 0,
         not bad_doi, f"{len(cited_doi)} DOIs cited")
+    # The report once listed 34 references and cited none of them in the body.
+    body_only = text
+    m_ref = re.search(r"^\s*11\.\s", text, re.M)
+    if m_ref:
+        body_only = text[:m_ref.start()]
+    in_text = set(re.findall(r"PMID[:\s]+(\d{5,9})", body_only))
+    citable = {r["pmid"] for r in load(EV / "citable_findings.csv")}
+    chk("R24", "the body cites publications in the text", ">=8",
+        len(in_text), len(in_text) >= 8,
+        "references alone do not connect a claim to its source")
+    bad_cite = sorted(in_text - citable)
+    chk("R25", "every in-text citation is in citable_findings.csv", 0,
+        bad_cite[:5] or 0, not bad_cite,
+        "a cited PMID must resolve to a gene, category and significance")
+
     chk("R14", "citation count in the 25-40 range", "25-40", len(cited_pmid),
         25 <= len(cited_pmid) <= 40,
         "a 20-page limit cannot carry an unbounded bibliography")
@@ -266,6 +294,45 @@ def main():
                        r"prediction", low)),
         bool(re.search(r"individual[- ]level risk prediction|individual risk "
                        r"prediction", low)))
+
+    # 10b. table integrity ---------------------------------------------------
+    # A row limit of 12 once dropped one of the 13 databases and 7 of the 19
+    # H5 strata, and an 80-character cell limit cut text mid-word.
+    cut_cells = [c.text for tb in _doc.tables for r in tb.rows for c in r.cells
+                 if c.text.rstrip().endswith("\u2026")]
+    chk("R26", "no table cell is truncated", 0, len(cut_cells), not cut_cells,
+        "verbose prose columns are omitted with a caption note instead")
+
+    treg = {Path(r["table_file"]).stem: r
+            for r in load(EV / "table_registry.csv")}
+    order = []
+    for f in sorted(SEC.glob("*_section.md")):
+        for k in re.findall(r"\{\{([A-Za-z0-9_]+)\}\}",
+                            f.read_text(encoding="utf-8")):
+            if k not in order:
+                order.append(k)
+    short = []
+    for i, k in enumerate(order):
+        if k not in treg or i >= len(_doc.tables):
+            continue
+        with (ROOT / treg[k]["table_file"]).open(encoding="utf-8") as fh:
+            want = len(list(csv.reader(fh))) - 1
+        got = len(_doc.tables[i].rows) - 1
+        if got < want:
+            short.append(f"{k}: {got}/{want} rows")
+    chk("R27", "every rendered table keeps all its rows", 0, short or 0,
+        not short)
+
+    hdr = 0
+    for tb in _doc.tables:
+        trPr = tb.rows[0]._tr.find(
+            "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}trPr")
+        if trPr is not None and trPr.find(
+                "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+                "tblHeader") is not None:
+            hdr += 1
+    chk("R28", "table headers repeat across page breaks", len(_doc.tables),
+        hdr, hdr == len(_doc.tables))
 
     # 11. output -------------------------------------------------------------
     out = ROOT / "experiment" / "validation" / "report_verification.csv"

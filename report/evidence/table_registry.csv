@@ -2,7 +2,7 @@ table_file,purpose,suggested_section,priority,n_rows,sha256_16
 experiment/tables/table_adhd_pgx_genes.csv,supporting detail,,OPTIONAL,42,f57eff07135f80ef
 experiment/tables/table_analysis_populations.csv,Denominators for every headline number,Section 5,RECOMMENDED,5,4e9f6b0826a38f8a
 experiment/tables/table_cohort_independence.csv,Publication-level vs cohort-level independence,Section 5,RECOMMENDED,8,b03d88e96835f46b
-experiment/tables/table_cohort_sizes.csv,supporting detail,,OPTIONAL,7,a57a3c5379fe3cc6
+experiment/tables/table_cohort_sizes.csv,supporting detail,,OPTIONAL,7,17784a7c5b5cf7e7
 experiment/tables/table_cross_database_sharing.csv,Direct test of cross-database publication sharing,Section 5,RECOMMENDED,5,cc2fed4d4c9b5958
 experiment/tables/table_db_coverage.csv,Records and unique PMIDs per database,Section 2,RECOMMENDED,13,c9fab6f1b29c80ea
 experiment/tables/table_evidence_deduplication.csv,Records vs unique publications,Section 5,RECOMMENDED,4,c0577795fdb9bb42
@@ -10,7 +10,7 @@ experiment/tables/table_evidence_traceability.csv,supporting detail,,OPTIONAL,6,
 experiment/tables/table_evidence_types.csv,supporting detail,,OPTIONAL,12,38b7590e217a2717
 experiment/tables/table_generalizability_limits.csv,Generalisability limits of the PGx evidence,Section 9,RECOMMENDED,4,67075089511904c3
 experiment/tables/table_h5_stratification.csv,Conflict rate by stratification axis,Section 7,RECOMMENDED,19,0e9548c677b9fa76
-experiment/tables/table_hypothesis_verdicts.csv,Six hypothesis verdicts with pre-declared rules,Section 9,RECOMMENDED,6,58674751405cbfe6
+experiment/tables/table_hypothesis_verdicts.csv,Six hypothesis verdicts with pre-declared rules,Section 9,RECOMMENDED,6,683956c7e754228d
 experiment/tables/table_identifier_mapping.csv,supporting detail,,OPTIONAL,4,8672cecb370ac235
 experiment/tables/table_missingness.csv,supporting detail,,OPTIONAL,9,e695794fba9eb096
 experiment/tables/table_mph_target_psychiatric_links.csv,supporting detail,,OPTIONAL,56,e42e11f878a32bcc

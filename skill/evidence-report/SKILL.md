@@ -114,6 +114,9 @@ pytest tests/ -v
 
 `hypothesis_summary.csv`의 `verdict`를 **그대로** 쓴다. 다음을 특히 지킨다.
 
+- **H2의 모집단은 이상반응 쌍 5개다.** 사전 기준이 "변이-이상반응 쌍"이므로
+  **5/5 = 100%**를 지표로 쓴다. 전체 45쌍 기준 41/45(91.1%)는 **맥락 정보일 뿐**
+  H2의 지표가 아니다 (45쌍 중 37개가 Efficacy). H2가 5쌍에 근거한다고 밝힌다.
 - **H1은 PARTIALLY_SUPPORTED다.** 비율 0.147이 임계값을 크게 넘었다는 이유로
   SUPPORTED라고 쓰지 않는다. 근거등급 조건이 충족되지 않았다.
 - **H3은 PARTIALLY_SUPPORTED다.** 교차 DB 공유가 0건으로 직접 검정되었다.
@@ -208,7 +211,24 @@ pytest tests/ -v
 | 여백 | 0.6 in (상하) / 0.7 in (좌우) | |
 
 크기는 `report/build_report.py`의 **`BODY_PT` 한 곳**에서 제어된다.
-개별 `Pt()` 값을 직접 고치지 않는다.
+개별 `Pt()` 값을 직접 고치지 않는다. 캡션·표 크기도 여기서 파생된다.
+
+### 표 렌더링 (정보를 조용히 버리지 않는다)
+
+- 행 상한은 `MAX_TABLE_ROWS = 20`. 한때 12였고 `table_db_coverage` 13행에서
+  **DB 하나를** 잘라냈다 (`attempt_log.md` A-042).
+- 긴 산문 열(`note`, `interpretation`, `pre_declared_rule` 등)은 셀에서
+  **잘라내지 않고 표에서 제외**하며, 캡션이 원본 CSV를 가리킨다.
+- 셀은 200자에서 **단어 경계로** 축약한다. 단어 중간에서 자르지 않는다.
+- 머리글 행에 `w:tblHeader`를 설정해 표가 쪽을 넘어갈 때 반복된다.
+
+### 본문 인용
+
+참고문헌만 싣고 본문에서 인용하지 않으면 주장과 출처가 연결되지 않는다
+(A-043). 5·6·7절은 `report/evidence/citable_findings.csv`에서 받은 PMID를
+`(PMID nnnnnnnn)` 형태로 인용한다. **그 목록에 적힌 항목(유전자·표현형 범주·
+유의성·조사집단·연도) 외에는 어떤 것도 서술하지 않는다.** 연구 설계, 표본 수,
+효과 크기, 결론은 주어지지 않았으므로 쓰면 날조다.
 
 **쪽수가 20쪽을 넘으면 글자 크기가 아니라 다음 순서로 줄인다.**
 ① 표 행 수(`MAX_TABLE_ROWS`) → ② `OPTIONAL` 그림·표 제외 →
@@ -233,7 +253,11 @@ pytest tests/ -v
 | 가설 판정 일치 | `hypothesis_summary.csv`와 **정확히** 일치 |
 | 금지 표현 | `report_evidence.json`의 `forbidden_phrasings` 미등장 |
 | 지시문 누출 | 프롬프트·플레이스홀더 텍스트 미등장 |
-| 인용 | `references.csv`에 없는 PMID/DOI 미등장 |
+| 인용 | `references.csv`에 없는 PMID/DOI 미등장 (R12·R13) |
+| **본문 인용** | 본문에 **8건 이상**의 `(PMID nnnnnnnn)` 인용 (R24) |
+| 인용 실재 | 모든 본문 인용이 `citable_findings.csv`에 존재 (R25) |
+| 끊긴 참조 | 마커가 치환된 자리에 미완성 문장 없음 (R20) |
+| 분류축 명시 | 'conflicting' 수치가 축 이름과 함께 제시 (R21) |
 | 한계 포함 | Limitations 절 존재, 구조적 한계 포함 |
 | R04 | 미충족 상태가 명시됨 |
 

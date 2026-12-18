@@ -5,16 +5,18 @@ R23,no body run is larger than the required size,0,0,PASS,the title block is exe
 R02,report body is English,0,0 Hangul characters,PASS,
 R03,figures embedded,>=8,9,PASS,all figures come from experiment/figures/ (matplotlib)
 R04,all 11 sections present,0,missing [],PASS,
-R05,hypothesis verdicts match the evidence package,0,0,PASS,
+R05,asserted hypothesis verdicts match the evidence package,0,0,PASS,only assertions are checked; negated mentions are legitimate prose
 R06,verdict tally is correct,0,0,PASS,
 R07,4.117 is never affirmatively called a duplication rate,0,0,PASS,negated mentions are correct and allowed
 R08,FAERS counts never affirmatively called incidence,0,0,PASS,negated mentions are correct and allowed
 R09,H6 is not stated as supported,False,False,PASS,
 R10,no overclaiming vocabulary,0,[],PASS,
 R11,no prompt or instruction text leaked,0,[],PASS,
-R12,every cited PMID exists in references.csv,0,0,PASS,34 PMIDs cited
+R12,every cited PMID exists in references.csv,0,0,PASS,36 PMIDs cited
 R13,every cited DOI exists in references.csv,0,0,PASS,34 DOIs cited
-R14,citation count in the 25-40 range,25-40,34,PASS,a 20-page limit cannot carry an unbounded bibliography
+R24,the body cites publications in the text,>=8,15,PASS,references alone do not connect a claim to its source
+R25,every in-text citation is in citable_findings.csv,0,0,PASS,"a cited PMID must resolve to a gene, category and significance"
+R14,citation count in the 25-40 range,25-40,36,PASS,a 20-page limit cannot carry an unbounded bibliography
 R15,key quantitative values present,0,0,PASS,
 R16,R04 is disclosed as not satisfied,True,True,PASS,
 R17,blocked databases are disclosed,True,True,PASS,
@@ -22,3 +24,6 @@ R18,limitations section present,True,True,PASS,
 R20,no sentence left dangling where a marker was replaced,0,0,PASS,a figure or table marker cannot serve as the object of a sentence
 R21,the two 'conflicting' counts name their axis,True,True,PASS,4 (replication_status) and 5 (concordance) classify the same 45 pairs
 R19,individual risk prediction disclaimed,True,True,PASS,
+R26,no table cell is truncated,0,0,PASS,verbose prose columns are omitted with a caption note instead
+R27,every rendered table keeps all its rows,0,0,PASS,
+R28,table headers repeat across page breaks,11,11,PASS,

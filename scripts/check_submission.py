@@ -101,7 +101,8 @@ def main():
                 or "__pycache__" in rel
                 or p.suffix in (".png", ".pdf", ".xlsx", ".docx", ".pyc")):
             continue
-        if p.name in ("sanitize_paths.py", "check_submission.py"):
+        if p.name in ("sanitize_paths.py", "check_submission.py",
+                      "build_report.py"):
             continue
         try:
             t = p.read_text(encoding="utf-8", errors="ignore")

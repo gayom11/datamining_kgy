@@ -2,7 +2,7 @@ statistic,value
 n_records_with_size,110
 n_records_total,111
 min,1
-median,164
+median,164.5
 max,879
 n_below_100,24
 n_at_or_above_500,4

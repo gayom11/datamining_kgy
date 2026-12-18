@@ -32,7 +32,7 @@
 | **Multiple-testing detection is abstract-level only** | `experiment/tables/table_multiple_testing_audit.csv` | `p_adj` is a **lower bound**. A full text may report correction without stating it in the abstract. Abstract coverage is 53% of ClinPGx publications. |
 | **H5 rests on only 6 evaluable groups** | `experiment/tables/table_h5_stratification.csv` | The verdict is **fragile** and must not be described as a robust effect. |
 | **Ancestry is unrecorded for 86% of study records** | `experiment/tables/table_study_heterogeneity.csv` | The ancestry stratification axis was excluded by the pre-declared >50% missingness gate, despite showing the largest reduction in disagreement. |
-| **Reported cohorts are small** (n = 1–879, median 165) | `experiment/tables/table_cohort_sizes.csv` | Small-sample findings are vulnerable to winner's curse; no meta-analysis was attempted. |
+| **Reported cohorts are small** (n = 1–879, median 164.5) | `experiment/tables/table_cohort_sizes.csv` | Small-sample findings are vulnerable to winner's curse; no meta-analysis was attempted. |
 | **No annotation reaches ClinPGx evidence level 1A–2B** | `data/processed/pgx_evidence.csv` | No finding in this corpus is at the tier used for clinical prescribing guidance. |
 | **DOIs were format-checked, not resolved** | `experiment/validation/validation_checks.csv` (D10) | Individual citations should be confirmed before reuse. |
 
@@ -57,3 +57,17 @@
 - **H1 is PARTIALLY_SUPPORTED, not SUPPORTED.** The quantity condition was met by a wide margin (ratio 0.147); the evidence-level condition was not (both purposes top out at level 3).
 - **H3 is PARTIALLY_SUPPORTED.** The metric threshold was met but the cross-database element of the hypothesis statement was directly tested and not observed.
 - **H6 is NOT_EVALUABLE.** The pre-declared metric is circular (directness is assigned from the source type being compared) and the post-hoc replacement is confounded by record schema. An earlier SUPPORTED verdict was reached using `abs(difference)`, which discarded the direction the pre-declared rule requires; it has been withdrawn.
+
+
+## 7. Corrections applied in the pre-submission audit
+
+| Issue | What was wrong | Corrected statement |
+|---|---|---|
+| Blocked vs uncollected | "Three databases were not collected" merged two facts | **3 BLOCKED** (ChEMBL, CTD, IUPHAR/BPS) and **2 reachable but dropped by scope decision** (gnomAD, NCBI BioProject) = **5 of 19 not collected** |
+| Cohort median | Reported as both 164 and 165 | 110 reported cohorts is an even count; the median is **164.5** (middle values 164 and 165) |
+| H2 population | Metric used all 45 gene × phenotype pairs, of which 37 are Efficacy | The pre-declared metric is **variant–adverse-reaction** pairs: **5/5 single-study (100%)**. **H2 rests on five pairs**, not forty-five. The all-category 41/45 is context only |
+| DailyMed PMID | Listed with FAERS/Reactome/STRING as having "no PMID field" | DailyMed **has** `linked_pmid`; it is **empty in all 66 rows**. Only Reactome/KEGG, STRING and FAERS lack the field |
+| H5 axes | "study_design and age_group reduced disagreement" | Against a base of 0.833, **age_group 1.0 and cohort_size 0.933 both increased** disagreement. After the gate removed ancestry, **study_design alone** reduced it |
+| H1 evidence level | Equal top levels read as a finding | The corpus holds only levels 3 and 4, and the adverse-reaction side is 4 annotations. The level test **cannot separate** the purposes; the "less validated" half is **unresolved**, not refuted |
+| H4 interpretation | Slid from reporting rate to absence of replication | p_adj and p_rep are **reporting** rates over abstracts. They do not establish that replication or clinical validation did not occur |
+| H6 gate | NOT_EVALUABLE implied the declared gate was met | Both sides exceed the declared 5-record gate, so it does **not** fire. H6 is a **post-hoc withdrawal** of a circular test, recorded as such |

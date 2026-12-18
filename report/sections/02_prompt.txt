@@ -1,21 +1,22 @@
 You are writing ONE section of a scientific report. Read skill/evidence-report/SKILL.md first and follow it exactly.
 
 SECTION 2: Database Collection
-LENGTH: about 840 words (this section is budgeted at 2.0 pages).
+LENGTH: about 840 words (this section is budgeted at 2.0 pages). Write close to that length; a section far shorter than its budget loses required content.
 LANGUAGE: English. Plain declarative prose. No clinical recommendations.
 
 WRITE THE SECTION AS MARKDOWN TO THIS FILE AND NOTHING ELSE:
   report/sections/02_section.md
 Start the file with the heading:  ## 2. Database Collection
+Organise the body with numbered sub-headings in the form '### 2.1 <short title>'. Use one per distinct topic.
 Do not write any other file. Do not modify any existing file.
 
 === VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
 - [C01] Sixteen of nineteen registered databases were reachable; fourteen yielded collected records; thirteen contribute rows to the integrated evidence table.
     VALUE: 16 / 14 / 13
     (qualify this in your own words, never copy this line's wording or any label: The three counts measure different things. Ensembl was collected but used only for identifier mapping, so it appears in entity_mapping.csv and not in evidence_master.csv.)
-- [C02] ChEMBL, CTD and IUPHAR/BPS were not collected and are recorded as BLOCKED.
-    VALUE: 3 blocked
-    (qualify this in your own words, never copy this line's wording or any label: ChEMBL returned HTTP 500/504 from the API while its website returned 200, indicating a server-side gateway fault. Its role was covered by PubChem BioAssay; ChEMBL's unit-normalised activity values were not obtained.)
+- [C02] Three databases were unreachable and recorded as BLOCKED; two more were reachable but deliberately left uncollected, so five of nineteen yielded no records.
+    VALUE: BLOCKED (unreachable) 3: ChEMBL, CTD, IUPHAR/BPS. Reachable but NOT_COLLECTED by scope decision 2: gnomAD, NCBI BioProject. NOT_COLLECTED total = 5 of 19.
+    (qualify this in your own words, never copy this line's wording or any label: Do not write that three databases were not collected: three were BLOCKED, five were not collected. gnomAD and NCBI BioProject were reachable and were dropped by a scope decision, which is a different fact from an access failure. ChEMBL returned HTTP 500/504 from the API while its website returned 200, indicating a server-side gateway fault. Its role was covered by PubChem BioAssay; ChEMBL's unit-normalised activity values were not obtained.)
 - [C03] The integrated evidence table holds this many rows.
     VALUE: 3886
 - [C04] PubMed query Q02 was truncated: total hits versus records retrieved.
@@ -51,5 +52,16 @@ Write the [[figure_name]] marker on its own line. The assembler replaces it with
 10. The conflict rate measures DISAGREEMENT between study results. Never call it an agreement rate or concordance rate.
 11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
 12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
+13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
+14b. Distinctions found collapsed in the pre-submission audit. Each is a separate fact; never merge the two halves:
+   - BLOCKED (unreachable: ChEMBL, CTD, IUPHAR/BPS = 3) is NOT the same as NOT_COLLECTED (5 of 19). gnomAD and NCBI BioProject were reachable and were dropped by a scope decision. Never write 'three databases were not collected'.
+   - A record type with NO PMID field is NOT the same as a field left empty. Reactome/KEGG, STRING and openFDA FAERS have no PMID field; DailyMed HAS linked_pmid and it is empty in all 66 rows.
+   - An axis whose conflict rate rises ABOVE the base of 0.833 made disagreement worse. age_group (1.0) and cohort_size (0.933) increased it. After the gate removed ancestry, study_design alone reduced it. Never write that age_group reduced disagreement.
+   - The cohort median is 164.5, not 164 and not 165: 110 reported cohorts is an even count and the middle values are 164 and 165.
+   - H2's population is the 5 variant-ADVERSE-REACTION pairs (5/5 single-study, 100%). The all-category 41/45 covers 37 Efficacy pairs and is context only, never H2's metric. Say that H2 rests on five pairs.
+   - H1: this corpus holds only evidence levels 3 and 4, and the adverse-reaction side is 4 annotations. Equal top levels mean the test CANNOT separate the purposes; the 'less validated' half is UNRESOLVED. Do not present equal levels as a finding about quality.
+   - H4: p_adj and p_rep are REPORTING rates over abstracts. Never write that the associations were not replicated or not clinically validated; write that the abstracts mostly do not state it.
+   - H6: the pre-declared gate (fewer than 5 records on either side) does NOT fire; both sides exceed it. Call the verdict a post-hoc withdrawal of a circular test, not a gate being met.
+14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
 
 Write report/sections/02_section.md now.

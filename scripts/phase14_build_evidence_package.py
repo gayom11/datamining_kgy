@@ -221,8 +221,17 @@ def build_claim_map(hyp):
       "only for identifier mapping, so it appears in entity_mapping.csv and not "
       "in evidence_master.csv.")
     c("C02", "2 Database Collection",
-      "ChEMBL, CTD and IUPHAR/BPS were not collected and are recorded as BLOCKED.",
-      "3 blocked", ["config/database_registry.csv", "docs/feasibility_report.md"],
+      "Three databases were unreachable and recorded as BLOCKED; two more were "
+      "reachable but deliberately left uncollected, so five of nineteen "
+      "yielded no records.",
+      "BLOCKED (unreachable) 3: ChEMBL, CTD, IUPHAR/BPS. "
+      "Reachable but NOT_COLLECTED by scope decision 2: gnomAD, "
+      "NCBI BioProject. NOT_COLLECTED total = 5 of 19.",
+      ["config/database_registry.csv", "docs/feasibility_report.md"],
+      "Do not write that three databases were not collected: three were "
+      "BLOCKED, five were not collected. gnomAD and NCBI BioProject were "
+      "reachable and were dropped by a scope decision, which is a different "
+      "fact from an access failure. "
       "ChEMBL returned HTTP 500/504 from the API while its website returned 200, "
       "indicating a server-side gateway fault. Its role was covered by PubChem "
       "BioAssay; ChEMBL's unit-normalised activity values were not obtained.")
@@ -301,13 +310,21 @@ def build_claim_map(hyp):
       "Direction analysis uses the 93 records with a stated significance; the 18 "
       "'not stated' records are retained in the dataset.")
     c("C13", "6 Existing Clinical Safety Evidence",
-      "Label sections and FAERS aggregates carry no PMID field in their source "
-      "schema, so a zero publication-traceability rate reflects record format, "
-      "not absence of evidence.",
-      "4 of 6 evidence classes have no PMID field",
+      "A zero publication-traceability rate has two different causes that must "
+      "not be merged: some record types have no PMID field at all, while "
+      "DailyMed has the field and leaves it empty.",
+      "NO PMID FIELD (3 classes): Reactome/KEGG pathway 21 rows, STRING "
+      "interaction 260 rows, openFDA FAERS aggregate 58 rows. "
+      "FIELD PRESENT BUT EMPTY IN EVERY ROW (1 class): DailyMed label section, "
+      "linked_pmid empty in all 66 rows. "
+      "POPULATED (2 classes): PubChem BioAssay 158/274, ClinPGx 197/197.",
       ["experiment/tables/table_pmid_schema_availability.csv",
        "experiment/tables/table_evidence_traceability.csv"],
-      "This is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE.")
+      "Do NOT write that DailyMed has no PMID field: it has linked_pmid and "
+      "every value is NA. An absent field means there was never a place to "
+      "record a citation; an empty field means the source supplied none. Only "
+      "the first three classes make a 0% rate a property of the format. This "
+      "is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE.")
     c("C14", "6 Existing Clinical Safety Evidence",
       "Label topic coverage versus matching primary literature in the corpus.",
       json.dumps(p9["directness"]),
@@ -338,6 +355,21 @@ def build_claim_map(hyp):
       "This triggered the pre-declared >50% missingness gate, excluding the "
       "ancestry axis from the H5 verdict even though it showed the largest "
       "reduction in disagreement.")
+    c("C24", "7 Psychiatric Relevance and Interindividual Variability",
+      "Only one of the axes surviving the missingness gate reduced "
+      "disagreement; the other two increased it.",
+      f"base conflict rate {p12['base_conflict_rate']} over "
+      f"{p12['base_evaluable_groups']} evaluable groups. "
+      f"Per-axis mean conflict rate: {json.dumps(p12['axis_mean_conflict_rates'])}. "
+      f"REDUCED below base: {json.dumps(p12['axes_reducing_conflict'])}. "
+      f"INCREASED above base: {json.dumps(p12['axes_increasing_conflict'])}.",
+      ["experiment/tables/table_h5_stratification.csv",
+       "experiment/figures/fig_pgx_evidence_matrix.png"],
+      "age_group is 1.0 and cohort_size is 0.933 against a base of 0.833, so "
+      "both INCREASED disagreement. Never write that age_group reduced it. "
+      "After the gate removed ancestry, study_design is the ONLY remaining "
+      "axis that reduced disagreement, which is what satisfies the "
+      "pre-declared 'at least one axis' condition - by a single axis.")
     c("C18", "7 Psychiatric Relevance and Interindividual Variability",
       "Reported cohort sizes are small.",
       f"n = {p12['cohort_size_min']}-{p12['cohort_size_max']}, median "
@@ -455,6 +487,45 @@ def build_report_evidence_json(hyp, figs, tabs, refs, claims):
     return pkg
 
 
+def build_citable_findings():
+    """Publications that back a NAMED finding, so the body can cite them.
+
+    references.csv tags all 60 primary publications as "pharmacogenomic
+    evidence", which is too coarse to anchor a sentence. This resolves each
+    one to the gene, phenotype category and stated significance it supports,
+    which is what an in-text citation has to be accurate about. The report had
+    34 references and not one in-text citation before this existed.
+    """
+    sp = load(PROC / "pgx_study_parameters.csv")
+    rows = []
+    for r in sp:
+        pmid = (r.get("pmid") or "").strip()
+        if not pmid.isdigit():
+            continue
+        rows.append(dict(
+            pmid=pmid,
+            gene_symbol=r.get("gene_symbol", "NA") or "NA",
+            phenotype_category=r.get("phenotype_category", "NA") or "NA",
+            significance=r.get("significance", "NA") or "NA",
+            is_associated=r.get("is_associated", "NA") or "NA",
+            population_ethnicity=r.get("population_ethnicity", "NA") or "NA",
+            pub_year=r.get("pub_year", "NA") or "NA",
+            title=(r.get("title", "NA") or "NA")[:160],
+            journal=(r.get("journal", "NA") or "NA")[:80],
+            cite_role=("ADVERSE_REACTION_PAIR"
+                       if "Toxicity" in (r.get("phenotype_category") or "")
+                       else "NEGATIVE_RESULT"
+                       if (r.get("significance") or "").lower() == "no"
+                       else "OTHER")))
+    rows.sort(key=lambda x: (x["cite_role"] != "ADVERSE_REACTION_PAIR",
+                             x["gene_symbol"], x["pmid"]))
+    write("citable_findings.csv", rows,
+          ["pmid", "gene_symbol", "phenotype_category", "significance",
+           "is_associated", "population_ethnicity", "pub_year", "title",
+           "journal", "cite_role"])
+    return rows
+
+
 def _n_attempts():
     """Count A-nnn entries in the attempt log.
 
@@ -468,6 +539,7 @@ def _n_attempts():
 
 def main():
     print("Phase 14 - building the report evidence package")
+    cites = build_citable_findings()
     hyp = build_hypothesis_summary()
     figs = build_figure_registry()
     tabs = build_table_registry()

@@ -80,7 +80,12 @@ def main():
                  dict(statistic="n_records_total", value=len(sp)),
                  dict(statistic="min", value=sizes[0] if sizes else "NOT_EVALUABLE"),
                  dict(statistic="median",
-                      value=int(statistics.median(sizes)) if sizes else "NOT_EVALUABLE"),
+                      # 110 reported cohorts is an even count, so the median
+                      # falls between 164 and 165. int() truncated it to 164
+                      # while the write-up rounded it to 165; neither is the
+                      # value. It is reported exactly.
+                      value=(statistics.median(sizes) if sizes
+                             else "NOT_EVALUABLE")),
                  dict(statistic="max", value=sizes[-1] if sizes else "NOT_EVALUABLE"),
                  dict(statistic="n_below_100",
                       value=sum(1 for s in sizes if s < 100)),
@@ -183,7 +188,7 @@ def main():
     if sizes:
         axes[1].hist(sizes, bins=14, color=OKABE[0], edgecolor="white")
         axes[1].axvline(statistics.median(sizes), color=OKABE[3], linestyle="--",
-                        label=f"median = {int(statistics.median(sizes))}")
+                        label=f"median = {statistics.median(sizes):g}")
         axes[1].legend(fontsize=7.5)
     axes[1].set_xlabel("Reported cohort size (cases + controls)")
     axes[1].set_ylabel("Study records")
@@ -213,7 +218,8 @@ def main():
         ancestry_unknown_or_na=unknown_anc,
         design_distribution=dict(des),
         cohort_size_reported=len(sizes),
-        cohort_size_median=int(statistics.median(sizes)) if sizes else "NOT_EVALUABLE",
+        cohort_size_median=(statistics.median(sizes) if sizes
+                            else "NOT_EVALUABLE"),
         cohort_size_min=sizes[0] if sizes else "NOT_EVALUABLE",
         cohort_size_max=sizes[-1] if sizes else "NOT_EVALUABLE",
         base_conflict_rate=round(base_rate, 3) if base_rate is not None
@@ -222,6 +228,15 @@ def main():
         axis_mean_conflict_rates={k: (round(v, 3) if v is not None else "NOT_EVALUABLE")
                                   for k, v in axis_means.items()},
         axes_reducing_conflict=reduced,
+        # Separated so that an axis which made disagreement WORSE is never
+        # described as having reduced it: age_group sits at 1.0 against a base
+        # of 0.833, which is an increase.
+        axes_increasing_conflict={
+            k: v for k, v in axis_means.items()
+            if isinstance(v, float) and v > base_rate},
+        axes_no_change={
+            k: v for k, v in axis_means.items()
+            if isinstance(v, float) and v == base_rate},
         individual_prediction="NOT_PERFORMED_STRUCTURALLY_IMPOSSIBLE")
     (TAB / "_phase12_summary.json").write_text(json.dumps(summary, indent=1),
                                                encoding="utf-8")

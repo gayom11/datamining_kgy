@@ -6,6 +6,20 @@
  "pairs": 45,
  "single_study_pairs": 41,
  "frac_single_study": 0.911,
+ "ae_pairs": 5,
+ "ae_single_study_pairs": 5,
+ "frac_single_study_ae": 1.0,
+ "ae_pair_categories": {
+  "Dosage;Toxicity": 1,
+  "Toxicity": 4
+ },
+ "all_pair_categories": {
+  "Efficacy": 37,
+  "Metabolism/PK": 2,
+  "Dosage;Toxicity": 1,
+  "Toxicity": 4,
+  "Dosage;Metabolism/PK": 1
+ },
  "concordance": {
   "CONFLICTING": 5,
   "ALL_POSITIVE": 6,

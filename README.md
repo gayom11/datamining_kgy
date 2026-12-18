@@ -4,25 +4,57 @@
 
 ---
 
-## 현재 상태
+## 현재 상태 (2026-12-18 기준)
 
 | 항목 | 상태 |
 |---|---|
 | **Phase 0~15** | **실행 완료** |
-| Phase 14 (SKILL + Solar Pro4 보고서) | **미수행** — Solar Pro4 접근 미확인 |
-| GitHub 원격 저장소 생성 및 push | **미수행** — 사용자 승인 필요 |
-| 최종 보고서 (`report/`) | **아직 없음** |
-| `skill/evidence-report/SKILL.md` | **아직 없음** |
+| Phase 14 (SKILL + Solar Pro4 보고서) | **완료** — 본문 전량 Solar Pro4 생성 |
+| Phase 15 (재현성 + 제출 점검) | **완료** |
+| 최종 보고서 | `report/report.docx` · `report/report.pdf` — **19쪽**, 그림 9 / 표 11 |
+| `skill/evidence-report/SKILL.md` | **완료** (13개 절) |
+| GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` (사용자 승인 후 push 완료) |
 
-> **최종 보고서 본문은 반드시 Solar Pro4가 작성한다.** 다른 모델이 본문을 생성하지
-> 않는다. 현재 Solar Pro4 접근이 확인되지 않아 Phase 14를 보류했으며,
-> 다른 모델로 대체 생성하지 않았다.
+> **최종 보고서 본문은 Solar Pro4(`upstage/solar-pro4`)가 작성했다.**
+> 실행 에이전트는 프롬프트 구성·근거 제공·조립·검증만 수행했고 본문 문장을
+> 작성하거나 직접 수정하지 않았다. 생성 이력은 `docs/report_generation_runs.csv`,
+> 경위는 `docs/report_generation_log.md`.
+
+### 검증 현황
+
+| 검증 | 결과 | 산출물 |
+|---|---|---|
+| 분석 검증 | 22건 — **21 PASS / 1 INFO / 0 FAIL** | `experiment/validation/validation_checks.csv` |
+| 보고서 검증 | **28 / 28 PASS** | `experiment/validation/report_verification.csv` |
+| 제출 점검 | **12 / 12 PASS** | `experiment/validation/submission_check.csv` |
+| 파이프라인 재현성 | **29 / 29 값 일치** | `experiment/validation/reproducibility_check.csv` |
+| 보고서 재현성 | 9·10절 재생성, 판정 100% 일치 | `experiment/validation/report_reproducibility.csv` |
+| 회귀 테스트 | **28 passed** | `tests/test_evidence_integrity.py` |
+
+INFO 1건은 D13 — 외부에서 내려받은 PubMed 초록 본문에 들어 있는 자격증명 형태
+문자열을 보고하는 정보성 검사다. PASS로 집계하지 않는다.
+
+### 가설 판정 (사전 선언 임계값 적용, 사후 변경 없음)
+
+| 가설 | 판정 | 지표 |
+|---|---|---|
+| **H1** 이상반응 근거가 효과 근거보다 희소·저검증 | **PARTIALLY_SUPPORTED** | N_ae/N_eff = 5/34 = 0.147 (충족) · L_ae 3 = L_eff 3 (미충족) |
+| **H2** 이상반응 약물유전체 결과의 독립 재현성 제한적 | **SUPPORTED** | **이상반응 쌍 5/5 단일연구 = 100%** (전체 45쌍 기준 41/45는 맥락 정보) |
+| **H3** 서로 다른 DB 근거가 동일 원저에 기반 | **PARTIALLY_SUPPORTED** | ClinPGx 내 247/60 = 4.117 · **교차 DB 공유 논문 0건** |
+| **H4** 일부 연관성은 독립 재현·임상검증 부재 | **SUPPORTED** | p_rep 0.0 · p_adj 0.125 (초록 **보고율**, 32개 초록 53% 커버리지) |
+| **H5** 연구집단·설계 차이가 결과 불일치와 관련 | **SUPPORTED** | base 0.833 / 6개 평가가능군 · 감소 축은 study_design **하나뿐** |
+| **H6** 경로 근거와 임상안전성 근거의 등급 차이 | **NOT_EVALUABLE** | 지표 순환성에 따른 **사후 철회** (사전 게이트는 미작동) |
+
+H6은 통과 가설로 계산하지 않는다. 판정 근거와 철회 사유는
+`docs/final_scientific_audit.md`, 수정 이력은 `experiment/attempt_log.md` A-041.
 
 ---
 
 ## 실제로 수집한 데이터
 
-19개 등록 DB 중 **16개 접근 성공**, **14개에서 실제 수집**. 3개는 `BLOCKED`로 기록했다.
+19개 등록 DB 중 **16개 접근 성공**, **14개에서 실제 수집**, **13개가 통합 표에 기여**.
+**3개는 `BLOCKED`**(접근 실패), **2개는 접근 가능했으나 범위 축소로 미수집** —
+합쳐서 5개가 레코드를 내지 않았다. 접근 실패와 미수집은 다른 사실이다.
 
 | 수집 트랙 | 데이터베이스 | 산출 |
 |---|---|---|
@@ -33,6 +65,8 @@
 
 접근 차단 3건: **ChEMBL**(API 500/504, 서버 장애 → PubChem BioAssay로 역할 대체),
 **CTD**(302, 세션 요구), **IUPHAR/BPS**(401, 인증 요구 → 사용자 승인 사안이므로 미시도).
+접근 가능했으나 미수집 2건: **gnomAD**, **NCBI BioProject** — 범위 축소 결정이며
+접근 실패가 아니다 (`docs/decision_log.md`).
 자세한 내용은 `docs/feasibility_report.md`.
 
 ### 수집 범위 제한
@@ -108,7 +142,7 @@ python scripts/phase14_build_evidence_package.py
 python report/build_report.py            # 11개 절을 Solar Pro4로 생성 + DOCX 조립
 python report/build_report.py 5 9        # 특정 절만 재생성
 python report/build_report.py --assemble # 생성 없이 DOCX만 재조립
-python report/verify_report.py           # 23개 검증 (쪽수·본문 11pt 실측)
+python report/verify_report.py           # 28개 검증 (쪽수·본문 11pt 실측)
 ```
 
 ### 4. 재현성 및 제출 점검 (Phase 15)

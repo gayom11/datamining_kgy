@@ -16,6 +16,11 @@ INT = ROOT / "data" / "integrated"
 TAB = ROOT / "experiment" / "tables"
 
 
+def _summary(rel):
+    """Read one of the phase summary JSON files."""
+    return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+
 def load(p):
     with Path(p).open(encoding="utf-8") as f:
         return list(csv.DictReader(f))
@@ -206,3 +211,109 @@ def test_zero_traceability_is_flagged_as_schema_not_evidence():
     for r in rows:
         if r["source_schema_has_pmid_field"] == "NO":
             assert "schema" in r["interpretation"].lower()
+
+
+# --------------------------------------------------------------------------
+# Regression guards added in the pre-submission audit (2026-12-18).
+# Each locks a distinction the report had previously collapsed.
+# --------------------------------------------------------------------------
+
+def test_h2_metric_uses_adverse_reaction_pairs_not_all_pairs():
+    """H2 is about adverse reactions, so its metric must not be the
+    all-category fraction. Of the 45 gene x phenotype pairs only a handful
+    carry a Toxicity category; the rest are Efficacy and answer a different
+    question."""
+    s = _summary("experiment/tables/_phase10_summary.json")
+    assert s["ae_pairs"] < s["pairs"], (
+        "adverse-reaction pairs must be a strict subset of all pairs")
+    v = {r["hypothesis"]: r for r in load(ROOT /
+        "experiment/tables/table_hypothesis_verdicts.csv")}
+    metric = v["H2"]["metric_value"]
+    assert "adverse-reaction" in metric, (
+        f"H2 metric must name its population, got {metric!r}")
+    assert f"/{s['pairs']} pairs" not in metric, (
+        "H2 must not report the all-category denominator as its metric")
+
+
+def test_cohort_median_is_not_silently_truncated_or_rounded():
+    """110 reported cohorts is an even count, so the median falls between two
+    integers. int() truncation gave 164 and the write-up gave 165; the report
+    carried both."""
+    s = _summary("experiment/tables/_phase12_summary.json")
+    assert s["cohort_size_median"] == 164.5, s["cohort_size_median"]
+    rows = {r["statistic"]: r["value"] for r in load(ROOT /
+        "experiment/tables/table_cohort_sizes.csv")}
+    assert str(rows["median"]) == "164.5", rows["median"]
+
+
+def test_axis_that_increased_conflict_is_not_listed_as_reducing():
+    """age_group sits at 1.0 against a base of 0.833. An axis above the base
+    made disagreement worse and must never be described as reducing it."""
+    s = _summary("experiment/tables/_phase12_summary.json")
+    base = s["base_conflict_rate"]
+    for axis, rate in s["axes_reducing_conflict"].items():
+        assert rate < base, f"{axis} at {rate} is not below base {base}"
+    for axis, rate in s["axes_increasing_conflict"].items():
+        assert rate > base, f"{axis} at {rate} is not above base {base}"
+    assert "age_group" in s["axes_increasing_conflict"]
+    assert "age_group" not in s["axes_reducing_conflict"]
+
+
+def test_dailymed_has_a_pmid_field_that_is_empty_not_a_missing_field():
+    """An absent field and an empty field are different facts. DailyMed has
+    linked_pmid and leaves it NA; FAERS, Reactome and STRING have no such
+    field at all."""
+    rows = {r["evidence_class"]: r for r in load(ROOT /
+        "experiment/tables/table_pmid_schema_availability.csv")}
+    dm = rows["DailyMed label section"]
+    assert dm["source_schema_has_pmid_field"] == "YES", dm
+    assert int(dm["n_rows_with_pmid"]) == 0, dm
+    for cls in ("Reactome / KEGG pathway", "STRING protein interaction",
+                "openFDA FAERS aggregate"):
+        assert rows[cls]["source_schema_has_pmid_field"] == "NO", rows[cls]
+
+
+def test_blocked_count_is_not_the_uncollected_count():
+    """Three databases were unreachable; five yielded no records. Reporting
+    three as 'not collected' hides the two dropped by scope decision."""
+    reg = load(ROOT / "config/database_registry.csv")
+    blocked = [r for r in reg if r["access_status"] == "BLOCKED"]
+    uncollected = [r for r in reg
+                   if r["actual_collection_status"] == "NOT_COLLECTED"]
+    assert len(blocked) == 3, len(blocked)
+    assert len(uncollected) == 5, len(uncollected)
+    reachable_but_dropped = [r["database_name"] for r in uncollected
+                             if r["access_status"] != "BLOCKED"]
+    assert len(reachable_but_dropped) == 2, reachable_but_dropped
+
+
+def test_h6_not_evaluable_is_recorded_as_post_hoc_not_as_gate_satisfied():
+    """The declared NOT_EVALUABLE gate was 'fewer than 5 records on either
+    side'. Both sides exceed it, so the verdict is a withdrawal of the test,
+    not a rule-satisfied outcome, and must say so."""
+    v = {r["hypothesis"]: r for r in load(ROOT /
+        "experiment/tables/table_hypothesis_verdicts.csv")}
+    note = v["H6"]["note"]
+    assert v["H6"]["verdict"] == "NOT_EVALUABLE"
+    assert "does NOT fire" in note or "post-hoc withdrawal" in note.lower(), note
+    assert "circular" in note.lower()
+
+
+def test_h4_is_described_as_a_reporting_rate_not_a_validation_rate():
+    """p_adj and p_rep count what abstracts mention. Absence of a mention is
+    not evidence that replication did not happen."""
+    v = {r["hypothesis"]: r for r in load(ROOT /
+        "experiment/tables/table_hypothesis_verdicts.csv")}
+    note = v["H4"]["note"].lower()
+    assert "reporting rate" in note
+    assert "not evidence" in note or "never be written" in note
+
+
+def test_h1_does_not_claim_the_level_comparison_resolved_validation():
+    """Only levels 3 and 4 exist in this corpus and the adverse-reaction side
+    is four annotations, so equal top levels cannot separate the purposes."""
+    v = {r["hypothesis"]: r for r in load(ROOT /
+        "experiment/tables/table_hypothesis_verdicts.csv")}
+    note = v["H1"]["note"]
+    assert v["H1"]["verdict"] == "PARTIALLY_SUPPORTED"
+    assert "UNRESOLVED" in note or "unresolved" in note, note

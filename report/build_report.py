@@ -35,7 +35,7 @@ MODEL = "upstage/solar-pro4"
 CALL_TIMEOUT = 900
 
 SECTIONS = [
-    (1, "Abstract and Introduction", "1 Abstract and Introduction", 1.5),
+    (1, "Abstract and Introduction", "1 Abstract and Introduction", 1.2),
     (2, "Database Collection", "2 Database Collection", 2.0),
     (3, "Cross-Database Integration", "3 Cross-Database Integration", 1.5),
     (4, "Biological and Neurological Evidence",
@@ -48,9 +48,9 @@ SECTIONS = [
      "7 Psychiatric Relevance and Interindividual Variability", 2.0),
     (8, "Attempts, Errors and Improvements",
      "8 Attempts, Errors and Improvements", 1.0),
-    (9, "Discussion and Limitations", "9 Discussion and Limitations", 1.5),
-    (10, "Conclusion", "10 Conclusion", 0.5),
-    (11, "References", "11 References", 1.0),
+    (9, "Discussion and Limitations", "9 Discussion and Limitations", 1.8),
+    (10, "Conclusion", "10 Conclusion", 0.4),
+    (11, "References", "11 References", 1.2),
 ]
 WORDS_PER_PAGE = 420
 # Body text size. The 20-page cap is checked against the real page count, so
@@ -115,6 +115,18 @@ def build_prompt(num, title, section_key, pages):
             # earlier run leaked the literal label into the report body.
             lines.append(f"    (qualify this in your own words, never copy this "
                          f"line's wording or any label: {c['caveat']})")
+    if num in (1, 9, 10):
+        lines.append("")
+        lines.append("=== WHERE EACH THING IS SAID (do not repeat it) ===")
+        lines.append(
+            "Section 1 gives the verdicts as a COMPACT TALLY plus the two that "
+            "were lowered or withdrawn in the audit - no paragraph per "
+            "hypothesis and no metric values. Section 9 is the ONLY place that "
+            "argues each verdict with its metric and its caveats. Section 10 "
+            "states what the study establishes and what it cannot, with NO "
+            "metric values and NO per-hypothesis walkthrough. Writing the same "
+            "six verdicts out in all three places is the single biggest source "
+            "of wasted pages in this report; do not do it in your section.")
     if num in (9, 10):
         from collections import Counter as _C
         tally = _C(h["verdict"] for h in hyp)
@@ -187,6 +199,41 @@ def build_prompt(num, title, section_key, pages):
                      "and that the full machine-readable list with all 1,046 "
                      "retrieved records is in report/evidence/references.csv. "
                      "Do NOT read any file for this section.")
+    # In-text citations. The report listed 34 references and cited none of
+    # them in the body; these rows let a sentence name the publication that
+    # actually backs it.
+    if num in (5, 6, 7):
+        cf = load(EV / "citable_findings.csv")
+        ae = [r for r in cf if r["cite_role"] == "ADVERSE_REACTION_PAIR"]
+        neg = [r for r in cf if r["cite_role"] == "NEGATIVE_RESULT"]
+        seen, negs = set(), []
+        for r in neg:
+            if r["pmid"] not in seen:
+                seen.add(r["pmid"])
+                negs.append(r)
+        lines.append("")
+        lines.append("=== PUBLICATIONS YOU MAY CITE IN THE TEXT ===")
+        lines.append("Cite as (PMID nnnnnnnn) immediately after the sentence "
+                     "it supports. Cite 4-8 of these in this section.")
+        lines.append("-- adverse-reaction records --")
+        for r in ae:
+            lines.append(f"  PMID {r['pmid']}: gene {r['gene_symbol']}, "
+                         f"category {r['phenotype_category']}, "
+                         f"significance '{r['significance']}', "
+                         f"ancestry {r['population_ethnicity']}, "
+                         f"{r['pub_year']}")
+        lines.append("-- publications reporting a NON-significant result "
+                     "(counterexamples; cite at least two) --")
+        for r in negs[:10]:
+            lines.append(f"  PMID {r['pmid']}: gene {r['gene_symbol']}, "
+                         f"category {r['phenotype_category']}, "
+                         f"significance 'no', {r['pub_year']}")
+        lines.append("You may state ONLY what is listed for a PMID: its gene, "
+                     "its phenotype category, its stated significance, its "
+                     "ancestry and its year. Do NOT describe a study's "
+                     "design, sample size, effect size or conclusions - none "
+                     "of that is given here and inventing it is fabrication. "
+                     "Do not cite a PMID that is not on this list.")
     tabs = [r for r in load(EV / "table_registry.csv")
             if r["suggested_section"] == f"Section {num}"
             and r["priority"] == "RECOMMENDED"]
@@ -245,6 +292,41 @@ def build_prompt(num, title, section_key, pages):
         "13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. "
         "Those identifiers are internal bookkeeping and must not appear in the "
         "report.",
+        "14b. Distinctions found collapsed in the pre-submission audit. Each "
+        "is a separate fact; never merge the two halves:",
+        "   - BLOCKED (unreachable: ChEMBL, CTD, IUPHAR/BPS = 3) is NOT the "
+        "same as NOT_COLLECTED (5 of 19). gnomAD and NCBI BioProject were "
+        "reachable and were dropped by a scope decision. Never write 'three "
+        "databases were not collected'.",
+        "   - A record type with NO PMID field is NOT the same as a field left "
+        "empty. Reactome/KEGG, STRING and openFDA FAERS have no PMID field; "
+        "DailyMed HAS linked_pmid and it is empty in all 66 rows.",
+        "   - An axis whose conflict rate rises ABOVE the base of 0.833 made "
+        "disagreement worse. age_group (1.0) and cohort_size (0.933) increased "
+        "it. After the gate removed ancestry, study_design alone reduced it. "
+        "Never write that age_group reduced disagreement.",
+        "   - The cohort median is 164.5, not 164 and not 165: 110 reported "
+        "cohorts is an even count and the middle values are 164 and 165.",
+        "   - H2's population is the 5 variant-ADVERSE-REACTION pairs "
+        "(5/5 single-study, 100%). The all-category 41/45 covers 37 Efficacy "
+        "pairs and is context only, never H2's metric. Say that H2 rests on "
+        "five pairs.",
+        "   - H1: this corpus holds only evidence levels 3 and 4, and the "
+        "adverse-reaction side is 4 annotations. Equal top levels mean the "
+        "test CANNOT separate the purposes; the 'less validated' half is "
+        "UNRESOLVED. Do not present equal levels as a finding about quality.",
+        "   - ClinPGx evidence levels: 1A is the STRONGEST tier and 4 the "
+        "WEAKEST. This collection holds 47 annotations at level 3 and 3 at "
+        "level 4. By purpose: Toxicity = 4 annotations, ALL at level 3, none "
+        "at level 4. Efficacy = 43 annotations, 40 at level 3 and 3 at level "
+        "4. The three level-4 annotations are on the EFFICACY side. Never "
+        "write that the adverse-reaction side is at level 4.",
+        "   - H4: p_adj and p_rep are REPORTING rates over abstracts. Never "
+        "write that the associations were not replicated or not clinically "
+        "validated; write that the abstracts mostly do not state it.",
+        "   - H6: the pre-declared gate (fewer than 5 records on either side) "
+        "does NOT fire; both sides exceed it. Call the verdict a post-hoc "
+        "withdrawal of a circular test, not a gate being met.",
         "14. A [[figure]] or {{table}} marker goes on its OWN line, with a "
         "blank line before it. The sentence that introduces it must be a "
         "complete sentence that ends in a full stop - never end a sentence "
@@ -304,10 +386,23 @@ def generate(num, title, key, pages, log):
         mtime_utc=(datetime.fromtimestamp(target.stat().st_mtime, timezone.utc)
                    .isoformat() if ok else ""),
         status="OK" if ok else "FAILED",
-        stderr_excerpt=err[:200].replace("\n", " ")))
+        # OpenCode echoes absolute paths, which put the account name and the
+        # institution into a tracked log every time a section was generated.
+        stderr_excerpt=_depath(err[:200].replace("\n", " "))))
     (SEC / f"{num:02d}_stdout.log").write_text(out + "\n--- STDERR ---\n" + err,
                                                encoding="utf-8")
     return ok
+
+
+def _depath(s):
+    """Strip machine-specific absolute paths from text bound for a tracked file."""
+    for a, b in ((str(ROOT), "<PROJECT_ROOT>"),
+                 (str(ROOT).replace("\\", "/"), "<PROJECT_ROOT>"),
+                 (str(Path.home()), "<USER_HOME>"),
+                 (str(Path.home()).replace("\\", "/"), "<USER_HOME>")):
+        if a:
+            s = s.replace(a, b)
+    return re.sub(r"OneDrive - [^\\/\s\"']+", "OneDrive - <ORGANISATION>", s)
 
 
 def _extract_from_stdout(out):
@@ -395,7 +490,19 @@ def assemble():
     tnumbering = {k: i + 1 for i, k in enumerate(torder)}
     tplaced = set()
     n_tab = 0
-    MAX_TABLE_ROWS = 12
+    # 12 silently dropped one of the 13 databases from the coverage table and
+    # 7 of the 19 H5 strata. The limit now clears every table in use, so no
+    # row disappears without the caption saying so.
+    MAX_TABLE_ROWS = 20
+    # Columns carrying long prose are omitted rather than cut mid-word; the
+    # prose belongs in the body, and the caption names the file that has it.
+    VERBOSE_COLUMNS = {"note", "interpretation", "interpretation_note",
+                       "pre_declared_rule", "caveat", "evidence_files",
+                       "measured_outcome"}
+    # 200 cut H6's metric_value (229 chars) mid-sentence in the hypothesis
+    # table, which is the one table a reader checks first. Word wraps the
+    # cell, so the only cost of a higher limit is height.
+    CELL_CHARS = 320
 
     def emit_table(key):
         nonlocal n_tab
@@ -412,14 +519,27 @@ def assemble():
         if not data:
             return
         head, body = data[0], data[1:]
+        keep = [i for i, h_ in enumerate(head)
+                if h_.strip().lower() not in VERBOSE_COLUMNS]
+        dropped = [head[i] for i in range(len(head)) if i not in keep]
+        if keep and len(keep) < len(head):
+            head = [head[i] for i in keep]
+            body = [[r[i] for i in keep if i < len(r)] for r in body]
         truncated = len(body) > MAX_TABLE_ROWS
         body = body[:MAX_TABLE_ROWS]
         cap = doc.add_paragraph()
-        cr = cap.add_run(f"Table {tnumbering[key]}. {meta['purpose']}")
+        note_bits = []
+        if dropped:
+            note_bits.append(f"{', '.join(dropped)} omitted here")
+        cr = cap.add_run(
+            f"Table {tnumbering[key]}. {meta['purpose']}"
+            + (f" ({'; '.join(note_bits)}; full table in "
+               f"{meta['table_file']})" if note_bits else ""))
         cr.bold = True
         cr.font.size = Pt(CAPTION_PT)
         tb = doc.add_table(rows=1, cols=len(head))
         tb.style = "Light Grid Accent 1"
+        _repeat_header(tb.rows[0])
         for i, h in enumerate(head):
             c = tb.rows[0].cells[i]
             c.text = h.replace("_", " ")
@@ -430,7 +550,7 @@ def assemble():
         for r in body:
             cells = tb.add_row().cells
             for i, v in enumerate(r[:len(head)]):
-                cells[i].text = str(v)[:80]
+                cells[i].text = _clip(str(v), CELL_CHARS)
                 for pr in cells[i].paragraphs:
                     pr.paragraph_format.space_after = Pt(0)
                     for rn in pr.runs:
@@ -448,7 +568,9 @@ def assemble():
             return
         placed.add(key)
         n_fig += 1
-        doc.add_picture(str(FIG / f"{key}.png"), width=Inches(5.3))
+        # Narrower by 0.4 in: the figures stay legible and this buys the page
+        # headroom that keeping the body at 11 pt needs.
+        doc.add_picture(str(FIG / f"{key}.png"), width=Inches(4.9))
         doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
         cap = doc.add_paragraph()
         cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -573,6 +695,25 @@ def assemble():
     print(f"\n  -> report/report.docx  ({out.stat().st_size:,} bytes, "
           f"{n_fig} figures and {n_tab} tables embedded)")
     return out, n_fig
+
+
+def _repeat_header(row):
+    """Mark a header row so Word repeats it on every page the table spans."""
+    from docx.oxml.ns import qn
+    from docx.oxml import OxmlElement
+    trPr = row._tr.get_or_add_trPr()
+    el = OxmlElement("w:tblHeader")
+    el.set(qn("w:val"), "true")
+    trPr.append(el)
+
+
+def _clip(s, n):
+    """Shorten to n characters on a word boundary, never mid-word."""
+    s = s.strip()
+    if len(s) <= n:
+        return s
+    cut = s[:n].rsplit(" ", 1)[0]
+    return (cut or s[:n]) + "\u2026"
 
 
 def _clean(s):

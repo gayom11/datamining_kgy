@@ -74,7 +74,9 @@ def main():
         except Exception:
             continue
         # Both checkers carry the detection pattern itself.
-        if p.name in ("sanitize_paths.py", "check_submission.py"):
+        # These three carry the detection pattern itself.
+        if p.name in ("sanitize_paths.py", "check_submission.py",
+                      "build_report.py"):
             continue
         # The replacement text itself contains "OneDrive - ", and notes that
         # explain the placeholder mention the bare prefix; matching either

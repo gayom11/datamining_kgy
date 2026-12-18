@@ -1,45 +1,37 @@
 ## 7. Psychiatric Relevance and Interindividual Variability
 
-This section examines two properties of the assembled evidence: how much psychiatric relevance is documented across the databases, and how much interindividual variability can be described from the available pharmacogenomic and safety records. Neither property is treated as a basis for clinical recommendation.
+### 7.1 Pharmacogenomic gene set and drug target overlap
 
-### 7.1 Recorded psychiatric relevance
+Of the 42 genes studied pharmacogenomically for methylphenidate, only three belong to the ADHD-associated gene set, and among those three only SLC6A2 is itself a drug target (PMID 23771192; PMID 23526481; PMID 23952191). Being an ADHD medication is not treated as evidence of psychiatric gene relevance; the small overlap is a descriptive observation, not a quality judgment.
 
-The psychiatric-relevance picture is built from what the databases record, not from the fact that methylphenidate is used for attention-deficit/hyperactivity disorder.
+### 7.2 Recorded psychiatric relations and their limits
 
 [[fig_disease_association]]
 
-Of the 42 pharmacogenomically studied genes, 3 belong to the ADHD-associated gene set, and only one of those is recorded as a drug target: SLC6A2. The study does not treat the indication itself as evidence of a gene-disease relationship, so a medication's clinical use is not taken as a substitute for the database-recorded associations examined here. The drug's indication is therefore a contextual fact rather than one of the relations counted in this section.
+Recorded psychiatric relations in this corpus are observational associations, not causal or functional claims. Pathway membership is descriptive and is not presented as a causal relationship. The adverse-reaction side of the corpus holds four annotations, all at evidence level 3; none are at level 4. The efficacy side holds 43 annotations, 40 at level 3 and 3 at level 4. Because this corpus holds only evidence levels 3 and 4 and the adverse-reaction side is restricted to level 3, the two purposes carry equal top evidence levels, so the stratification test cannot separate them by validation tier; the "less validated" half is UNRESOLVED. This is a structural feature of the collected evidence, not a finding about the relative quality of the two bodies of literature.
 
-### 7.2 Between-study heterogeneity and the H5 stratification test
+### 7.3 H5 stratification: missingness gate and evaluable axes
 
-The pharmacogenomic record is internally heterogeneous. The structure behind the H5 stratification test is shown in
-
-[[fig_pgx_evidence_matrix]]
-
-and summarised in the conflict-rate table below.
+The pre-declared H5 axis test required a record of study ancestry for each pharmacogenomic record. Study ancestry is unrecorded for 95 of 111 records (86%), which triggered the pre-declared greater-than-50% missingness gate and excluded the ancestry axis from the H5 verdict even though it showed the largest reduction in disagreement among the candidate axes. After the gate removed ancestry, three evaluable axes remained. The base conflict rate over the six evaluable groups was 0.833. By axis, the mean conflict rate was 0.583 for ancestry, 0.933 for cohort_size, 0.667 for study_design, and 1.0 for age_group. Two axes were below the base value and reduced disagreement: ancestry at 0.583 and study_design at 0.667. Two axes rose above the base and increased disagreement: cohort_size at 0.933 and age_group at 1.0. Age_group is 1.0 and cohort_size is 0.933 against a base of 0.833, so both increased disagreement; age_group did not reduce it. After the missingness gate removed ancestry, study_design is the only remaining axis that reduced disagreement, and that single axis satisfies the pre-declared "at least one axis" condition.
 
 {{table_h5_stratification}}
 
-Study ancestry is unrecorded for most pharmacogenomic study records. Across the 111 study records, 95 (86%) carry no ancestry information. This triggered the pre-declared missingness gate, which excludes any axis with more than 50% missing values from the H5 verdict, so ancestry is absent from the H5 analysis even though it showed the largest reduction in disagreement. The exclusion follows the pre-specified rule rather than a selective choice of axis.
+[[fig_pgx_evidence_matrix]]
 
-Reported cohort sizes are small. They range from n = 1 to 879, with a median of 164, and were reported for 110 of the 111 records. A single small cohort can carry substantial weight in a finding that rests on one publication, which is relevant because most gene × phenotype pairs in this dataset rest on a single publication.
+The conflict rate measures disagreement between study results and is not an agreement rate or a concordance rate. A value above 0.833 means a stratification made the between-study disagreement worse, not better.
 
-### 7.3 H5 verdict and its fragility
+### 7.4 Cohort size and individual-level prediction
 
-The H5 verdict is SUPPORTED on the available groups, but the support rests on a small number of evaluable strata. After the ancestry axis was excluded by the missingness gate, the remaining evaluable axes were cohort_size, study_design, and age_group. The base disagreement rate over the six evaluable groups was 0.833. The axes that reduced disagreement were study_design and age_group, with study_design contributing the larger reduction. The conflict rate measures disagreement between study results, not agreement or concordance.
+Reported cohort sizes are small. Across 110 records with a reported cohort size, values range from 1 to 879, with a median of 164.5. The median is 164.5 rather than 164 or 165 because 110 reported cohorts is an even count and the middle values are 164 and 165. Patient-level genotype-plus-outcome data were not available, which is a structural limit on the present analysis and not an analytical choice. No individual-level risk prediction was therefore performed or claimed. This is a limitation of the available data, not a conclusion about what prediction would or would not be possible with other data.
 
-The verdict should not be read as a robust effect. Only six groups are evaluable, so the stratification is fragile by design, and the ancestry axis, which would otherwise have been the most informative, is unavailable. The result describes a pattern within the available data rather than a general claim about how methylphenidate pharmacogenomic findings vary across populations.
+### 7.5 Heterogeneous signals and non-significant counterexamples
 
-### 7.4 Interindividual variability and the limit on individual risk prediction
+The pharmacogenomic literature on methylphenidate contains both reported associations and null findings. Among adverse-reaction records, some report a significant association and some do not, and several records state their significance as not stated rather than yes or no. For the category "Toxicity," the genes ABCB1 (PMID 23771192, 2013), DRD1 (PMID 23952191, 2013), DRD3 (PMID 23856854, 2014), and DRD2 (PMID 26810137, 2017) appear in records that report a significant association or a not-stated significance; DRD1 also appears in a record that reports a non-significant result (PMID 23952191, 2013). CYP2D6 appears in a dosage and toxicity record with significance not stated (PMID 23526481, 2013). None of these records carry a recorded ancestry except one DRD1 record on the European ancestry, and several carry an unknown ancestry.
 
-Individual-level risk prediction is not possible with the available data and was not performed. Patient-level genotype-plus-outcome data were not available, which is a structural limit, not an analytical choice. The study therefore does not produce a tool, score, or model that could be applied to a specific person.
+Countervailing null results appear for other genes. For the category "Efficacy," ADGRL3 appears in non-significant records from 2014, 2015, 2017, and 2018 (PMID 25229170; PMID 25989180; PMID 28871191; PMID 29230023). ADRA2A appears in non-significant efficacy records from 2007, 2011, 2013, and two from 2016 (PMID 17283289; PMID 21103886; PMID 23609393; PMID 27091191; PMID 27482244). ALDH1L1 appears in a non-significant efficacy record from 2018 (PMID 29382897). These are counterexamples; citing them does not imply that the corresponding positive reports are disproved, and no study-level design, sample size, or effect size is recorded here and therefore cannot be restated.
 
-This limitation matters because the heterogeneity findings above are descriptive of between-study patterns. A between-study pattern is not the same thing as a patient-level prediction, and the absence of patient-level data means that the descriptions in this section cannot be turned into individualized forecasts without additional data that were not collected here.
+Between-study heterogeneity is visible in the H5 stratification pattern and in the mix of significant and non-significant records for the same gene and phenotype category. This heterogeneity is a property of the collected records, not a judgment that methylphenidate pharmacogenomics is inconsistent or consistent overall.
 
-### 7.5 Cohort-level and ancestry-related limits on generalizability
+### 7.6 Reporting of correction and replication in the literature
 
-Cohort sizes vary widely, and the small median means that many findings come from studies with limited power. Ancestry is missing for most records, so the genetic background of the studied populations cannot be reconstructed from this dataset. Together, these limits mean that any apparent consistency or inconsistency across studies has to be interpreted carefully. The H5 result reflects what can be tested with the recorded fields; it does not overcome the missing ancestry information or the small cohorts on its own.
-
-### 7.6 Summary
-
-The databases record a substantial number of pharmacogenomic studies for methylphenidate, but the psychiatric relevance of those records is constrained by several facts. The drug's indication is not treated as a database-recorded relation. Only 3 of the 42 studied genes fall within the ADHD-associated gene set, and only one of those is a drug target: SLC6A2. The pharmacogenomic records are internally heterogeneous, with ancestry missing for 95 of 111 records and cohort sizes ranging from 1 to 879, median 164. The H5 verdict is SUPPORTED but rests on a small number of groups and excludes the ancestry axis under the pre-declared missingness gate. Individual-level risk prediction is structurally impossible here and was not performed.
+Of the abstracts examined in the collected pharmacogenomic literature, most do not mention multiple-testing correction and most do not mention replication. These are reporting rates over abstracts, not statements about whether the underlying associations were or were not replicated or clinically validated. A low share of abstracts mentioning p_adj means few abstracts state multiple-testing correction; a low share mentioning p_rep means few abstracts state replication. This pattern is a limitation of what the abstracts report and is not evidence about the truth of any individual association.

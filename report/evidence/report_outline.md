@@ -79,7 +79,7 @@ State that R04 is not satisfied (claim C22).
 ### 7. Psychiatric Relevance and Interindividual Variability — claims C16–C19
 B01: relations that databases record, not the drug's indication. Of 42
 pharmacogenomically studied genes, 3 are in the ADHD gene set and 1 is a target.
-B02: ancestry unrecorded for 86%; cohorts n = 1–879, median 165; the ancestry
+B02: ancestry unrecorded for 86%; cohorts n = 1–879, median 164.5; the ancestry
 axis was excluded by the pre-declared missingness gate; H5 rests on 6 groups and
 is fragile. State plainly that individual risk prediction is structurally
 impossible here and was not attempted.

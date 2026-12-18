@@ -1,37 +1,37 @@
-Section 1 written to `report/sections/01_section.md`. It covers compound identity and verification, the research question, database reachability/blocked status, the Q02 truncation, cross-database integration snapshot, all six hypotheses with pre-declared thresholds and audited verdicts, and the negative/non-evaluable results and safety-boundary exclusions.
+Let me read more source files to get the verified facts.
+The file has been written. 1021 words.
+
+`report/sections/01_section.md` now contains:
+- Compound identity and verification (CID 4158, INCB Green List PM 007, Schedule II, CAS 113-45-1, stereochemistry caveat)
+- The research question: not "what does methylphenidate do" but how much independent, traceable evidence exists across databases
+- Database collection summary: 16/14/13 reachable/collected/in-table, with the BLOCKED vs NOT_COLLECTED distinction, Q02 truncation
+- Integration overview: 3,886 rows, 3,942 inputs, Track A/B overlap 3 genes Jaccard 0.0085, 351 unmatched preserved
+- All six hypotheses stated with pre-declared thresholds and verdict categories
+- All six verdicts given as a compact tally: H1 PARTIALLY_SUPPORTED, H2 SUPPORTED, H3 PARTIALLY_SUPPORTED, H4 SUPPORTED, H5 SUPPORTED, H6 NOT_EVALUABLE
+- The two lowered/withdrawn verdicts noted explicitly (H3 lowered from SUPPORTED to PARTIALLY_SUPPORTED; H6 withdrawn from SUPPORTED to NOT_EVALUABLE)
+- Negative results: 41/45 single-study pairs, 5/5 adverse-reaction pairs single-study, 29 significant/64 non-significant/18 not stated of 111 records
+- Structural limits: ancestry unrecorded 95/111, no individual-level risk prediction, safety scope exclusions
 
 --- STDERR ---
 [0m
 > build · solar-pro4
 [0m
-[0m✱ [0mGlob "**/SKILL.md"[90m in . · 1 match[0m
-[0m✱ [0mGlob "**/01_section.md"[90m in . · 0 matches[0m
 [0m→ [0mRead skill/evidence-report/SKILL.md
+[0m→ [0mRead report/sections/01_section.md[90m [limit=5][0m
 [0m→ [0mRead report/evidence/report_evidence.json
 [0m→ [0mRead report/evidence/hypothesis_summary.csv
 [0m→ [0mRead report/evidence/report_outline.md
-[0m→ [0mRead report/evidence/claim_evidence_map.csv
-[0m→ [0mRead docs/research_questions.md
-[0m
-[0m# [0mTodos
-[✓] Read all verified evidence files needed for Section 1
-[•] Write section 1 Abstract and Introduction to report/sections/01_section.md
-[0m
-[0m→ [0mRead docs/project_scope.md
-[0m→ [0mRead docs/decision_log.md
-[0m
-[0m$ [0mmkdir -p report/sections
-(no output)
+[0m→ [0mRead report/sections/01_section.md
 [0m
 [0m← [0mWrite report/sections/01_section.md
 Wrote file successfully.
 [0m
-[0m$ [0mwc -w report/sections/01_section.md
-842 report/sections/01_section.md
+[0m$ [0mwc -w "report/sections/01_section.md"
+1021 report/sections/01_section.md
 [0m
-[0m→ [0mRead report/sections/01_section.md
+[0m← [0mWrite report/sections/01_section.md
+Wrote file successfully.
 [0m
-[0m# [0mTodos
-[✓] Read all verified evidence files needed for Section 1
-[✓] Write section 1 Abstract and Introduction to report/sections/01_section.md
+[0m$ [0mwc -w "report/sections/01_section.md"
+1021 report/sections/01_section.md
 [0m

@@ -12,7 +12,7 @@ Do not write any other file. Do not modify any existing file.
 
 === VERIFIED FACTS YOU MAY USE (nothing else is permitted) ===
 - [C20] Errors found and corrected during the study, including two that changed a hypothesis verdict.
-    VALUE: 40 logged attempts; H3 and H6 verdicts lowered in the final audit
+    VALUE: 43 logged attempts; H3 and H6 verdicts lowered in the final audit
 
 Read experiment/attempt_log.md and select 5-7 real entries. You MUST include A-026, A-028, A-027 and the PMC-versus-PMID identifier fix. Present them as quality control that changed results. Do not invent entries, and do not attach a number or consequence to an entry that the log does not record for it.
 The PMC-versus-PMID fix, stated correctly: ClinPGx returns a literature object whose crossReferences array lists 'PubMed Central' BEFORE 'PubMed'. The extraction code matched any resource name beginning with 'pubmed', so for 18 of 60 identifiers it captured the PMC accession instead of the PMID. A PMC accession is not a PMID, so one publication could be counted as two and every unique-publication denominator was at risk. The fix matched the resource name exactly and required the value to be numeric; the correct PMID was already present in the same array, so no new network request was needed. After the fix all 60 identifiers were numeric PMIDs, H4 abstract coverage rose from 33% to 53% (20 to 32 assessable abstracts), p_adj moved from 0.150 to 0.125, and 197 of 197 DOIs were captured. This fix has NOTHING to do with the 351 unmatched identifier links - do not connect the two.
@@ -38,6 +38,16 @@ The PMC-versus-PMID fix, stated correctly: ClinPGx returns a literature object w
 11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
 12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
 13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
+14b. Distinctions found collapsed in the pre-submission audit. Each is a separate fact; never merge the two halves:
+   - BLOCKED (unreachable: ChEMBL, CTD, IUPHAR/BPS = 3) is NOT the same as NOT_COLLECTED (5 of 19). gnomAD and NCBI BioProject were reachable and were dropped by a scope decision. Never write 'three databases were not collected'.
+   - A record type with NO PMID field is NOT the same as a field left empty. Reactome/KEGG, STRING and openFDA FAERS have no PMID field; DailyMed HAS linked_pmid and it is empty in all 66 rows.
+   - An axis whose conflict rate rises ABOVE the base of 0.833 made disagreement worse. age_group (1.0) and cohort_size (0.933) increased it. After the gate removed ancestry, study_design alone reduced it. Never write that age_group reduced disagreement.
+   - The cohort median is 164.5, not 164 and not 165: 110 reported cohorts is an even count and the middle values are 164 and 165.
+   - H2's population is the 5 variant-ADVERSE-REACTION pairs (5/5 single-study, 100%). The all-category 41/45 covers 37 Efficacy pairs and is context only, never H2's metric. Say that H2 rests on five pairs.
+   - H1: this corpus holds only evidence levels 3 and 4, and the adverse-reaction side is 4 annotations. Equal top levels mean the test CANNOT separate the purposes; the 'less validated' half is UNRESOLVED. Do not present equal levels as a finding about quality.
+   - ClinPGx evidence levels: 1A is the STRONGEST tier and 4 the WEAKEST. This collection holds 47 annotations at level 3 and 3 at level 4. By purpose: Toxicity = 4 annotations, ALL at level 3, none at level 4. Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are on the EFFICACY side. Never write that the adverse-reaction side is at level 4.
+   - H4: p_adj and p_rep are REPORTING rates over abstracts. Never write that the associations were not replicated or not clinically validated; write that the abstracts mostly do not state it.
+   - H6: the pre-declared gate (fewer than 5 records on either side) does NOT fire; both sides exceed it. Call the verdict a post-hoc withdrawal of a circular test, not a gate being met.
 14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
 
 Write report/sections/08_section.md now.

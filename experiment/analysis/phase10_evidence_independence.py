@@ -145,6 +145,16 @@ def main():
     single = sum(1 for r in prows if r["n_unique_pmids"] <= 1)
     frac_single = single / len(prows) if prows else 0
 
+    # H2's pre-declared metric is the "variant-adverse-reaction pair", not
+    # every gene x phenotype pair. Of the pairs assembled here only a handful
+    # carry a Toxicity category; the rest are Efficacy, Metabolism/PK or
+    # Dosage. Reporting the all-category fraction as H2's metric answered a
+    # different question from the one declared, on a population that is
+    # mostly efficacy. Both are computed; H2 must use the adverse-reaction one.
+    ae_rows = [r for r in prows if "Toxicity" in (r["phenotype_category"] or "")]
+    ae_single = sum(1 for r in ae_rows if r["n_unique_pmids"] <= 1)
+    frac_single_ae = ae_single / len(ae_rows) if ae_rows else None
+
     # ---------------- H4: correction and replication reporting ---------------
     pgx_pmids = sorted(all_pmids)
     covered = [p for p in pgx_pmids if p in abstracts]
@@ -285,6 +295,14 @@ def main():
         r_dup=round(r_dup, 3), cohort_keys=len(cohort_keys),
         pairs=len(prows), single_study_pairs=single,
         frac_single_study=round(frac_single, 3),
+        # H2 metric population (pre-declared): variant-adverse-reaction pairs
+        ae_pairs=len(ae_rows), ae_single_study_pairs=ae_single,
+        frac_single_study_ae=(round(frac_single_ae, 3)
+                              if frac_single_ae is not None else None),
+        ae_pair_categories=dict(Counter(
+            r["phenotype_category"] for r in ae_rows)),
+        all_pair_categories=dict(Counter(
+            r["phenotype_category"] for r in prows)),
         concordance=dict(conc), replication=dict(rs),
         h1_ae_pmids=len(ae), h1_eff_pmids=len(eff),
         h1_ratio=round(ratio_h1, 3) if ratio_h1 is not None else "NOT_EVALUABLE",
@@ -295,6 +313,10 @@ def main():
         evidence_level_distribution=dict(lvl))
     (TAB / "_phase10_summary.json").write_text(json.dumps(summary, indent=1),
                                                encoding="utf-8")
+    print(f"\n  H2 population: adverse-reaction pairs={len(ae_rows)} "
+          f"single-study={ae_single} "
+          f"({'NOT_EVALUABLE' if frac_single_ae is None else f'{frac_single_ae:.1%}'})"
+          f"   all-category context: {single}/{len(prows)}")
     print(f"\n  R_dup = {r_dup:.3f}   pairs={len(prows)}  "
           f"single-study={single} ({frac_single:.1%})")
     print(f"  H1 ratio AE/Eff PMIDs = {summary['h1_ratio']}  "

@@ -216,3 +216,45 @@ Ensembl은 `ENSG` ↔ NCBI Gene ID **식별자 교차 매핑 목적으로만** �
 - 자동 검증 **22건 중 21 PASS / 1 INFO(D13) / 0 FAIL** (A01~A04 감사 항목 4건 신규 포함)
 - pytest **20/20 passed** (회귀 가드 4건 신규 포함)
 - 전체 분석 파이프라인 재실행 후 판정 6건 모두 동일하게 재현
+
+
+---
+
+# 제출 전 통합 감사 (2026-12-18, 2차)
+
+1차 감사(H3·H6 판정 하향, PMC/PMID 수정)에 이어 수집 단위·모집단·해석 범위를
+재점검했다. **가설 판정은 하나도 변경되지 않았다.** 유리한 방향의 기준 변경은
+하지 않았으며, H2는 오히려 근거 기반이 축소되었다.
+
+## 확인 결과
+
+| 항목 | 판정 | 근거 |
+|---|---|---|
+| 접근 불가 DB 수 | **오류 실재** | `access_status=BLOCKED` 3개와 `actual_collection_status=NOT_COLLECTED` 5개는 다른 집합. gnomAD·NCBI BioProject는 접근 가능했으나 범위 축소로 미수집 |
+| 코호트 중앙값 | **오류 실재** | 110개(짝수)의 중앙값은 **164.5**. `int()` 절단이 164를, 수기 문서가 165를 만들었다 |
+| 분석 단위·분모 | **서술 미흡** | 50 / 111 / 197 / 45 / 60 / 247 / 93 / 32를 절별로 명시하도록 보강 |
+| DailyMed PMID | **오류 실재** | `linked_pmid` **열 존재**, 66행 전부 NA = **결측**. 필드 부재는 Reactome/KEGG·STRING·FAERS 3종뿐 |
+| study_design / age_group | **오류 실재** | base 0.833 대비 age_group 1.0·cohort_size 0.933은 **증가**. 감소 축은 study_design 하나 |
+| H1 근거등급 | **과잉해석 실재** | 코퍼스가 level 3·4뿐이고 이상반응 쪽 4건은 **전부 level 3**, level 4는 Efficacy 쪽. 동률은 **등급으로 구분 불가**를 뜻하며 "less validated"는 **UNRESOLVED** |
+| **H2 모집단** | **오류 실재 (중대)** | 사전 기준은 "**변이-이상반응** 쌍"인데 전체 45쌍(37개가 Efficacy)을 썼다. 재산출: **이상반응 쌍 5/5 = 100%**. 판정 SUPPORTED 유지, **근거는 5쌍** |
+| H4 해석 | **과잉해석 실재** | `p_adj`·`p_rep`은 **보고율**. 초록 미언급은 재현·검증 부재의 증거가 아니다 |
+| H6 일관성 | **서술 오류 실재** | 사전 게이트("한쪽 < 5건")는 양쪽 초과로 **미작동**. 이 판정은 순환 지표의 **사후 철회**이지 규칙 충족이 아니다 |
+
+## 판정 불변 확인
+
+| 가설 | 1차 감사 후 | 2차 감사 후 |
+|---|---|---|
+| H1 | PARTIALLY_SUPPORTED | PARTIALLY_SUPPORTED |
+| H2 | SUPPORTED (41/45) | SUPPORTED (**5/5 이상반응 쌍**) |
+| H3 | PARTIALLY_SUPPORTED | PARTIALLY_SUPPORTED |
+| H4 | SUPPORTED | SUPPORTED |
+| H5 | SUPPORTED | SUPPORTED |
+| H6 | NOT_EVALUABLE | NOT_EVALUABLE |
+
+## 재발 방지
+
+회귀 테스트 8건을 추가했다 (총 20 → **28**). 각 구분을 테스트가 고정한다:
+H2 모집단, 중앙값 비절단, 갈등 증가 축, DailyMed 필드/결측, BLOCKED 대 미수집,
+H6 사후 철회 표기, H4 보고율 표기, H1 UNRESOLVED 표기.
+
+보고서 검증도 21 → **28개**로 늘었다 (본문 인용 존재·인용 실재 검사 추가).

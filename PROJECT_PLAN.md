@@ -3,10 +3,16 @@
 연구 제목: Multi-Database Integration of Neurological Adverse Reactions, Drug Interaction Evidence, and Pharmacogenomic Safety of Methylphenidate
 작성일: 2026-12-18
 
-**현재 상태: Phase 0~15 실행 완료.**
-Phase 14는 Solar Pro4(`upstage/solar-pro4`)로 보고서 본문을 실제 생성하고 검증 21/21 통과,
-Phase 15는 파이프라인 재현 29/29 일치 및 제출 점검 11/11 통과.
-**GitHub 원격 저장소 생성 및 push만 사용자 승인 대기 상태다.**
+**현재 상태: Phase 0~15 실행 완료. 제출 전 통합 감사 완료 (2026-12-18).**
+
+- Phase 14: 본문 전량 Solar Pro4(`upstage/solar-pro4`) 생성, **19쪽**(본문 11pt),
+  그림 9 / 표 11, 본문 인용 15건. 보고서 검증 **28/28 PASS**.
+- Phase 15: 파이프라인 재현 **29/29 값 일치**, 제출 점검 **12/12 PASS**,
+  회귀 테스트 **28 passed**, 분석 검증 22건 중 **21 PASS / 1 INFO / 0 FAIL**.
+- GitHub: 사용자 승인 후 `github.com/gayom11/datamining_kgy`에 push 완료.
+- 제출 전 감사에서 수집 단위·모집단·방향 오류 **9건을 수정**했고
+  **가설 판정은 하나도 바뀌지 않았다** (`experiment/attempt_log.md` A-041).
+  H2는 선언된 모집단으로 재산출하여 근거 기반이 45쌍에서 **5쌍으로 축소**되었다.
 
 공통 규칙은 `AGENTS.md`, 안전 범위는 `docs/project_scope.md`, 요구사항 추적은 `docs/requirements_traceability.csv`를 따른다.
 

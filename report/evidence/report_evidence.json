@@ -66,6 +66,20 @@
   "pairs": 45,
   "single_study_pairs": 41,
   "frac_single_study": 0.911,
+  "ae_pairs": 5,
+  "ae_single_study_pairs": 5,
+  "frac_single_study_ae": 1.0,
+  "ae_pair_categories": {
+   "Dosage;Toxicity": 1,
+   "Toxicity": 4
+  },
+  "all_pair_categories": {
+   "Efficacy": 37,
+   "Metabolism/PK": 2,
+   "Dosage;Toxicity": 1,
+   "Toxicity": 4,
+   "Dosage;Metabolism/PK": 1
+  },
   "concordance": {
    "CONFLICTING": 5,
    "ALL_POSITIVE": 6,
@@ -125,7 +139,7 @@
    "case/control;prospective": 1
   },
   "cohort_size_reported": 110,
-  "cohort_size_median": 164,
+  "cohort_size_median": 164.5,
   "cohort_size_min": 1,
   "cohort_size_max": 879,
   "base_conflict_rate": 0.833,
@@ -140,6 +154,11 @@
    "ancestry": 0.583,
    "study_design": 0.667
   },
+  "axes_increasing_conflict": {
+   "cohort_size": 0.9333333333333332,
+   "age_group": 1.0
+  },
+  "axes_no_change": {},
   "individual_prediction": "NOT_PERFORMED_STRUCTURALLY_IMPOSSIBLE"
  },
  "phase9": {
@@ -177,7 +196,7 @@
    "verdict": "PARTIALLY_SUPPORTED",
    "metric_value": "N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3",
    "pre_declared_rule": "SUPPORTED iff ratio<0.5 AND L_ae strictly lower than L_eff",
-   "interpretation_note": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up.",
+   "interpretation_note": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. The level comparison carries almost no resolving power. In ClinPGx, level 1A is the strongest tier and level 4 the weakest; this whole collection sits in the two weakest, with 47 annotations at level 3 and 3 at level 4. The EXACT split by purpose is: Toxicity = 4 annotations, ALL at level 3 (none at level 4); Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are therefore on the EFFICACY side, not the adverse-reaction side. Equal top levels (both 3) therefore show that this corpus cannot separate the two purposes by evidence level - NOT that the two bodies of evidence are equally validated. The 'less validated' half of the hypothesis is UNRESOLVED, not refuted.",
    "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
    "status": "CONFIRMATORY"
   },
@@ -185,9 +204,9 @@
    "hypothesis": "H2",
    "statement": "Independent replication of methylphenidate adverse-reaction pharmacogenomic findings is limited.",
    "verdict": "SUPPORTED",
-   "metric_value": "41/45 pairs single-study = 91.1%",
-   "pre_declared_rule": "SUPPORTED iff >=70% of pairs rest on <=1 unique publication",
-   "interpretation_note": "Denominator: 45 DISTINCT (gene symbol x phenotype category) pairs derived from the 111 ClinPGx study-parameter records - not 45 studies and not 45 records. Counting by cohort signature instead of publication gives 39/45 single-source pairs, so the verdict does not depend on which of the two units is used.",
+   "metric_value": "5/5 adverse-reaction pairs single-study = 100.0%",
+   "pre_declared_rule": "SUPPORTED iff >=70% of variant-ADVERSE-REACTION pairs rest on <=1 unique publication; NOT_EVALUABLE below 3 such pairs",
+   "interpretation_note": "Denominator: the 5 DISTINCT (gene symbol x phenotype category) pairs whose category includes Toxicity, derived from the 111 ClinPGx study-parameter records - not studies and not records. The all-category figure is 41/45 (91.1%), but 40 of those pairs are Efficacy, Metabolism/PK or Dosage and are NOT adverse-reaction evidence, so that figure is context and not this hypothesis's metric. The declared gate (>=3 pairs) is met at 5, but 5 is a very small basis and the verdict must be read accordingly. Counting by cohort signature across all categories gives 39/45 single-source pairs.",
    "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
    "status": "CONFIRMATORY"
   },
@@ -207,7 +226,7 @@
    "verdict": "SUPPORTED",
    "metric_value": "p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)",
    "pre_declared_rule": "SUPPORTED iff p_rep<0.5 OR p_adj<0.5; NOT_EVALUABLE if <5 assessable",
-   "interpretation_note": "Abstract-level detection only: a full text may report correction without saying so in the abstract, so this is a lower bound on reporting.",
+   "interpretation_note": "p_adj and p_rep are REPORTING rates, as the pre-declared metric names them: the share of abstracts that MENTION multiple-testing correction or replication. They measure what abstracts say, not what the studies did. A full text may report correction without saying so in the abstract, so these are lower bounds on reporting. Absence of a mention is NOT evidence that replication or clinical validation did not occur, and this verdict must never be written as 'these associations were not replicated'. What it supports is narrower: the assembled abstracts mostly do not state that correction or replication was done.",
    "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
    "status": "CONFIRMATORY"
   },
@@ -227,7 +246,7 @@
    "verdict": "NOT_EVALUABLE",
    "metric_value": "confirmatory metric not computable (directness is assigned from source type); exploratory post-hoc: mechanistic 28.5% (n=555) vs clinical-safety 0.0% (n=124), signed difference -28.5% - OPPOSITE to the direction the rule requires",
    "pre_declared_rule": "SUPPORTED iff the mechanistic DIRECT share is >=20 percentage points LOWER than the clinical-safety share (directional)",
-   "interpretation_note": "NOT_EVALUABLE on two independent grounds. First, the pre-declared metric is circular: evidence_directness is derived from the source type being compared. Second, the post-hoc replacement is confounded by record schema - DailyMed, FAERS, Reactome and STRING records have no PMID field at all, so their 0% is a property of the format, not of the evidence. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn.",
+   "interpretation_note": "NOT_EVALUABLE on two independent grounds, NEITHER of which is the pre-declared gate. The declared NOT_EVALUABLE condition was 'fewer than 5 records on either side'; both sides exceed it (mechanistic n=555, clinical-safety n=124), so that gate does NOT fire. This verdict is a POST-HOC WITHDRAWAL of the test, recorded as such, not a rule-satisfied outcome. First ground: the pre-declared metric is circular, because evidence_directness is derived from the source type being compared, so the comparison restates its own definition. Second ground: the post-hoc replacement metric is confounded by record schema. Reactome/KEGG pathway, STRING interaction and openFDA FAERS records have NO PMID field at all; DailyMed label sections DO have linked_pmid but it is empty in all 66 rows. Only the first three make a 0% rate a property of the format. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn. H6 is not counted as a passed hypothesis.",
    "evidence_file": "experiment/tables/table_hypothesis_verdicts.csv",
    "status": "CONFIRMATORY_NOT_EVALUABLE_PLUS_POST_HOC_EXPLORATORY"
   }
@@ -244,10 +263,10 @@
   {
    "claim_id": "C02",
    "section": "2 Database Collection",
-   "claim": "ChEMBL, CTD and IUPHAR/BPS were not collected and are recorded as BLOCKED.",
-   "value": "3 blocked",
+   "claim": "Three databases were unreachable and recorded as BLOCKED; two more were reachable but deliberately left uncollected, so five of nineteen yielded no records.",
+   "value": "BLOCKED (unreachable) 3: ChEMBL, CTD, IUPHAR/BPS. Reachable but NOT_COLLECTED by scope decision 2: gnomAD, NCBI BioProject. NOT_COLLECTED total = 5 of 19.",
    "evidence_files": "config/database_registry.csv;docs/feasibility_report.md",
-   "caveat": "ChEMBL returned HTTP 500/504 from the API while its website returned 200, indicating a server-side gateway fault. Its role was covered by PubChem BioAssay; ChEMBL's unit-normalised activity values were not obtained."
+   "caveat": "Do not write that three databases were not collected: three were BLOCKED, five were not collected. gnomAD and NCBI BioProject were reachable and were dropped by a scope decision, which is a different fact from an access failure. ChEMBL returned HTTP 500/504 from the API while its website returned 200, indicating a server-side gateway fault. Its role was covered by PubChem BioAssay; ChEMBL's unit-normalised activity values were not obtained."
   },
   {
    "claim_id": "C03",
@@ -332,10 +351,10 @@
   {
    "claim_id": "C13",
    "section": "6 Existing Clinical Safety Evidence",
-   "claim": "Label sections and FAERS aggregates carry no PMID field in their source schema, so a zero publication-traceability rate reflects record format, not absence of evidence.",
-   "value": "4 of 6 evidence classes have no PMID field",
+   "claim": "A zero publication-traceability rate has two different causes that must not be merged: some record types have no PMID field at all, while DailyMed has the field and leaves it empty.",
+   "value": "NO PMID FIELD (3 classes): Reactome/KEGG pathway 21 rows, STRING interaction 260 rows, openFDA FAERS aggregate 58 rows. FIELD PRESENT BUT EMPTY IN EVERY ROW (1 class): DailyMed label section, linked_pmid empty in all 66 rows. POPULATED (2 classes): PubChem BioAssay 158/274, ClinPGx 197/197.",
    "evidence_files": "experiment/tables/table_pmid_schema_availability.csv;experiment/tables/table_evidence_traceability.csv",
-   "caveat": "This is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE."
+   "caveat": "Do NOT write that DailyMed has no PMID field: it has linked_pmid and every value is NA. An absent field means there was never a place to record a citation; an empty field means the source supplied none. Only the first three classes make a 0% rate a property of the format. This is why the post-hoc H6 metric is confounded and H6 is NOT_EVALUABLE."
   },
   {
    "claim_id": "C14",
@@ -370,10 +389,18 @@
    "caveat": "This triggered the pre-declared >50% missingness gate, excluding the ancestry axis from the H5 verdict even though it showed the largest reduction in disagreement."
   },
   {
+   "claim_id": "C24",
+   "section": "7 Psychiatric Relevance and Interindividual Variability",
+   "claim": "Only one of the axes surviving the missingness gate reduced disagreement; the other two increased it.",
+   "value": "base conflict rate 0.833 over 6 evaluable groups. Per-axis mean conflict rate: {\"ancestry\": 0.583, \"cohort_size\": 0.933, \"study_design\": 0.667, \"age_group\": 1.0}. REDUCED below base: {\"ancestry\": 0.583, \"study_design\": 0.667}. INCREASED above base: {\"cohort_size\": 0.9333333333333332, \"age_group\": 1.0}.",
+   "evidence_files": "experiment/tables/table_h5_stratification.csv;experiment/figures/fig_pgx_evidence_matrix.png",
+   "caveat": "age_group is 1.0 and cohort_size is 0.933 against a base of 0.833, so both INCREASED disagreement. Never write that age_group reduced it. After the gate removed ancestry, study_design is the ONLY remaining axis that reduced disagreement, which is what satisfies the pre-declared 'at least one axis' condition - by a single axis."
+  },
+  {
    "claim_id": "C18",
    "section": "7 Psychiatric Relevance and Interindividual Variability",
    "claim": "Reported cohort sizes are small.",
-   "value": "n = 1-879, median 164, reported for 110 of 111 records",
+   "value": "n = 1-879, median 164.5, reported for 110 of 111 records",
    "evidence_files": "experiment/tables/table_cohort_sizes.csv",
    "caveat": ""
   },
@@ -389,7 +416,7 @@
    "claim_id": "C20",
    "section": "8 Attempts, Errors and Improvements",
    "claim": "Errors found and corrected during the study, including two that changed a hypothesis verdict.",
-   "value": "40 logged attempts; H3 and H6 verdicts lowered in the final audit",
+   "value": "43 logged attempts; H3 and H6 verdicts lowered in the final audit",
    "evidence_files": "experiment/attempt_log.md;docs/final_scientific_audit.md;docs/decision_log.md",
    "caveat": ""
   },
@@ -423,15 +450,15 @@
    "claim": "H1 verdict: Adverse-reaction pharmacogenomic evidence is scarcer and less validated than efficacy evidence.",
    "value": "PARTIALLY_SUPPORTED — N_ae/N_eff = 5/34 = 0.147; L_ae=3, L_eff=3",
    "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
-   "caveat": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up."
+   "caveat": "The quantity condition is met but the evidence-level condition is not: both purposes top out at level 3, so the declared conjunction fails and the verdict stays PARTIALLY_SUPPORTED rather than being rounded up. The level comparison carries almost no resolving power. In ClinPGx, level 1A is the strongest tier and level 4 the weakest; this whole collection sits in the two weakest, with 47 annotations at level 3 and 3 at level 4. The EXACT split by purpose is: Toxicity = 4 annotations, ALL at level 3 (none at level 4); Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are therefore on the EFFICACY side, not the adverse-reaction side. Equal top levels (both 3) therefore show that this corpus cannot separate the two purposes by evidence level - NOT that the two bodies of evidence are equally validated. The 'less validated' half of the hypothesis is UNRESOLVED, not refuted."
   },
   {
    "claim_id": "C-H2",
    "section": "9 Discussion and Limitations",
    "claim": "H2 verdict: Independent replication of methylphenidate adverse-reaction pharmacogenomic findings is limited.",
-   "value": "SUPPORTED — 41/45 pairs single-study = 91.1%",
+   "value": "SUPPORTED — 5/5 adverse-reaction pairs single-study = 100.0%",
    "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
-   "caveat": "Denominator: 45 DISTINCT (gene symbol x phenotype category) pairs derived from the 111 ClinPGx study-parameter records - not 45 studies and not 45 records. Counting by cohort signature instead of publication gives 39/45 single-source pairs, so the verdict does not depend on which of the two units is used."
+   "caveat": "Denominator: the 5 DISTINCT (gene symbol x phenotype category) pairs whose category includes Toxicity, derived from the 111 ClinPGx study-parameter records - not studies and not records. The all-category figure is 41/45 (91.1%), but 40 of those pairs are Efficacy, Metabolism/PK or Dosage and are NOT adverse-reaction evidence, so that figure is context and not this hypothesis's metric. The declared gate (>=3 pairs) is met at 5, but 5 is a very small basis and the verdict must be read accordingly. Counting by cohort signature across all categories gives 39/45 single-source pairs."
   },
   {
    "claim_id": "C-H3",
@@ -447,7 +474,7 @@
    "claim": "H4 verdict: Some reported associations lack independent replication or clinical validation.",
    "value": "SUPPORTED — p_rep=0.0, p_adj=0.125 over 32 assessable abstracts (53% coverage)",
    "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
-   "caveat": "Abstract-level detection only: a full text may report correction without saying so in the abstract, so this is a lower bound on reporting."
+   "caveat": "p_adj and p_rep are REPORTING rates, as the pre-declared metric names them: the share of abstracts that MENTION multiple-testing correction or replication. They measure what abstracts say, not what the studies did. A full text may report correction without saying so in the abstract, so these are lower bounds on reporting. Absence of a mention is NOT evidence that replication or clinical validation did not occur, and this verdict must never be written as 'these associations were not replicated'. What it supports is narrower: the assembled abstracts mostly do not state that correction or replication was done."
   },
   {
    "claim_id": "C-H5",
@@ -463,7 +490,7 @@
    "claim": "H6 verdict: Evidence level and interpretability differ between pathway-level biological evidence and existing clinical safety evidence.",
    "value": "NOT_EVALUABLE — confirmatory metric not computable (directness is assigned from source type); exploratory post-hoc: mechanistic 28.5% (n=555) vs clinical-safety 0.0% (n=124), signed difference -28.5% - OPPOSITE to the direction the rule requires",
    "evidence_files": "experiment/tables/table_hypothesis_verdicts.csv",
-   "caveat": "NOT_EVALUABLE on two independent grounds. First, the pre-declared metric is circular: evidence_directness is derived from the source type being compared. Second, the post-hoc replacement is confounded by record schema - DailyMed, FAERS, Reactome and STRING records have no PMID field at all, so their 0% is a property of the format, not of the evidence. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn."
+   "caveat": "NOT_EVALUABLE on two independent grounds, NEITHER of which is the pre-declared gate. The declared NOT_EVALUABLE condition was 'fewer than 5 records on either side'; both sides exceed it (mechanistic n=555, clinical-safety n=124), so that gate does NOT fire. This verdict is a POST-HOC WITHDRAWAL of the test, recorded as such, not a rule-satisfied outcome. First ground: the pre-declared metric is circular, because evidence_directness is derived from the source type being compared, so the comparison restates its own definition. Second ground: the post-hoc replacement metric is confounded by record schema. Reactome/KEGG pathway, STRING interaction and openFDA FAERS records have NO PMID field at all; DailyMed label sections DO have linked_pmid but it is empty in all 66 rows. Only the first three make a 0% rate a property of the format. The earlier SUPPORTED verdict was reached with abs(difference), which discarded the direction the rule specifies, and is withdrawn. H6 is not counted as a passed hypothesis."
   }
  ],
  "safety_boundary": [

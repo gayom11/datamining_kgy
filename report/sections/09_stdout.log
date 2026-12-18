@@ -1,4 +1,4 @@
-The section is written to `report/sections/09_section.md` at ~1,098 words. It covers all six hypothesis verdicts with exact qualifiers, the three table markers on their own lines after introducing sentences, every limitation from `limitations.md` (including the structural limits in section 4), the R04 unmet status, the Q02 truncation, the inaccessible databases, and the pipeline validation status (21 PASS / 0 FAIL / 1 informational, 20/20 regression tests).
+Written to `report/sections/09_section.md` (~630 words before table markers; tables will be substituted by the assembler). Covers pipeline validation (C21), R04 non-satisfaction (C22), all six hypothesis verdicts with their full qualifiers, generalisability limits (limitations.md §1–§3), structural safety limits (§4), and the collapsed-distinction corrections from the pre-submission audit (§7). Table markers are placed on their own lines preceded by full-stop sentences per rule 14b.
 
 --- STDERR ---
 [0m
@@ -10,6 +10,6 @@ The section is written to `report/sections/09_section.md` at ~1,098 words. It co
 [0m← [0mWrite report/sections/09_section.md
 Wrote file successfully.
 [0m
-[0m$ [0mwc -w "report/sections/09_section.md"
-1098 report/sections/09_section.md
+[0m$ [0mwc -w report/sections/09_section.md
+1459 report/sections/09_section.md
 [0m

@@ -30,6 +30,29 @@ Do not write any other file. Do not modify any existing file.
     VALUE: replication_status axis: CONFLICTING 4, SINGLE_STUDY 41. concordance axis: ALL_NULL 31, ALL_POSITIVE 6, CONFLICTING 5, NOT_EVALUABLE 3. Both sum to 45.
     (qualify this in your own words, never copy this line's wording or any label: These are different classifications of the same 45 pairs, not inconsistent counts. State which axis each number comes from whenever a 'conflicting' count is given, or the two will read as a contradiction.)
 
+=== PUBLICATIONS YOU MAY CITE IN THE TEXT ===
+Cite as (PMID nnnnnnnn) immediately after the sentence it supports. Cite 4-8 of these in this section.
+-- adverse-reaction records --
+  PMID 23771192: gene ABCB1, category Toxicity, significance 'yes', ancestry UNKNOWN, 2013
+  PMID 23526481: gene CYP2D6, category Dosage;Toxicity, significance 'not stated', ancestry UNKNOWN, 2013
+  PMID 23952191: gene DRD1, category Toxicity, significance 'yes', ancestry European, 2013
+  PMID 23952191: gene DRD1, category Toxicity, significance 'no', ancestry European, 2013
+  PMID 23952191: gene DRD1, category Toxicity, significance 'yes', ancestry European, 2013
+  PMID 26810137: gene DRD2, category Toxicity, significance 'not stated', ancestry UNKNOWN, 2017
+  PMID 23856854: gene DRD3, category Toxicity, significance 'yes', ancestry NA, 2014
+-- publications reporting a NON-significant result (counterexamples; cite at least two) --
+  PMID 25229170: gene ADGRL3, category Efficacy, significance 'no', 2014
+  PMID 25989180: gene ADGRL3, category Efficacy, significance 'no', 2015
+  PMID 28871191: gene ADGRL3, category Efficacy, significance 'no', 2017
+  PMID 29230023: gene ADGRL3, category Efficacy, significance 'no', 2018
+  PMID 17283289: gene ADRA2A, category Efficacy, significance 'no', 2007
+  PMID 21103886: gene ADRA2A, category Efficacy, significance 'no', 2011
+  PMID 23609393: gene ADRA2A, category Efficacy, significance 'no', 2013
+  PMID 27091191: gene ADRA2A, category Efficacy, significance 'no', 2016
+  PMID 27482244: gene ADRA2A, category Efficacy, significance 'no', 2016
+  PMID 29382897: gene ALDH1L1, category Efficacy, significance 'no', 2018
+You may state ONLY what is listed for a PMID: its gene, its phenotype category, its stated significance, its ancestry and its year. Do NOT describe a study's design, sample size, effect size or conclusions - none of that is given here and inventing it is fabrication. Do not cite a PMID that is not on this list.
+
 === TABLES TO PLACE IN THIS SECTION ===
 - Put {{table_analysis_populations}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Denominators for every headline number
 - Put {{table_cohort_independence}} on its own line where the table belongs, after the sentence that introduces it. Purpose: Publication-level vs cohort-level independence
@@ -63,6 +86,16 @@ Write the [[figure_name]] marker on its own line. The assembler replaces it with
 11. p_adj is the share of abstracts that DO mention multiple-testing correction; p_rep is the share that DO mention replication. A low value means few abstracts mention it. Describe them that way.
 12. Do not add any clause stating what data 'were not used' or 'were not used to infer' something, unless that exact statement appears in the VALUE or qualifier text above.
 13. NEVER print a bracketed claim identifier such as [C20] or [C-H1]. Those identifiers are internal bookkeeping and must not appear in the report.
+14b. Distinctions found collapsed in the pre-submission audit. Each is a separate fact; never merge the two halves:
+   - BLOCKED (unreachable: ChEMBL, CTD, IUPHAR/BPS = 3) is NOT the same as NOT_COLLECTED (5 of 19). gnomAD and NCBI BioProject were reachable and were dropped by a scope decision. Never write 'three databases were not collected'.
+   - A record type with NO PMID field is NOT the same as a field left empty. Reactome/KEGG, STRING and openFDA FAERS have no PMID field; DailyMed HAS linked_pmid and it is empty in all 66 rows.
+   - An axis whose conflict rate rises ABOVE the base of 0.833 made disagreement worse. age_group (1.0) and cohort_size (0.933) increased it. After the gate removed ancestry, study_design alone reduced it. Never write that age_group reduced disagreement.
+   - The cohort median is 164.5, not 164 and not 165: 110 reported cohorts is an even count and the middle values are 164 and 165.
+   - H2's population is the 5 variant-ADVERSE-REACTION pairs (5/5 single-study, 100%). The all-category 41/45 covers 37 Efficacy pairs and is context only, never H2's metric. Say that H2 rests on five pairs.
+   - H1: this corpus holds only evidence levels 3 and 4, and the adverse-reaction side is 4 annotations. Equal top levels mean the test CANNOT separate the purposes; the 'less validated' half is UNRESOLVED. Do not present equal levels as a finding about quality.
+   - ClinPGx evidence levels: 1A is the STRONGEST tier and 4 the WEAKEST. This collection holds 47 annotations at level 3 and 3 at level 4. By purpose: Toxicity = 4 annotations, ALL at level 3, none at level 4. Efficacy = 43 annotations, 40 at level 3 and 3 at level 4. The three level-4 annotations are on the EFFICACY side. Never write that the adverse-reaction side is at level 4.
+   - H4: p_adj and p_rep are REPORTING rates over abstracts. Never write that the associations were not replicated or not clinically validated; write that the abstracts mostly do not state it.
+   - H6: the pre-declared gate (fewer than 5 records on either side) does NOT fire; both sides exceed it. Call the verdict a post-hoc withdrawal of a circular test, not a gate being met.
 14. A [[figure]] or {{table}} marker goes on its OWN line, with a blank line before it. The sentence that introduces it must be a complete sentence that ends in a full stop - never end a sentence with 'shown in' or 'the backing table is' and then place the marker, because the marker is replaced by an image or a table, not by a phrase.
 
 Write report/sections/05_section.md now.
