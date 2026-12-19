@@ -11,7 +11,7 @@
 | **Phase 0~15** | **실행 완료** |
 | Phase 14 (SKILL + Solar Pro4 보고서) | **완료** — 본문 전량 Solar Pro4 생성 |
 | Phase 15 (재현성 + 제출 점검) | **완료** |
-| 최종 보고서 | `report/report.docx` · `report/report.pdf` — **20쪽**(상한 20), 그림 11 / 표 11 |
+| 최종 보고서 | `report/report.docx` · `report/report.pdf` — **19쪽**(상한 20), 그림 11 / 표 12 |
 | `skill/evidence-report/SKILL.md` | **완료** (13개 절) |
 | GitHub 원격 저장소 | `github.com/gayom11/datamining_kgy` — **push 완료**, 원격 = 로컬 |
 | 원격 클론 재현 검증 | **통과** — 스크립트 8/8 · 판정 6/6 일치 (R04 보완 후 재검증 예정) |

@@ -31,7 +31,12 @@ SEC.mkdir(parents=True, exist_ok=True)
 
 OPENCODE = Path(os.environ.get("OPENCODE_BIN",
                                Path.home() / ".opencode" / "bin" / "opencode.exe"))
-MODEL = "upstage/solar-pro4"
+# Solar Pro4, reached through the university AIMy gateway rather than the
+# Upstage console: the Upstage key is suspended for insufficient credit
+# (A-062), while AIMy serves the same model on school credit. Verified
+# before switching: the gateway answers with model "solar-pro4-260806".
+# The model writing the body is unchanged; only the route is.
+MODEL = "mindlogic/solar-pro4"
 CALL_TIMEOUT = 1800
 
 SECTIONS = [
@@ -683,7 +688,24 @@ def generate(num, title, key, pages, log):
 
     ok = fresh and target.exists() and target.stat().st_size > 200
     words = len(target.read_text(encoding="utf-8").split()) if ok else 0
-    print(f"{'OK ' if ok else 'FAIL'} rc={rc} {dt:5.1f}s {words:5d} words")
+    # A-063: one run wrote 12,539 words into 09_section.md, most of it the
+    # model talking to itself ('I have both. Can I cut ...'). The assembler
+    # filters single meta LINES, not paragraphs of deliberation, so a run
+    # like that would otherwise reach the document. The report body is
+    # written in the third person about the study, so a first-person
+    # deliberation marker is enough to reject the run, and a draft several
+    # times its budget is rejected on length alone.
+    reason = ""
+    if ok:
+        body_txt = target.read_text(encoding="utf-8")
+        if re.search(r"(?m)^\s*(?:I|I'll|I've|Let me|Wait|Actually|Hmm)\b"
+                     r"|\bCan I (?:cut|drop|keep)\b|\bword count so far\b",
+                     body_txt):
+            ok, reason = False, "self-talk"
+        elif words > int(pages * WORDS_PER_PAGE * 2.5):
+            ok, reason = False, "over-length"
+    print(f"{'OK ' if ok else 'FAIL'} rc={rc} {dt:5.1f}s {words:5d} words"
+          f"{'  <' + reason + '>' if reason else ''}")
     log.append(dict(
         section=num, title=title, model=MODEL, exit_code=rc,
         seconds=round(dt, 1), output_file=outfile,

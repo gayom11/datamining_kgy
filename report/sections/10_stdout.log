@@ -1,6 +1,14 @@
+## 10. Conclusion
+
+The six hypotheses span replication, evidence level, reporting, and pathway interpretability. Across them the tally is three SUPPORTED, two PARTIALLY_SUPPORTED, and one NOT_EVALUABLE. Adverse-reaction pharmacogenomic evidence was supported by five unique publications, compared with 34 for efficacy, and the corresponding clinical annotation counts were four and 43. The strongest evidence level recorded for either purpose was 3, on both sides, so the declared conjunction for H1 did not hold and the hypothesis remains PARTIALLY_SUPPORTED; the "less validated" half is unresolved because the collection holds no evidence above level 3 for either purpose and cannot separate the two by level.
+
+H2, on limited independent replication, and H4, on reporting in abstracts, are both SUPPORTED, but each rests on a small and distinct basis. H2 reaches 100% single-study proportions over five adverse-reaction pairs derived from the ClinPGx study-parameter records. H4's figures are reporting rates: the share of assessed abstracts that mention multiple-testing correction (0.125) or replication (0.0), over 32 assessable abstracts. Because these rates measure what abstracts say rather than what the studies did, they show only that most abstracts do not state that correction or replication was done; absence of a mention is not evidence that replication or clinical validation did not occur.
+
+H3 is PARTIALLY_SUPPORTED: the within-database average of 4.117 records per unique publication in ClinPGx is strong, but no publication is shared between ClinPGx and PubChem BioAssay, so the ratio is an within-database average rather than a verified cross-database duplication rate. The single NOT_EVALUABLE verdict is H6, on evidence level and interpretability across pathway-level and clinical-safety evidence. The pre-declared gate of fewer than five records on either side does not fire, because both sides exceed it; the verdict is a post-hoc withdrawal of a circular comparison, not a rule-satisfied outcome, and it is not counted as a passed hypothesis.
+
+The molecular supplement links the metabolism axis to the neurological axis through shared identifiers, and their shared nodes were counted. The structural levels share none, which is an observed counterexample but not proof of biological independence, since the metabolism axis was collected only for the documented enzymes. One gene annotated on both sides is a co-occurrence of two separate annotations, not evidence of a clinical interaction, added toxicity, or synergy, and no combination was proposed and nothing was ranked by hazard. The distinction that matters is between direct clinical evidence and indirect biological association.
 
 --- STDERR ---
 [0m
 > build · solar-pro4
 [0m
-[91m[1mError: [0mAPI key suspended due to insufficient credit. Register your payment method at https://console.upstage.ai/billing to continue.
